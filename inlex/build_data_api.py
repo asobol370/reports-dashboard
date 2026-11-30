@@ -7,7 +7,9 @@
 У data.json потрапляють лише кількості, без ПІБ/телефонів.
 
 customer_id 3682200696 («іннлекс», innleks.com)
-Основні конверсії = metrics.conversions (primary+included дії кабінету).
+Основні конверсії = all_conversions по діях, які ЗАРАЗ primary+included (include_in_conversions_metric),
+за всю історію. НЕ metrics.conversions: generate_lead до ~16.11 помилково був secondary, і
+metrics.conversions за 09–15.11 дає 0 замість 1 (Влад: рахувати як основну, як у його таблиці 1/0/3).
 Розбивка по діях = all_conversions по conversion_action_name (вкл. secondary, напр. click_insta).
 Новий блок vs інші звіти: топ-5 ключових слів кампанії за витратами.
 """
@@ -137,10 +139,36 @@ def fetch_actions(date_from, date_to):
     return out
 
 
-def fetch_keywords(date_from, date_to):
-    """Агреговано за період: {campaign_id: [kw, ...]} відсортовано за витратами."""
+def fetch_primary_actions():
+    """Назви дій, що зараз входять у стовпець «Конверсії» (primary + included)."""
+    q = """
+      SELECT conversion_action.name FROM conversion_action
+      WHERE conversion_action.include_in_conversions_metric = TRUE
+        AND conversion_action.status = 'ENABLED'
+    """
+    return {r.conversion_action.name for r in GS.search(customer_id=CID, query=q)}
+
+
+def fetch_keyword_primary_conv(date_from, date_to, primary):
+    """{(ad_group_id, criterion_id): основні конверсії} — all_conversions по primary-діях."""
     q = f"""
-      SELECT campaign.id, ad_group.name, ad_group_criterion.criterion_id,
+      SELECT ad_group.id, ad_group_criterion.criterion_id, segments.conversion_action_name,
+             metrics.all_conversions
+      FROM keyword_view
+      WHERE segments.date BETWEEN '{fmt(date_from)}' AND '{fmt(date_to)}'
+    """
+    out = defaultdict(float)
+    for r in GS.search(customer_id=CID, query=q):
+        if r.segments.conversion_action_name in primary:
+            out[(r.ad_group.id, r.ad_group_criterion.criterion_id)] += r.metrics.all_conversions
+    return out
+
+
+def fetch_keywords(date_from, date_to, primary):
+    """Агреговано за період: {campaign_id: [kw, ...]} відсортовано за витратами."""
+    kconv = fetch_keyword_primary_conv(date_from, date_to, primary)
+    q = f"""
+      SELECT campaign.id, ad_group.id, ad_group.name, ad_group_criterion.criterion_id,
              ad_group_criterion.keyword.text, ad_group_criterion.keyword.match_type,
              metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.conversions,
              metrics.search_impression_share, metrics.search_top_impression_share
@@ -151,7 +179,8 @@ def fetch_keywords(date_from, date_to):
     by = defaultdict(list)
     for r in GS.search(customer_id=CID, query=q):
         m, k = r.metrics, r.ad_group_criterion.keyword
-        cost, clk, imp, conv = m.cost_micros / 1e6, m.clicks, m.impressions, m.conversions
+        cost, clk, imp = m.cost_micros / 1e6, m.clicks, m.impressions
+        conv = kconv.get((r.ad_group.id, r.ad_group_criterion.criterion_id), 0.0)
         by[r.campaign.id].append({
             'text': k.text,
             'match': MATCH_UA.get(k.match_type.name, k.match_type.name.title()),
@@ -423,6 +452,23 @@ def main():
     actions_d = fetch_actions(full_from, full_to)
     print(f'  {len(metrics_d)} (campaign, day) rows, {len(actions_d)} action rows')
 
+    # Основні конверсії = all_conversions по поточних primary-діях (див. docstring)
+    primary = fetch_primary_actions()
+    print(f'  primary actions: {sorted(primary)}')
+    conv_by = defaultdict(float)
+    for (cid, d, act), v in actions_d.items():
+        if act in primary:
+            conv_by[(cid, d)] += v
+    for key, row in metrics_d.items():
+        row['conv'] = conv_by.get(key, 0.0)
+    for key, v in conv_by.items():  # конверсія в день без рядка метрик — не губимо
+        if key not in metrics_d and v:
+            any_row = next((r for (c, _), r in metrics_d.items() if c == key[0]), None)
+            metrics_d[key] = {'name': any_row['name'] if any_row else str(key[0]),
+                              'channel': any_row['channel'] if any_row else 'SEARCH',
+                              'cost': 0, 'imp': 0, 'clk': 0, 'conv': v,
+                              'is': 0, 'top_is': 0, 'first_is': 0}
+
     def build_all(plan):
         out = []
         for a, b, prev, partial in plan:
@@ -430,7 +476,7 @@ def main():
             agg_prev = agg_period(metrics_d, actions_d, *prev) if prev else None
             leads, types = leads_in(leads_log, a, b)
             leads_prev, types_prev = leads_in(leads_log, *prev) if prev else (None, None)
-            per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b),
+            per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b, primary),
                                types, types_prev)
             per['chart'] = daily_chart(metrics_d, a, b)
             if partial:
