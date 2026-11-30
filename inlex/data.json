@@ -1,0 +1,2633 @@
+{
+  "client": {
+    "name": "INN-LEKS",
+    "logo": "logo-inlex.png"
+  },
+  "agency": {
+    "name": "Bohatyrov Marketing"
+  },
+  "updated_at": "2026-11-30T15:14:50.214047Z",
+  "source": "google_ads_api",
+  "weekly": [
+    {
+      "label": "09.11-15.11.2026",
+      "period": {
+        "current": {
+          "from": "2026-11-09",
+          "to": "2026-11-15"
+        },
+        "previous": null
+      },
+      "kpi": [
+        {
+          "key": "spend",
+          "label": "Бюджет",
+          "value": 832.82,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "leads",
+          "label": "Ліди (підтверджені)",
+          "value": 4,
+          "unit": "",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpl",
+          "label": "Ціна ліда",
+          "value": 208.21,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "conversions",
+          "label": "Конверсії (основні)",
+          "value": 0,
+          "unit": "",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": false
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "cpa",
+          "label": "Ціна конверсії",
+          "value": null,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "clicks",
+          "label": "Кліки",
+          "value": 37,
+          "unit": "",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpc",
+          "label": "CPC (ціна кліку)",
+          "value": 22.51,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "value": 6.28,
+          "unit": "%",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": false
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Бюджет",
+          "current": 832.82,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Покази",
+          "current": 589,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "Кліки",
+          "current": 37,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "CPC (ціна за клік)",
+          "current": 22.51,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "CTR (клікабельність)",
+          "current": 6.28,
+          "previous": null,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть конверсій (основних)",
+          "current": 0.0,
+          "previous": null,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "Ціна конверсії",
+          "current": null,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Конверсія сайту",
+          "current": 0.0,
+          "previous": null,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть лідів (підтверджених)",
+          "current": 4,
+          "previous": null,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "· Заявка на сайті",
+          "current": 3,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "· Дзвінок",
+          "current": 1,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "Ціна ліда",
+          "current": 208.21,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true,
+          "bold": true
+        }
+      ],
+      "actions": [
+        {
+          "name": "Відправка форм",
+          "current": 1.0,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "Кліки на телефон",
+          "current": 0,
+          "previous": null,
+          "unit": ""
+        },
+        {
+          "name": "Перехід в Instagram",
+          "current": 1.0,
+          "previous": null,
+          "unit": ""
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "bv | search uzd zagalna | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 629.45,
+            "clicks": 26,
+            "ctr": 6.93,
+            "cpc": 24.21,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 629.45,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 375,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 26,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 6.93,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 24.21,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 46.54,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 31.61,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 13.91,
+              "previous": null,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "узд апарат",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні UA",
+              "spend": 172.3,
+              "imp": 122,
+              "clk": 9,
+              "ctr": 7.38,
+              "cpc": 19.14,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 38.1,
+              "top_is": 29.8
+            },
+            {
+              "text": "портативный узи",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Портативні RU",
+              "spend": 137.9,
+              "imp": 18,
+              "clk": 3,
+              "ctr": 16.67,
+              "cpc": 45.97,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 35.7,
+              "top_is": 22.2
+            },
+            {
+              "text": "аппарат узи",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні RU",
+              "spend": 84.94,
+              "imp": 27,
+              "clk": 3,
+              "ctr": 11.11,
+              "cpc": 28.31,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 42.9,
+              "top_is": 40.5
+            },
+            {
+              "text": "узд гінекології",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Гінекологія RU",
+              "spend": 63.39,
+              "imp": 33,
+              "clk": 2,
+              "ctr": 6.06,
+              "cpc": 31.7,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 18.2,
+              "top_is": 14.0
+            },
+            {
+              "text": "узи аппарат экспертного класса",
+              "match": "Точна",
+              "ad_group": "2 УЗД · Загальні RU",
+              "spend": 58.17,
+              "imp": 3,
+              "clk": 2,
+              "ctr": 66.67,
+              "cpc": 29.09,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 33.3,
+              "top_is": 33.3
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 31,
+            "top_share_pct": 82.1
+          }
+        },
+        {
+          "name": "bv | search uzd ge model | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 177.85,
+            "clicks": 8,
+            "ctr": 5.33,
+            "cpc": 22.23,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 177.85,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 150,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 8,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 5.33,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 22.23,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 1.0,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "· Перехід в Instagram",
+              "current": 1.0,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 67.67,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 55.55,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 20.77,
+              "previous": null,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "vscan",
+              "match": "Фразова",
+              "ad_group": "1 GE · Vscan Air",
+              "spend": 74.48,
+              "imp": 37,
+              "clk": 1,
+              "ctr": 2.7,
+              "cpc": 74.48,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 63.2,
+              "top_is": 50.0
+            },
+            {
+              "text": "versana active",
+              "match": "Точна",
+              "ad_group": "1 GE · Versana",
+              "spend": 62.55,
+              "imp": 13,
+              "clk": 3,
+              "ctr": 23.08,
+              "cpc": 20.85,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 90.9,
+              "top_is": 72.7
+            },
+            {
+              "text": "voluson",
+              "match": "Фразова",
+              "ad_group": "1 GE · Voluson",
+              "spend": 24.16,
+              "imp": 50,
+              "clk": 2,
+              "ctr": 4.0,
+              "cpc": 12.08,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 50.9,
+              "top_is": 43.9
+            },
+            {
+              "text": "vscan air",
+              "match": "Точна",
+              "ad_group": "1 GE · Vscan Air",
+              "spend": 11.59,
+              "imp": 12,
+              "clk": 1,
+              "ctr": 8.33,
+              "cpc": 11.59,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 53.3,
+              "top_is": 33.3
+            },
+            {
+              "text": "voluson s10",
+              "match": "Точна",
+              "ad_group": "1 GE · Voluson",
+              "spend": 5.07,
+              "imp": 6,
+              "clk": 1,
+              "ctr": 16.67,
+              "cpc": 5.07,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 75.0,
+              "top_is": 75.0
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 14,
+            "top_share_pct": 100.0
+          }
+        },
+        {
+          "name": "bv | search defibriliatory | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 25.52,
+            "clicks": 3,
+            "ctr": 5.36,
+            "cpc": 8.51,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 25.52,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 56,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 3,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 5.36,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 8.51,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": null,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 34.51,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 26.79,
+              "previous": null,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 9.99,
+              "previous": null,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "автоматичний зовнішній дефібрилятор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 18.78,
+              "imp": 16,
+              "clk": 2,
+              "ctr": 12.5,
+              "cpc": 9.39,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 45.8,
+              "top_is": 37.5
+            },
+            {
+              "text": "corpuls",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Corpuls UA",
+              "spend": 6.74,
+              "imp": 3,
+              "clk": 1,
+              "ctr": 33.33,
+              "cpc": 6.74,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 37.5,
+              "top_is": 37.5
+            },
+            {
+              "text": "дефібрилятори",
+              "match": "Точна",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 0.0,
+              "imp": 12,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 28.9,
+              "top_is": 12.8
+            },
+            {
+              "text": "дефибриллятор монитор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні RU",
+              "spend": 0.0,
+              "imp": 6,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 29.4,
+              "top_is": 31.2
+            },
+            {
+              "text": "дефібрилятор купити",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 0.0,
+              "imp": 5,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 16.1,
+              "top_is": 12.9
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 11,
+            "top_share_pct": 100.0
+          }
+        }
+      ],
+      "chart": {
+        "labels": [
+          "09.11",
+          "10.11",
+          "11.11",
+          "12.11",
+          "13.11",
+          "14.11",
+          "15.11"
+        ],
+        "series": {
+          "spend": [
+            0,
+            12.12,
+            526.24,
+            294.46,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "conversions": [
+            0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cpa": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clicks": [
+            0,
+            2,
+            22,
+            13,
+            0,
+            0,
+            0
+          ],
+          "impressions": [
+            0,
+            49,
+            297,
+            239,
+            1,
+            1,
+            2
+          ],
+          "cpc": [
+            0,
+            6.06,
+            23.92,
+            22.65,
+            0,
+            0,
+            0
+          ],
+          "ctr": [
+            0,
+            4.08,
+            7.41,
+            5.44,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cr": [
+            0,
+            0.0,
+            0.0,
+            0.0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "label": "16.11-22.11.2026",
+      "period": {
+        "current": {
+          "from": "2026-11-16",
+          "to": "2026-11-22"
+        },
+        "previous": {
+          "from": "2026-11-09",
+          "to": "2026-11-15"
+        }
+      },
+      "kpi": [
+        {
+          "key": "spend",
+          "label": "Бюджет",
+          "value": 1264.31,
+          "unit": "грн",
+          "delta_pct": 51.81,
+          "prev": 832.82,
+          "delta_inverted": true
+        },
+        {
+          "key": "leads",
+          "label": "Ліди (підтверджені)",
+          "value": 5,
+          "unit": "",
+          "delta_pct": 25.0,
+          "prev": 4,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpl",
+          "label": "Ціна ліда",
+          "value": 252.86,
+          "unit": "грн",
+          "delta_pct": 21.44,
+          "prev": 208.21,
+          "delta_inverted": true
+        },
+        {
+          "key": "conversions",
+          "label": "Конверсії (основні)",
+          "value": 0,
+          "unit": "",
+          "delta_pct": null,
+          "prev": 0,
+          "delta_inverted": false
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "cpa",
+          "label": "Ціна конверсії",
+          "value": null,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "clicks",
+          "label": "Кліки",
+          "value": 46,
+          "unit": "",
+          "delta_pct": 24.32,
+          "prev": 37,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpc",
+          "label": "CPC (ціна кліку)",
+          "value": 27.48,
+          "unit": "грн",
+          "delta_pct": 22.08,
+          "prev": 22.51,
+          "delta_inverted": true
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "value": 5.59,
+          "unit": "%",
+          "delta_pct": -10.99,
+          "prev": 6.28,
+          "delta_inverted": false
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Бюджет",
+          "current": 1264.31,
+          "previous": 832.82,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Покази",
+          "current": 823,
+          "previous": 589,
+          "unit": ""
+        },
+        {
+          "name": "Кліки",
+          "current": 46,
+          "previous": 37,
+          "unit": ""
+        },
+        {
+          "name": "CPC (ціна за клік)",
+          "current": 27.48,
+          "previous": 22.51,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "CTR (клікабельність)",
+          "current": 5.59,
+          "previous": 6.28,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть конверсій (основних)",
+          "current": 0.0,
+          "previous": 0.0,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "Ціна конверсії",
+          "current": null,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Конверсія сайту",
+          "current": 0.0,
+          "previous": 0.0,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть лідів (підтверджених)",
+          "current": 5,
+          "previous": 4,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "· Дзвінок",
+          "current": 2,
+          "previous": 1,
+          "unit": ""
+        },
+        {
+          "name": "· Реклама",
+          "current": 2,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "· Заявка на сайті",
+          "current": 1,
+          "previous": 3,
+          "unit": ""
+        },
+        {
+          "name": "Ціна ліда",
+          "current": 252.86,
+          "previous": 208.21,
+          "unit": "грн",
+          "delta_inverted": true,
+          "bold": true
+        }
+      ],
+      "actions": [
+        {
+          "name": "Відправка форм",
+          "current": 0,
+          "previous": 1.0,
+          "unit": ""
+        },
+        {
+          "name": "Кліки на телефон",
+          "current": 0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Перехід в Instagram",
+          "current": 0,
+          "previous": 1.0,
+          "unit": ""
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "bv | search uzd ge model | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 611.73,
+            "clicks": 19,
+            "ctr": 5.11,
+            "cpc": 32.2,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 611.73,
+              "previous": 177.85,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 372,
+              "previous": 150,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 19,
+              "previous": 8,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 5.11,
+              "previous": 5.33,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 32.2,
+              "previous": 22.23,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "· Перехід в Instagram",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 68.98,
+              "previous": 67.67,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 55.81,
+              "previous": 55.55,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 22.3,
+              "previous": 20.77,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "voluson",
+              "match": "Фразова",
+              "ad_group": "1 GE · Voluson",
+              "spend": 207.81,
+              "imp": 135,
+              "clk": 6,
+              "ctr": 4.44,
+              "cpc": 34.63,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 61.5,
+              "top_is": 50.3
+            },
+            {
+              "text": "versana",
+              "match": "Фразова",
+              "ad_group": "1 GE · Versana",
+              "spend": 139.57,
+              "imp": 41,
+              "clk": 4,
+              "ctr": 9.76,
+              "cpc": 34.89,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 46.2,
+              "top_is": 38.5
+            },
+            {
+              "text": "logiq",
+              "match": "Фразова",
+              "ad_group": "1 GE · LOGIQ",
+              "spend": 119.96,
+              "imp": 79,
+              "clk": 3,
+              "ctr": 3.8,
+              "cpc": 39.99,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 91.8,
+              "top_is": 77.6
+            },
+            {
+              "text": "vscan",
+              "match": "Фразова",
+              "ad_group": "1 GE · Vscan Air",
+              "spend": 106.27,
+              "imp": 54,
+              "clk": 4,
+              "ctr": 7.41,
+              "cpc": 26.57,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 38.5,
+              "top_is": 30.2
+            },
+            {
+              "text": "voluson e8",
+              "match": "Точна",
+              "ad_group": "1 GE · Voluson",
+              "spend": 27.64,
+              "imp": 5,
+              "clk": 1,
+              "ctr": 20.0,
+              "cpc": 27.64,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 42.9,
+              "top_is": 28.6
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 14,
+            "top_share_pct": 98.3
+          }
+        },
+        {
+          "name": "bv | search uzd zagalna | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 566.46,
+            "clicks": 21,
+            "ctr": 6.86,
+            "cpc": 26.97,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 566.46,
+              "previous": 629.45,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 306,
+              "previous": 375,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 21,
+              "previous": 26,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 6.86,
+              "previous": 6.93,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 26.97,
+              "previous": 24.21,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 41.0,
+              "previous": 46.54,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 32.82,
+              "previous": 31.61,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 9.99,
+              "previous": 13.91,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "узд апарат",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні UA",
+              "spend": 254.86,
+              "imp": 117,
+              "clk": 10,
+              "ctr": 8.55,
+              "cpc": 25.49,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 31.4,
+              "top_is": 28.3
+            },
+            {
+              "text": "узд гінекології",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Гінекологія RU",
+              "spend": 161.86,
+              "imp": 26,
+              "clk": 3,
+              "ctr": 11.54,
+              "cpc": 53.95,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 22.5,
+              "top_is": 16.2
+            },
+            {
+              "text": "узд апарат купити",
+              "match": "Точна",
+              "ad_group": "2 УЗД · Загальні UA",
+              "spend": 46.57,
+              "imp": 10,
+              "clk": 2,
+              "ctr": 20.0,
+              "cpc": 23.29,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 39.1,
+              "top_is": 30.4
+            },
+            {
+              "text": "портативний узд",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Портативні UA",
+              "spend": 38.8,
+              "imp": 13,
+              "clk": 2,
+              "ctr": 15.38,
+              "cpc": 19.4,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 15.9,
+              "top_is": 12.7
+            },
+            {
+              "text": "аппарат узи",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні RU",
+              "spend": 34.91,
+              "imp": 30,
+              "clk": 2,
+              "ctr": 6.67,
+              "cpc": 17.45,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 29.3,
+              "top_is": 20.7
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 27,
+            "top_share_pct": 94.8
+          }
+        },
+        {
+          "name": "bv | search defibriliatory | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 53.67,
+            "clicks": 4,
+            "ctr": 3.39,
+            "cpc": 13.42,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 53.67,
+              "previous": 25.52,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 118,
+              "previous": 56,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 4,
+              "previous": 3,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 3.39,
+              "previous": 5.36,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 13.42,
+              "previous": 8.51,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 49.08,
+              "previous": 34.51,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 42.22,
+              "previous": 26.79,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 10.67,
+              "previous": 9.99,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "дефібрилятор купити",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 42.17,
+              "imp": 38,
+              "clk": 2,
+              "ctr": 5.26,
+              "cpc": 21.08,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 41.0,
+              "top_is": 36.1
+            },
+            {
+              "text": "corpuls",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Corpuls UA",
+              "spend": 9.25,
+              "imp": 10,
+              "clk": 1,
+              "ctr": 10.0,
+              "cpc": 9.25,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 60.0,
+              "top_is": 50.0
+            },
+            {
+              "text": "азд купити",
+              "match": "Точна",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 2.25,
+              "imp": 7,
+              "clk": 1,
+              "ctr": 14.29,
+              "cpc": 2.25,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 41.7,
+              "top_is": 41.7
+            },
+            {
+              "text": "дефібрилятори",
+              "match": "Точна",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 0.0,
+              "imp": 23,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 23.4,
+              "top_is": 20.3
+            },
+            {
+              "text": "автоматичний зовнішній дефібрилятор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 0.0,
+              "imp": 10,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 41.2,
+              "top_is": 29.4
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 18,
+            "top_share_pct": 100.0
+          }
+        },
+        {
+          "name": "bv | search reabilitacia | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 32.45,
+            "clicks": 2,
+            "ctr": 7.41,
+            "cpc": 16.23,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 32.45,
+              "previous": 0.0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 27,
+              "previous": 8,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 2,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 7.41,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 16.23,
+              "previous": 0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 45.39,
+              "previous": 15.0,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 38.85,
+              "previous": 9.99,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 32.32,
+              "previous": 9.99,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "обладнання для реабілітаційного центру",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · Хода і загальні UA RU",
+              "spend": 16.31,
+              "imp": 1,
+              "clk": 1,
+              "ctr": 100.0,
+              "cpc": 16.31,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 100.0,
+              "top_is": 100.0
+            },
+            {
+              "text": "бігова доріжка для реабілітації",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · Хода і загальні UA RU",
+              "spend": 16.14,
+              "imp": 3,
+              "clk": 1,
+              "ctr": 33.33,
+              "cpc": 16.14,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 50.0,
+              "top_is": 50.0
+            },
+            {
+              "text": "вертикалізатор",
+              "match": "Точна",
+              "ad_group": "4 Реаб · Вертикалізатори UA",
+              "spend": 0.0,
+              "imp": 8,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 33.3,
+              "top_is": 26.7
+            },
+            {
+              "text": "вертикалізатор для дорослих",
+              "match": "Точна",
+              "ad_group": "4 Реаб · Вертикалізатори UA",
+              "spend": 0.0,
+              "imp": 6,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 71.4,
+              "top_is": 57.1
+            },
+            {
+              "text": "вертикализатор купить",
+              "match": "Точна",
+              "ad_group": "4 Реаб · Вертикалізатори RU",
+              "spend": 0.0,
+              "imp": 2,
+              "clk": 0,
+              "ctr": 0.0,
+              "cpc": 0,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 100.0,
+              "top_is": 100.0
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 11,
+            "top_share_pct": 100.0
+          }
+        }
+      ],
+      "chart": {
+        "labels": [
+          "16.11",
+          "17.11",
+          "18.11",
+          "19.11",
+          "20.11",
+          "21.11",
+          "22.11"
+        ],
+        "series": {
+          "spend": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            181.09,
+            471.99,
+            611.23
+          ],
+          "conversions": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cpa": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clicks": [
+            0,
+            0,
+            0,
+            0,
+            11,
+            17,
+            18
+          ],
+          "impressions": [
+            0,
+            2,
+            3,
+            9,
+            294,
+            269,
+            246
+          ],
+          "cpc": [
+            0,
+            0,
+            0,
+            0,
+            16.46,
+            27.76,
+            33.96
+          ],
+          "ctr": [
+            0,
+            0.0,
+            0.0,
+            0.0,
+            3.74,
+            6.32,
+            7.32
+          ],
+          "cr": [
+            0,
+            0,
+            0,
+            0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "label": "23.11-29.11.2026",
+      "period": {
+        "current": {
+          "from": "2026-11-23",
+          "to": "2026-11-29"
+        },
+        "previous": {
+          "from": "2026-11-16",
+          "to": "2026-11-22"
+        }
+      },
+      "kpi": [
+        {
+          "key": "spend",
+          "label": "Бюджет",
+          "value": 7179.88,
+          "unit": "грн",
+          "delta_pct": 467.89,
+          "prev": 1264.31,
+          "delta_inverted": true
+        },
+        {
+          "key": "leads",
+          "label": "Ліди (підтверджені)",
+          "value": 6,
+          "unit": "",
+          "delta_pct": 20.0,
+          "prev": 5,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpl",
+          "label": "Ціна ліда",
+          "value": 1196.65,
+          "unit": "грн",
+          "delta_pct": 373.25,
+          "prev": 252.86,
+          "delta_inverted": true
+        },
+        {
+          "key": "conversions",
+          "label": "Конверсії (основні)",
+          "value": 3,
+          "unit": "",
+          "delta_pct": null,
+          "prev": 0,
+          "delta_inverted": false
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "cpa",
+          "label": "Ціна конверсії",
+          "value": 2393.29,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": null,
+          "delta_inverted": true
+        },
+        {
+          "key": "clicks",
+          "label": "Кліки",
+          "value": 201,
+          "unit": "",
+          "delta_pct": 336.96,
+          "prev": 46,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpc",
+          "label": "CPC (ціна кліку)",
+          "value": 35.72,
+          "unit": "грн",
+          "delta_pct": 29.99,
+          "prev": 27.48,
+          "delta_inverted": true
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "value": 5.88,
+          "unit": "%",
+          "delta_pct": 5.19,
+          "prev": 5.59,
+          "delta_inverted": false
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Бюджет",
+          "current": 7179.88,
+          "previous": 1264.31,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Покази",
+          "current": 3418,
+          "previous": 823,
+          "unit": ""
+        },
+        {
+          "name": "Кліки",
+          "current": 201,
+          "previous": 46,
+          "unit": ""
+        },
+        {
+          "name": "CPC (ціна за клік)",
+          "current": 35.72,
+          "previous": 27.48,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "CTR (клікабельність)",
+          "current": 5.88,
+          "previous": 5.59,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть конверсій (основних)",
+          "current": 3.0,
+          "previous": 0.0,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "Ціна конверсії",
+          "current": 2393.29,
+          "previous": null,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Конверсія сайту",
+          "current": 1.49,
+          "previous": 0.0,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть лідів (підтверджених)",
+          "current": 6,
+          "previous": 5,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "· Дзвінок",
+          "current": 3,
+          "previous": 2,
+          "unit": ""
+        },
+        {
+          "name": "· Заявка на сайті",
+          "current": 3,
+          "previous": 1,
+          "unit": ""
+        },
+        {
+          "name": "· Реклама",
+          "current": 0,
+          "previous": 2,
+          "unit": ""
+        },
+        {
+          "name": "Ціна ліда",
+          "current": 1196.65,
+          "previous": 252.86,
+          "unit": "грн",
+          "delta_inverted": true,
+          "bold": true
+        }
+      ],
+      "actions": [
+        {
+          "name": "Відправка форм",
+          "current": 3.0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Кліки на телефон",
+          "current": 0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Перехід в Instagram",
+          "current": 0,
+          "previous": 0,
+          "unit": ""
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "bv | search uzd ge model | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 2913.63,
+            "clicks": 51,
+            "ctr": 4.87,
+            "cpc": 57.13,
+            "conversions": 3.0,
+            "cpa": 971.21
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 2913.63,
+              "previous": 611.73,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 1047,
+              "previous": 372,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 51,
+              "previous": 19,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 4.87,
+              "previous": 5.11,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 57.13,
+              "previous": 32.2,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 3.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 971.21,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 5.88,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 3.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 69.99,
+              "previous": 68.98,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 59.09,
+              "previous": 55.81,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 35.85,
+              "previous": 22.3,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "versana active",
+              "match": "Точна",
+              "ad_group": "1 GE · Versana",
+              "spend": 618.36,
+              "imp": 32,
+              "clk": 8,
+              "ctr": 25.0,
+              "cpc": 77.3,
+              "conv": 2.0,
+              "cpa": 309.18,
+              "is": 82.6,
+              "top_is": 73.9
+            },
+            {
+              "text": "versana",
+              "match": "Фразова",
+              "ad_group": "1 GE · Versana",
+              "spend": 586.87,
+              "imp": 106,
+              "clk": 10,
+              "ctr": 9.43,
+              "cpc": 58.69,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 88.2,
+              "top_is": 80.9
+            },
+            {
+              "text": "voluson",
+              "match": "Фразова",
+              "ad_group": "1 GE · Voluson",
+              "spend": 518.56,
+              "imp": 389,
+              "clk": 13,
+              "ctr": 3.34,
+              "cpc": 39.89,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 66.2,
+              "top_is": 51.5
+            },
+            {
+              "text": "logiq",
+              "match": "Фразова",
+              "ad_group": "1 GE · LOGIQ",
+              "spend": 464.38,
+              "imp": 186,
+              "clk": 7,
+              "ctr": 3.76,
+              "cpc": 66.34,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 85.4,
+              "top_is": 76.9
+            },
+            {
+              "text": "vivid iq",
+              "match": "Фразова",
+              "ad_group": "1 GE · Vivid",
+              "spend": 209.31,
+              "imp": 26,
+              "clk": 3,
+              "ctr": 11.54,
+              "cpc": 69.77,
+              "conv": 1.0,
+              "cpa": 209.31,
+              "is": 78.9,
+              "top_is": 68.4
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 19,
+            "top_share_pct": 82.3
+          }
+        },
+        {
+          "name": "bv | search uzd zagalna | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 2326.42,
+            "clicks": 74,
+            "ctr": 5.58,
+            "cpc": 31.44,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 2326.42,
+              "previous": 566.46,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 1327,
+              "previous": 306,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 74,
+              "previous": 21,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 5.58,
+              "previous": 6.86,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 31.44,
+              "previous": 26.97,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 51.24,
+              "previous": 41.0,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 41.15,
+              "previous": 32.82,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 11.46,
+              "previous": 9.99,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "узд апарат",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні UA",
+              "spend": 668.04,
+              "imp": 413,
+              "clk": 21,
+              "ctr": 5.08,
+              "cpc": 31.81,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 62.0,
+              "top_is": 51.9
+            },
+            {
+              "text": "портативний узд",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Портативні UA",
+              "spend": 458.59,
+              "imp": 94,
+              "clk": 10,
+              "ctr": 10.64,
+              "cpc": 45.86,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 52.2,
+              "top_is": 37.7
+            },
+            {
+              "text": "узд гінекології",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Гінекологія RU",
+              "spend": 432.84,
+              "imp": 181,
+              "clk": 11,
+              "ctr": 6.08,
+              "cpc": 39.35,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 39.9,
+              "top_is": 31.0
+            },
+            {
+              "text": "ультразвуковий апарат",
+              "match": "Фразова",
+              "ad_group": "2 УЗД · Загальні UA",
+              "spend": 269.33,
+              "imp": 93,
+              "clk": 6,
+              "ctr": 6.45,
+              "cpc": 44.89,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 41.0,
+              "top_is": 36.4
+            },
+            {
+              "text": "портативний узд апарат",
+              "match": "Точна",
+              "ad_group": "2 УЗД · Портативні UA",
+              "spend": 97.78,
+              "imp": 30,
+              "clk": 3,
+              "ctr": 10.0,
+              "cpc": 32.59,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 61.0,
+              "top_is": 46.3
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 37,
+            "top_share_pct": 82.8
+          }
+        },
+        {
+          "name": "bv | search reabilitacia | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 995.43,
+            "clicks": 29,
+            "ctr": 6.76,
+            "cpc": 34.33,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 995.43,
+              "previous": 32.45,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 429,
+              "previous": 27,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 29,
+              "previous": 2,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 6.76,
+              "previous": 7.41,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 34.33,
+              "previous": 16.23,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 39.65,
+              "previous": 45.39,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 29.36,
+              "previous": 38.85,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 15.71,
+              "previous": 32.32,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "реабілітаційне обладнання",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · Хода і загальні UA RU",
+              "spend": 245.38,
+              "imp": 44,
+              "clk": 6,
+              "ctr": 13.64,
+              "cpc": 40.9,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 67.4,
+              "top_is": 53.5
+            },
+            {
+              "text": "оборудование для реабилитации",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · B2B і дитяча RU",
+              "spend": 236.1,
+              "imp": 77,
+              "clk": 5,
+              "ctr": 6.49,
+              "cpc": 47.22,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 29.1,
+              "top_is": 19.9
+            },
+            {
+              "text": "механотерапия",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · B2B і дитяча RU",
+              "spend": 223.18,
+              "imp": 50,
+              "clk": 2,
+              "ctr": 4.0,
+              "cpc": 111.59,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 23.5,
+              "top_is": 15.7
+            },
+            {
+              "text": "тренажер для восстановления ходьбы",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · Хода і загальні UA RU",
+              "spend": 80.53,
+              "imp": 56,
+              "clk": 3,
+              "ctr": 5.36,
+              "cpc": 26.84,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 37.8,
+              "top_is": 26.3
+            },
+            {
+              "text": "hocoma",
+              "match": "Фразова",
+              "ad_group": "4 Реаб · Бренди Hocoma",
+              "spend": 62.41,
+              "imp": 4,
+              "clk": 1,
+              "ctr": 25.0,
+              "cpc": 62.41,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 100.0,
+              "top_is": 100.0
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 20,
+            "top_share_pct": 85.1
+          }
+        },
+        {
+          "name": "bv | search defibriliatory | 102026",
+          "type": "Search",
+          "summary": {
+            "spend": 944.4,
+            "clicks": 47,
+            "ctr": 7.64,
+            "cpc": 20.09,
+            "conversions": 0.0,
+            "cpa": null
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 944.4,
+              "previous": 53.67,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 615,
+              "previous": 118,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 47,
+              "previous": 4,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 7.64,
+              "previous": 3.39,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 20.09,
+              "previous": 13.42,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": null,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 55.69,
+              "previous": 49.08,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 50.8,
+              "previous": 42.22,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 26.85,
+              "previous": 10.67,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "дефібрилятор купити",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 254.29,
+              "imp": 154,
+              "clk": 15,
+              "ctr": 9.74,
+              "cpc": 16.95,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 87.3,
+              "top_is": 83.3
+            },
+            {
+              "text": "портативний дефібрилятор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 223.18,
+              "imp": 63,
+              "clk": 9,
+              "ctr": 14.29,
+              "cpc": 24.8,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 60.0,
+              "top_is": 64.7
+            },
+            {
+              "text": "автоматичний дефібрилятор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні UA",
+              "spend": 143.38,
+              "imp": 82,
+              "clk": 6,
+              "ctr": 7.32,
+              "cpc": 23.9,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 54.8,
+              "top_is": 45.1
+            },
+            {
+              "text": "аппарат слр",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · СЛР RU",
+              "spend": 87.65,
+              "imp": 17,
+              "clk": 4,
+              "ctr": 23.53,
+              "cpc": 21.91,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 27.5,
+              "top_is": 22.5
+            },
+            {
+              "text": "дефибриллятор монитор",
+              "match": "Фразова",
+              "ad_group": "3 Дефіб · Загальні RU",
+              "spend": 46.39,
+              "imp": 39,
+              "clk": 1,
+              "ctr": 2.56,
+              "cpc": 46.39,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 25.0,
+              "top_is": 24.4
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 23,
+            "top_share_pct": 79.9
+          }
+        }
+      ],
+      "chart": {
+        "labels": [
+          "23.11",
+          "24.11",
+          "25.11",
+          "26.11",
+          "27.11",
+          "28.11",
+          "29.11"
+        ],
+        "series": {
+          "spend": [
+            1142.53,
+            1170.82,
+            1107.3,
+            954.17,
+            1355.89,
+            732.04,
+            717.13
+          ],
+          "conversions": [
+            1.0,
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cpa": [
+            1142.53,
+            1170.82,
+            0,
+            954.17,
+            0,
+            0,
+            0
+          ],
+          "clicks": [
+            33,
+            40,
+            27,
+            28,
+            34,
+            20,
+            19
+          ],
+          "impressions": [
+            547,
+            531,
+            423,
+            787,
+            496,
+            367,
+            267
+          ],
+          "cpc": [
+            34.62,
+            29.27,
+            41.01,
+            34.08,
+            39.88,
+            36.6,
+            37.74
+          ],
+          "ctr": [
+            6.03,
+            7.53,
+            6.38,
+            3.56,
+            6.85,
+            5.45,
+            7.12
+          ],
+          "cr": [
+            3.03,
+            2.5,
+            0.0,
+            3.57,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "monthly": []
+}
