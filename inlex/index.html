@@ -600,6 +600,8 @@ function render() {
 // Метаданные всех известных метрик (label, unit) — для легенды графика
 const METRIC_META = {
   spend: {label: 'Бюджет', unit: 'грн'},
+  leads: {label: 'Ліди', unit: ''},
+  cpl: {label: 'Ціна ліда', unit: 'грн'},
   conversions: {label: 'Конверсії', unit: ''},
   cpa: {label: 'Ціна конверсії', unit: 'грн'},
   clicks: {label: 'Кліки', unit: ''},
@@ -645,7 +647,7 @@ function updateKpiActive() {
   });
 }
 
-let selectedSeries = ['spend', 'clicks'];
+let selectedSeries = ['spend', 'leads'];
 function toggleSeries(key) {
   const idx = selectedSeries.indexOf(key);
   if (idx >= 0) {
@@ -855,25 +857,36 @@ function renderChart(chart) {
 
   // Draw lines: series[0..1] используют свои оси; series[2..3] нормализуются по своему max, без осей
   series.forEach((s, seriesIdx) => {
-    const pts = s.data.map((v, i) => ({
+    // null = немає значення в цей день (напр. ціна ліда без лідів) — точку пропускаємо, лінію розриваємо
+    const pts = s.data.map((v, i) => (v == null ? null : {
       x: padL + (chartW / (s.data.length - 1)) * i,
       y: padT + chartH - (v / s.max) * chartH,
     }));
+    const segs = [];
+    pts.forEach(p => {
+      if (!p) { if (segs.length && segs[segs.length - 1].length) segs.push([]); return; }
+      if (!segs.length) segs.push([]);
+      segs[segs.length - 1].push(p);
+    });
     // fill только для первой
     if (seriesIdx === 0) {
-      ctx.beginPath();
-      ctx.moveTo(pts[0].x, padT + chartH);
-      pts.forEach(p => ctx.lineTo(p.x, p.y));
-      ctx.lineTo(pts[pts.length-1].x, padT + chartH);
-      ctx.closePath();
-      const grad = ctx.createLinearGradient(0, padT, 0, padT + chartH);
-      grad.addColorStop(0, s.color + '33'); grad.addColorStop(1, s.color + '00');
-      ctx.fillStyle = grad; ctx.fill();
+      segs.filter(g => g.length > 1).forEach(g => {
+        ctx.beginPath();
+        ctx.moveTo(g[0].x, padT + chartH);
+        g.forEach(p => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(g[g.length - 1].x, padT + chartH);
+        ctx.closePath();
+        const grad = ctx.createLinearGradient(0, padT, 0, padT + chartH);
+        grad.addColorStop(0, s.color + '33'); grad.addColorStop(1, s.color + '00');
+        ctx.fillStyle = grad; ctx.fill();
+      });
     }
-    ctx.beginPath();
-    pts.forEach((p, i) => { if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); });
-    ctx.strokeStyle = s.color; ctx.lineWidth = 2.5; ctx.stroke();
-    pts.forEach(p => {
+    segs.forEach(g => {
+      ctx.beginPath();
+      g.forEach((p, i) => { if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); });
+      ctx.strokeStyle = s.color; ctx.lineWidth = 2.5; ctx.stroke();
+    });
+    pts.filter(Boolean).forEach(p => {
       ctx.beginPath(); ctx.arc(p.x, p.y, 3.5, 0, Math.PI * 2);
       ctx.fillStyle = 'white'; ctx.fill();
       ctx.strokeStyle = s.color; ctx.lineWidth = 2; ctx.stroke();

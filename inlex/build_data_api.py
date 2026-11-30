@@ -280,21 +280,32 @@ def agg_period(metrics_d, actions_d, a, b):
     return {'overall': overall, 'by_camp': by_camp}
 
 
-def daily_chart(metrics_d, a, b):
+def daily_chart(metrics_d, a, b, leads_log):
+    """Денні точки всередині періоду. Відносні метрики без знаменника (ціна ліда в день
+    без лідів, ціна конверсії без конверсій тощо) = None — графік такі точки пропускає, а не малює 0."""
     days, d = [], a
     while d <= b:
         days.append(fmt(d)); d += timedelta(days=1)
-    per = {x: {'cost': 0, 'imp': 0, 'clk': 0, 'conv': 0} for x in days}
+    per = {x: {'cost': 0, 'imp': 0, 'clk': 0, 'conv': 0, 'leads': 0} for x in days}
     for (cid, ds), row in metrics_d.items():
         if ds in per:
             for k in ('cost', 'imp', 'clk', 'conv'):
                 per[ds][k] += row[k]
+    for ld, _ in leads_log:
+        if fmt(ld) in per:
+            per[fmt(ld)]['leads'] += 1
     for o in per.values():
         derive(o)
-    keys = [('spend', 'cost'), ('conversions', 'conv'), ('cpa', 'cpa'), ('clicks', 'clk'),
-            ('impressions', 'imp'), ('cpc', 'cpc'), ('ctr', 'ctr'), ('cr', 'cr')]
+        o['cpl'] = o['cost'] / o['leads'] if o['leads'] else None
+        if not o['conv']: o['cpa'] = None
+        if not o['clk']: o['cpc'] = None; o['cr'] = None
+        if not o['imp']: o['ctr'] = None
+    keys = [('spend', 'cost'), ('leads', 'leads'), ('cpl', 'cpl'), ('conversions', 'conv'),
+            ('cpa', 'cpa'), ('clicks', 'clk'), ('impressions', 'imp'), ('cpc', 'cpc'),
+            ('ctr', 'ctr'), ('cr', 'cr')]
+    r2 = lambda v: None if v is None else round(v, 2)
     return {'labels': [date.fromisoformat(x).strftime('%d.%m') for x in days],
-            'series': {out: [round(per[x][k], 2) for x in days] for out, k in keys}}
+            'series': {out: [r2(per[x][k]) for x in days] for out, k in keys}}
 
 
 # ────── збірка періоду ──────
@@ -478,7 +489,7 @@ def main():
             leads_prev, types_prev = leads_in(leads_log, *prev) if prev else (None, None)
             per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b, primary),
                                types, types_prev)
-            per['chart'] = daily_chart(metrics_d, a, b)
+            per['chart'] = daily_chart(metrics_d, a, b, leads_log)
             if partial:
                 per['partial'] = True
             out.append(per)
