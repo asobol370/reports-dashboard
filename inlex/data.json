@@ -1,12 +1,13 @@
 {
   "client": {
     "name": "INN-LEKS",
-    "logo": "logo-inlex.png"
+    "logo": "logo-inlex.png",
+    "id": "inlex"
   },
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-11-30T15:49:26.386302Z",
+  "updated_at": "2026-11-30T16:06:07.909759Z",
   "source": "google_ads_api",
   "weekly": [
     {

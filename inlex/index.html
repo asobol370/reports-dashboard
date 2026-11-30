@@ -239,6 +239,8 @@
   .camp-details th { font-size: 10px; }
   .camp-details td { font-size: 12px; padding: 8px 12px; }
   .client-card .logo-wrap img.no-filter { filter: none; }
+  .project-btn { display: inline-flex; align-items: center; gap: 7px; }
+  .project-btn img { width: 18px; height: 18px; border-radius: 4px; object-fit: contain; background: #fff; }
   /* широка таблиця ключових слів не повинна розпирати grid-колонку */
   .app > * { min-width: 0; }
   @media (max-width: 900px) { .app { grid-template-columns: minmax(0, 1fr); } }
@@ -256,7 +258,8 @@
   .camp-details .kw-table { border-top: none; }
   .kw-table th { background: var(--surface-2); white-space: nowrap; }
   .kw-table td { white-space: nowrap; }
-  .kw-table td.kw { white-space: normal; min-width: 200px; }
+  .kw-table td.kw { white-space: normal; min-width: 200px; max-width: 280px; }
+  .kw-group { overflow-wrap: anywhere; }
   .kw-text { font-weight: 600; color: var(--text); }
   .kw-match { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 600; background: #eff6ff; color: #1d4ed8; vertical-align: 1px; }
   .kw-match.m-exact { background: #f0fdf4; color: #15803d; }
@@ -378,6 +381,7 @@
         <div class="meta" id="periodMeta">—</div>
       </div>
       <div style="display:flex; gap:12px; align-items:center; flex-wrap: wrap;">
+        <div class="period-toggle project-toggle" id="projectToggle"></div>
         <div class="period-toggle">
           <button class="period-btn active" data-period="weekly">Тиждень</button>
           <button class="period-btn" data-period="monthly">Місяць</button>
@@ -465,6 +469,13 @@
 let DATA = null;
 let currentPeriod = 'weekly';
 let currentPeriodIdx = 0;
+// один власник — кілька проєктів (перемикач у шапці); оголошено до showApp(), бо init() читає одразу
+const PROJECTS = [
+  {id: 'inlex',   name: 'INN-LEKS',          logo: 'logo-inlex.png',   file: 'data.json'},
+  {id: 'protech', name: 'Protech Solutions', logo: 'logo-protech.png', file: 'data-protech.json'},
+];
+let currentProject = PROJECTS[0];
+const DATA_CACHE = {};
 
 const PASSWORD = 'innleks2026';
 const authOk = () => sessionStorage.getItem('inl_auth') === PASSWORD;
@@ -487,41 +498,77 @@ document.getElementById('authForm').addEventListener('submit', e => {
 
 // ============= DATA =============
 
-async function init() {
+// ============= PROJECTS (один власник — кілька проєктів, перемикач у шапці) =============
+
+async function loadProjectData(p) {
+  if (DATA_CACHE[p.id]) return DATA_CACHE[p.id];
+  // inline-data (для офлайн-знімків): {"data.json": {...}, "data-protech.json": {...}}
   const inline = document.getElementById('inline-data');
   if (inline && inline.textContent.trim().length > 2) {
-    try { DATA = JSON.parse(inline.textContent); } catch(e) {}
+    try { const all = JSON.parse(inline.textContent); if (all[p.file]) return (DATA_CACHE[p.id] = all[p.file]); } catch (e) {}
   }
-  if (!DATA) {
-    try {
-      const res = await fetch('data.json?v=' + Date.now(), {cache: 'no-store'});
-      DATA = await res.json();
-    } catch (err) {
-      document.getElementById('app').innerHTML =
-        `<div style="padding:40px;max-width:600px;margin:40px auto;font-family:Inter,sans-serif;">
-          <h2 style="color:#dc2626;">⚠️ Не вдалося завантажити data.json</h2>
-          <p><b>Причина:</b> браузери блокують fetch локальних файлів через <code>file://</code> (CORS).</p>
-          <p><b>Що робити:</b></p>
-          <ul style="line-height:1.8;">
-            <li>Запустити локальний сервер: <code>cd &lt;папка&gt; && python3 -m http.server 8000</code>, потім <code>http://localhost:8000</code></li>
-            <li>Або перетягнути папку на <a href="https://app.netlify.com/drop" target="_blank">app.netlify.com/drop</a></li>
-            <li>Або відкрити через VS Code Live Server extension</li>
-          </ul>
-          <p style="color:#64748b;font-size:13px;">Технічна помилка: ${err.message || err}</p>
-        </div>`;
-      return;
-    }
+  const res = await fetch(p.file + '?v=' + Date.now(), {cache: 'no-store'});
+  if (!res.ok) throw new Error(`${p.file}: HTTP ${res.status}`);
+  return (DATA_CACHE[p.id] = await res.json());
+}
+
+function renderProjectToggle() {
+  document.getElementById('projectToggle').innerHTML = PROJECTS.map(p =>
+    `<button class="period-btn project-btn${p.id === currentProject.id ? ' active' : ''}" data-project="${p.id}">
+       <img src="${p.logo}" alt="">${escapeHtml(p.name)}</button>`).join('');
+  document.querySelectorAll('.project-btn').forEach(b =>
+    b.addEventListener('click', () => { if (b.dataset.project !== currentProject.id) selectProject(b.dataset.project); }));
+}
+
+async function selectProject(id) {
+  const p = PROJECTS.find(x => x.id === id) || PROJECTS[0];
+  let data;
+  try {
+    data = await loadProjectData(p);
+  } catch (err) {
+    document.getElementById('periodMeta').textContent = `⚠️ Не вдалося завантажити дані ${p.name}: ${err.message || err}`;
+    return false;
   }
+  currentProject = p;
+  DATA = data;
+  renderProjectToggle();
   document.getElementById('clientName').textContent = DATA.client.name;
+  document.getElementById('clientLogo').src = p.logo;
+  document.getElementById('clientLogo').parentNode.style.display = '';
   document.getElementById('updatedAt').textContent = formatDate(new Date(DATA.updated_at));
-  currentPeriodIdx = (DATA[currentPeriod] || []).length - 1;
+  document.title = `${DATA.client.name} · Звіт Bohatyrov Marketing`;
+  try {
+    const u = new URL(location.href);
+    if (p.id === PROJECTS[0].id) u.searchParams.delete('p'); else u.searchParams.set('p', p.id);
+    history.replaceState(null, '', u);
+  } catch (e) {}
   // місячний звіт з'являється після першого завершеного місяця
-  if (!(DATA.monthly || []).length) {
-    const mb = document.querySelector('.period-btn[data-period="monthly"]');
-    if (mb) mb.style.display = 'none';
+  const hasMonthly = (DATA.monthly || []).length > 0;
+  const mb = document.querySelector('.period-btn[data-period="monthly"]');
+  if (mb) mb.style.display = hasMonthly ? '' : 'none';
+  if (currentPeriod === 'monthly' && !hasMonthly) {
+    currentPeriod = 'weekly';
+    document.querySelectorAll('.period-btn[data-period]').forEach(b => b.classList.toggle('active', b.dataset.period === 'weekly'));
   }
+  currentPeriodIdx = (DATA[currentPeriod] || []).length - 1;
   populateArchive();
   render();
+  return true;
+}
+
+async function init() {
+  let pid = PROJECTS[0].id;
+  try { pid = new URL(location.href).searchParams.get('p') || pid; } catch (e) {}
+  renderProjectToggle();
+  if (!(await selectProject(pid)) && !(await selectProject(PROJECTS[0].id))) {
+    document.getElementById('app').innerHTML =
+      `<div style="padding:40px;max-width:600px;margin:40px auto;font-family:Inter,sans-serif;">
+        <h2 style="color:#dc2626;">⚠️ Не вдалося завантажити дані звіту</h2>
+        <p>Якщо сторінка відкрита як файл (<code>file://</code>), запустіть локальний сервер:
+        <code>python3 -m http.server 8000</code> і відкрийте <code>http://localhost:8000</code>.</p>
+      </div>`;
+    return;
+  }
   // Пересчитать chart при ресайзе окна
   let resizeTimer;
   window.addEventListener('resize', () => {
@@ -531,9 +578,9 @@ async function init() {
       if (d) renderChart(d.chart, d);
     }, 150);
   });
-  document.querySelectorAll('.period-btn').forEach(btn => {
+  document.querySelectorAll('.period-btn[data-period]').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('.period-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.period-btn[data-period]').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       currentPeriod = btn.dataset.period;
       currentPeriodIdx = (DATA[currentPeriod] || []).length - 1;
@@ -701,6 +748,7 @@ function renderMetrics(metrics, targetId = 'metricsBody') {
 
 function renderKeywords(c) {
   const kws = c.keywords || [];
+  if (c.type !== 'Search') return `<div class="sub-title"><span>${escapeHtml(c.type)}: кампанія без ключових слів — таргетинг автоматичний</span></div>`;
   if (!kws.length) return '<div class="sub-title"><span>Немає даних по ключових словах за період</span></div>';
   const maxSpend = Math.max(...kws.map(k => k.spend), 1);
   const meta = c.keywords_meta || {};

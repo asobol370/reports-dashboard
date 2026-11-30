@@ -1,15 +1,21 @@
 """
-Збирає data.json для дашборду INN-LEKS (Inlex) напряму з Google Ads API.
+Лідген-дашборд одного власника, два проєкти з перемикачем в інтерфейсі (/inlex/):
+  inlex   — INN-LEKS (innleks.com),            customer_id 3682200696 → data.json
+  protech — Protech Solutions (protech-solutions.com.ua), 9218859970 → data-protech.json
+Запуск: python3 build_data_api.py [inlex|protech|all]   (без аргументу = all)
+
 Лідогенерація: без виручки/ROAS.
-Підтверджені ліди — журнал клієнта, Google Sheet LEADS_SHEET_ID, вкладка «Сайт Inn-Leks»:
-кожен рядок = лід, колонка A = дата (дд.мм.рр), C = інструмент (Дзвінок / Заявка на сайті / ...).
-Ліди тижня/місяця = кількість рядків з датою в періоді (звірено з таблицею клієнта 30.11.2026: 4/5/6).
+Підтверджені ліди — журнал клієнта, Google Sheet LEADS_SHEET_ID (одна таблиця на обидва проєкти):
+  inlex   — вкладка «Сайт Inn-Leks»;
+  protech — усі вкладки з «Ліди сайт» у назві (по місяцях, з 06.2025).
+Кожен рядок = лід, A = дата (дд.мм.рр), B = джерело, C = інструмент.
+Ліди тижня/місяця = кількість рядків з датою в періоді (Inlex звірено з таблицею клієнта 30.11.2026: 4/5/6).
 У data.json потрапляють лише кількості, без ПІБ/телефонів.
 
-customer_id 3682200696 («іннлекс», innleks.com)
-Основні конверсії = all_conversions по діях, які ЗАРАЗ primary+included (include_in_conversions_metric),
-за всю історію. НЕ metrics.conversions: generate_lead до ~16.11 помилково був secondary, і
-metrics.conversions за 09–15.11 дає 0 замість 1 (Влад: рахувати як основну, як у його таблиці 1/0/3).
+Основні конверсії = стовпець «Конверсії» Google Ads (metrics.conversions; він враховує й цілі рівня
+кампаній, напр. file_download у Protech) + добір по діях force_primary: all_conversions − conversions.
+Inlex: generate_lead до ~16.11 помилково був secondary → без добору 09–15.11 = 0 замість 1
+(Влад: рахувати як основну, як у його таблиці 1/0/3).
 Розбивка по діях = all_conversions по conversion_action_name (вкл. secondary, напр. click_insta).
 Новий блок vs інші звіти: топ-5 ключових слів кампанії за витратами.
 """
@@ -24,33 +30,72 @@ from google.ads.googleads.client import GoogleAdsClient  # noqa: E402
 from sheets_client import SheetsClient  # noqa: E402
 
 LEADS_SHEET_ID = '1STUBuFhUSYqyAs7mnDT4xpyQ8Q3dNwruuuBuXSkMsIc'
-LEADS_RANGE = "'Сайт Inn-Leks'!A2:C2000"
 
-CID = '3682200696'
 CLIENT = GoogleAdsClient.load_from_storage('/Users/vlad/claude_gads/api mcc/google-ads.yaml')
 GS = CLIENT.get_service('GoogleAdsService')
 HERE = os.path.dirname(os.path.abspath(__file__))
-
-FIRST_MONDAY = date(2026, 11, 9)  # перший тиждень з витратами
-FIRST_MONTH = date(2026, 11, 1)   # місячні звіти — календарні місяці (ліди сайту рахуються з 1-го числа)
 TOP_KEYWORDS = 5
+PS = 'http://www.protech-solutions.com.ua - GA4 (web) '
 
 # Рядки «Конверсії за діями». Кілька дій в одній групі = одна подія різними тегами
 # (GA4 + тег Ads) → беремо MAX, а не суму, щоб не задвоювати.
 # always=True — рядок показується завжди (як у таблиці клієнта), інакше лише якщо є дані.
-ACTION_GROUPS = [
-    ('Відправка форм',      ['innleks (web) generate_lead', 'form_submit'], True),
-    ('Кліки на телефон',    ['click_tel', 'innleks (web) click_phone'],     True),
-    ('Перехід в Instagram', ['innleks (web) click_insta'],                  True),
-    ('Дзвінки з оголошень', ['Дзвінки з оголошень'],                        False),
-    ('Telegram',            ['innleks (web) click_tg (1)'],                 False),
-    ('WhatsApp',            ['innleks (web) click_whatsapp (1)'],           False),
-    ('Viber',               ['innleks (web) click_viber'],                  False),
-    ('Копіювання email',    ['innleks (web) email_copy (1)'],               False),
-    ('Facebook',            ['innleks (web) click_FB'],                     False),
-    ('YouTube',             ['innleks (web) click_youtube'],                False),
-]
-ACTION_TO_GROUP = {a: g for g, acts, _ in ACTION_GROUPS for a in acts}
+PROJECTS = {
+    'inlex': {
+        'name': 'INN-LEKS', 'logo': 'logo-inlex.png', 'out': 'data.json',
+        'cid': '3682200696',
+        # generate_lead до ~16.11 помилково був secondary — Влад: рахувати як основну
+        'force_primary': ['innleks (web) generate_lead'],
+        'first_monday': date(2026, 11, 9),  # перший тиждень з витратами
+        'first_month': date(2026, 11, 1),   # календарні місяці (ліди сайту — з 1-го числа)
+        'leads_tabs': ['Сайт Inn-Leks'],
+        'leads_breakdown_col': 2,           # C = інструмент
+        'action_groups': [
+            ('Відправка форм',      ['innleks (web) generate_lead', 'form_submit'], True),
+            ('Кліки на телефон',    ['click_tel', 'innleks (web) click_phone'],     True),
+            ('Перехід в Instagram', ['innleks (web) click_insta'],                  True),
+            ('Дзвінки з оголошень', ['Дзвінки з оголошень'],                        False),
+            ('Telegram',            ['innleks (web) click_tg (1)'],                 False),
+            ('WhatsApp',            ['innleks (web) click_whatsapp (1)'],           False),
+            ('Viber',               ['innleks (web) click_viber'],                  False),
+            ('Копіювання email',    ['innleks (web) email_copy (1)'],               False),
+            ('Facebook',            ['innleks (web) click_FB'],                     False),
+            ('YouTube',             ['innleks (web) click_youtube'],                False),
+        ],
+    },
+    'protech': {
+        'name': 'Protech Solutions', 'logo': 'logo-protech.png', 'out': 'data-protech.json',
+        'cid': '9218859970',
+        'first_monday': date(2026, 1, 5),
+        'first_month': date(2026, 1, 1),
+        'leads_tabs_contains': 'Ліди сайт',  # помісячні вкладки «<Місяць> [2026] Ліди сайт[ PS]»
+        'leads_breakdown_col': 1,            # B = джерело (Сайт PS / Сайт / E-mail / Telegram …)
+        'action_groups': [
+            ('Відправка форм',             ['form_submit1', PS + 'form_submit'], True),
+            ('Кліки на телефон',           [PS + 'click_tel'], True),
+            ('Binotel: замовлення дзвінка', ['Binotel GetCall - Call requested', PS + 'binotel_gc_call_requested'], True),
+            ('Binotel: контакт у чаті',    ['Binotel Chat - Send contact received', PS + 'binotel_oc_contact_received'], True),
+            ('Binotel: чат відбувся',      [PS + 'binotel_oc_chat_happened'], False),
+            ('Дзвінки з оголошень',        ['Calls from Smart Campaign Ads',
+                                            'Дзвінки з оголошень із розумних кампаній для дзвінків'], False),
+            ('Завантаження файлів',        [PS + 'file_download'], False),
+            ('Перехід в Telegram',         ['переход в TG'], False),
+            ('Форма для лідів (Google)',   ['Форма для лідів (надсилання)'], False),
+        ],
+    },
+}
+
+# Поточний проєкт — виставляється configure(); функції нижче читають ці глобальні
+CID = FIRST_MONDAY = FIRST_MONTH = None
+ACTION_GROUPS, ACTION_TO_GROUP, P = [], {}, {}
+
+
+def configure(pid):
+    global CID, FIRST_MONDAY, FIRST_MONTH, ACTION_GROUPS, ACTION_TO_GROUP, P
+    P = PROJECTS[pid]
+    CID, FIRST_MONDAY, FIRST_MONTH = P['cid'], P['first_monday'], P['first_month']
+    ACTION_GROUPS = P['action_groups']
+    ACTION_TO_GROUP = {a: g for g, acts, _ in ACTION_GROUPS for a in acts}
 
 MATCH_UA = {'EXACT': 'Точна', 'PHRASE': 'Фразова', 'BROAD': 'Широка'}
 CTYPE = {'SEARCH': 'Search', 'PERFORMANCE_MAX': 'PMax', 'DEMAND_GEN': 'Demand Gen',
@@ -139,34 +184,51 @@ def fetch_actions(date_from, date_to):
     return out
 
 
-def fetch_primary_actions():
-    """Назви дій, що зараз входять у стовпець «Конверсії» (primary + included)."""
-    q = """
-      SELECT conversion_action.name FROM conversion_action
-      WHERE conversion_action.include_in_conversions_metric = TRUE
-        AND conversion_action.status = 'ENABLED'
-    """
-    return {r.conversion_action.name for r in GS.search(customer_id=CID, query=q)}
+def _forced_filter():
+    acts = P.get('force_primary') or []
+    return "(" + ", ".join("'" + a.replace("'", "\\'") + "'" for a in acts) + ")" if acts else None
 
 
-def fetch_keyword_primary_conv(date_from, date_to, primary):
-    """{(ad_group_id, criterion_id): основні конверсії} — all_conversions по primary-діях."""
+def fetch_forced_backfill(date_from, date_to):
+    """{(campaign_id, date): all_conversions − conversions} по діях force_primary —
+    дія, яку власник вважає основною, але в історії вона була secondary (не потрапила в «Конверсії»)."""
+    flt = _forced_filter()
+    if not flt:
+        return {}
     q = f"""
-      SELECT ad_group.id, ad_group_criterion.criterion_id, segments.conversion_action_name,
-             metrics.all_conversions
-      FROM keyword_view
+      SELECT segments.date, campaign.id, segments.conversion_action_name, metrics.conversions, metrics.all_conversions
+      FROM campaign
       WHERE segments.date BETWEEN '{fmt(date_from)}' AND '{fmt(date_to)}'
+        AND segments.conversion_action_name IN {flt}
     """
     out = defaultdict(float)
     for r in GS.search(customer_id=CID, query=q):
-        if r.segments.conversion_action_name in primary:
-            out[(r.ad_group.id, r.ad_group_criterion.criterion_id)] += r.metrics.all_conversions
+        out[(r.campaign.id, r.segments.date)] += max(0.0, r.metrics.all_conversions - r.metrics.conversions)
     return out
 
 
-def fetch_keywords(date_from, date_to, primary):
-    """Агреговано за період: {campaign_id: [kw, ...]} відсортовано за витратами."""
-    kconv = fetch_keyword_primary_conv(date_from, date_to, primary)
+def fetch_keyword_backfill(date_from, date_to):
+    """{(ad_group_id, criterion_id): добір по force_primary} для ключових слів."""
+    flt = _forced_filter()
+    if not flt:
+        return {}
+    q = f"""
+      SELECT ad_group.id, ad_group_criterion.criterion_id, segments.conversion_action_name,
+             metrics.conversions, metrics.all_conversions
+      FROM keyword_view
+      WHERE segments.date BETWEEN '{fmt(date_from)}' AND '{fmt(date_to)}'
+        AND segments.conversion_action_name IN {flt}
+    """
+    out = defaultdict(float)
+    for r in GS.search(customer_id=CID, query=q):
+        out[(r.ad_group.id, r.ad_group_criterion.criterion_id)] += max(0.0, r.metrics.all_conversions - r.metrics.conversions)
+    return out
+
+
+def fetch_keywords(date_from, date_to):
+    """Агреговано за період: {campaign_id: [kw, ...]} відсортовано за витратами.
+    Конверсії = metrics.conversions + добір force_primary (як і на рівні кампаній)."""
+    kfix = fetch_keyword_backfill(date_from, date_to)
     q = f"""
       SELECT campaign.id, ad_group.id, ad_group.name, ad_group_criterion.criterion_id,
              ad_group_criterion.keyword.text, ad_group_criterion.keyword.match_type,
@@ -180,7 +242,7 @@ def fetch_keywords(date_from, date_to, primary):
     for r in GS.search(customer_id=CID, query=q):
         m, k = r.metrics, r.ad_group_criterion.keyword
         cost, clk, imp = m.cost_micros / 1e6, m.clicks, m.impressions
-        conv = kconv.get((r.ad_group.id, r.ad_group_criterion.criterion_id), 0.0)
+        conv = m.conversions + kfix.get((r.ad_group.id, r.ad_group_criterion.criterion_id), 0.0)
         by[r.campaign.id].append({
             'text': k.text,
             'match': MATCH_UA.get(k.match_type.name, k.match_type.name.title()),
@@ -199,19 +261,28 @@ def fetch_keywords(date_from, date_to, primary):
 
 
 def fetch_leads():
-    """[(date, інструмент)] з журналу лідів клієнта."""
-    out, bad = [], 0
-    for r in SheetsClient().read(LEADS_SHEET_ID, LEADS_RANGE):
-        if not r or not str(r[0]).strip():
-            continue
-        try:
-            d = datetime.strptime(str(r[0]).strip(), '%d.%m.%y').date()
-        except ValueError:
-            bad += 1
-            continue
-        out.append((d, (r[2].strip() if len(r) > 2 and r[2].strip() else 'Інше')))
+    """[(date, розбивка)] з журналу лідів клієнта (розбивка = колонка leads_breakdown_col)."""
+    sh = SheetsClient()
+    tabs = P.get('leads_tabs') or [t for t in sh.get_titles(LEADS_SHEET_ID) if P['leads_tabs_contains'] in t]
+    col = P['leads_breakdown_col']
+    out, bad, fixed = [], 0, 0
+    for tab in tabs:
+        for r in sh.read(LEADS_SHEET_ID, f"'{tab}'!A2:C3000"):
+            if not r or not str(r[0]).strip():
+                continue
+            try:
+                d = datetime.strptime(str(r[0]).strip(), '%d.%m.%y').date()
+            except ValueError:
+                bad += 1
+                continue
+            if d > _TODAY:  # описка в році (напр. 31.12.26 у грудні-2025) — зсуваємо на рік назад
+                d = d.replace(year=d.year - 1)
+                fixed += 1
+            out.append((d, (r[col].strip() if len(r) > col and r[col].strip() else 'Інше')))
     if bad:
         print(f'  ⚠️ leads: {bad} рядків з нерозпізнаною датою пропущено')
+    if fixed:
+        print(f'  ⚠️ leads: {fixed} дат з майбутнього виправлено на рік назад')
     return out
 
 
@@ -448,9 +519,11 @@ def month_plan():
     return plan
 
 
-def main():
+def build_project(pid):
+    configure(pid)
+    print(f'=== {pid}: {P["name"]} ({CID})')
     leads_log = fetch_leads()
-    print(f'Leads log: {len(leads_log)} rows (sheet «Сайт Inn-Leks»)')
+    print(f'Leads log: {len(leads_log)} rows')
     weeks = weekly_ranges(FIRST_MONDAY, LAST_SUNDAY_END)
     week_plan = [(a, b, weeks[i - 1] if i else None, False) for i, (a, b) in enumerate(weeks)]
     months = month_plan()
@@ -463,16 +536,14 @@ def main():
     actions_d = fetch_actions(full_from, full_to)
     print(f'  {len(metrics_d)} (campaign, day) rows, {len(actions_d)} action rows')
 
-    # Основні конверсії = all_conversions по поточних primary-діях (див. docstring)
-    primary = fetch_primary_actions()
-    print(f'  primary actions: {sorted(primary)}')
-    conv_by = defaultdict(float)
-    for (cid, d, act), v in actions_d.items():
-        if act in primary:
-            conv_by[(cid, d)] += v
-    for key, row in metrics_d.items():
-        row['conv'] = conv_by.get(key, 0.0)
-    for key, v in conv_by.items():  # конверсія в день без рядка метрик — не губимо
+    # Основні конверсії = стовпець «Конверсії» (metrics.conversions) + добір force_primary (див. docstring)
+    backfill = fetch_forced_backfill(full_from, full_to)
+    if backfill:
+        print(f'  force_primary backfill: +{sum(backfill.values()):.0f} conv')
+    for key, v in backfill.items():
+        if key in metrics_d:
+            metrics_d[key]['conv'] += v
+    for key, v in backfill.items():  # конверсія в день без рядка метрик — не губимо
         if key not in metrics_d and v:
             any_row = next((r for (c, _), r in metrics_d.items() if c == key[0]), None)
             metrics_d[key] = {'name': any_row['name'] if any_row else str(key[0]),
@@ -487,7 +558,7 @@ def main():
             agg_prev = agg_period(metrics_d, actions_d, *prev) if prev else None
             leads, types = leads_in(leads_log, a, b)
             leads_prev, types_prev = leads_in(leads_log, *prev) if prev else (None, None)
-            per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b, primary),
+            per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b),
                                types, types_prev)
             per['chart'] = daily_chart(metrics_d, a, b, leads_log)
             if partial:
@@ -496,14 +567,14 @@ def main():
         return out
 
     data = {
-        'client': {'name': 'INN-LEKS', 'logo': 'logo-inlex.png'},
+        'client': {'name': P['name'], 'logo': P['logo'], 'id': pid},
         'agency': {'name': 'Bohatyrov Marketing'},
         'updated_at': datetime.now().isoformat() + 'Z',
         'source': 'google_ads_api',
         'weekly': build_all(week_plan),
         'monthly': build_all(months),
     }
-    path = os.path.join(HERE, 'data.json')
+    path = os.path.join(HERE, P['out'])
     with open(path, 'w') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     print(f'OK: {len(data["weekly"])} weeks, {len(data["monthly"])} months → {path}')
@@ -515,6 +586,12 @@ def main():
         print(f'Latest {kind} ({lw["label"]}{", partial" if lw.get("partial") else ""}): spend={k["spend"]} '
               f'conv={k["conversions"]} leads={k["leads"]} cpl={k["cpl"]} clicks={k["clicks"]} '
               f'campaigns={len(lw["campaigns"])}')
+
+
+def main():
+    arg = sys.argv[1] if len(sys.argv) > 1 else 'all'
+    for pid in (PROJECTS if arg == 'all' else [arg]):
+        build_project(pid)
 
 
 if __name__ == '__main__':
