@@ -30,6 +30,7 @@ GS = CLIENT.get_service('GoogleAdsService')
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 FIRST_MONDAY = date(2026, 11, 9)  # перший тиждень з витратами
+FIRST_MONTH = date(2026, 11, 1)   # місячні звіти — календарні місяці (ліди сайту рахуються з 1-го числа)
 TOP_KEYWORDS = 5
 
 # Рядки «Конверсії за діями». Кілька дій в одній групі = одна подія різними тегами
@@ -280,7 +281,7 @@ def build_period(agg, agg_prev, a, b, prev_range, leads, leads_prev, keywords, l
     p = agg_prev['overall'] if agg_prev else None
 
     cpl = o['cost'] / leads if leads else None
-    cpl_prev = (p['cost'] / leads_prev) if (p and leads_prev) else None
+    cpl_prev = (p['cost'] / leads_prev) if (p and leads_prev and p['cost'] > 0) else None
 
     def kpi(key, label, cur, prv, unit, inverted=False, as_int=False):
         if as_int:
@@ -388,28 +389,52 @@ def build_period(agg, agg_prev, a, b, prev_range, leads, leads_prev, keywords, l
     }
 
 
+def month_plan():
+    """[(a, b, prev_range, partial)] — завершені місяці + поточний «місяць до вчора».
+    Завершений місяць порівнюється з попереднім повним місяцем (для першого — з місяцем
+    до старту реклами: витрат 0, але ліди сайту є). Поточний неповний — з тими ж днями
+    попереднього місяця (1..N vs 1..N), щоб порівняння було чесним."""
+    def prev_full(a):
+        pe = a - timedelta(days=1)
+        return (pe.replace(day=1), pe)
+
+    plan = [(a, b, prev_full(a), False) for a, b in monthly_ranges(FIRST_MONTH, LAST_MONTH_END)]
+    yesterday = _TODAY - timedelta(days=1)
+    cur_start = yesterday.replace(day=1)
+    if cur_start > LAST_MONTH_END and cur_start >= FIRST_MONTH:
+        pa, pe = prev_full(cur_start)
+        n = (yesterday - cur_start).days
+        plan.append((cur_start, yesterday, (pa, min(pa + timedelta(days=n), pe)), True))
+    return plan
+
+
 def main():
     leads_log = fetch_leads()
     print(f'Leads log: {len(leads_log)} rows (sheet «Сайт Inn-Leks»)')
     weeks = weekly_ranges(FIRST_MONDAY, LAST_SUNDAY_END)
-    months = monthly_ranges(FIRST_MONDAY, LAST_MONTH_END)
-    full_to = max([LAST_SUNDAY_END] + [b for _, b in months])
+    week_plan = [(a, b, weeks[i - 1] if i else None, False) for i, (a, b) in enumerate(weeks)]
+    months = month_plan()
 
-    print(f'Fetching {FIRST_MONDAY}..{full_to} ...')
-    metrics_d = fetch_metrics(FIRST_MONDAY, full_to)
-    actions_d = fetch_actions(FIRST_MONDAY, full_to)
+    all_ranges = [(a, b) for a, b, _, _ in week_plan + months] + [p for _, _, p, _ in week_plan + months if p]
+    full_from = min(a for a, _ in all_ranges)
+    full_to = max(b for _, b in all_ranges)
+    print(f'Fetching {full_from}..{full_to} ...')
+    metrics_d = fetch_metrics(full_from, full_to)
+    actions_d = fetch_actions(full_from, full_to)
     print(f'  {len(metrics_d)} (campaign, day) rows, {len(actions_d)} action rows')
 
-    def build_all(ranges):
-        aggs = [agg_period(metrics_d, actions_d, a, b) for a, b in ranges]
+    def build_all(plan):
         out = []
-        for i, (a, b) in enumerate(ranges):
+        for a, b, prev, partial in plan:
+            agg = agg_period(metrics_d, actions_d, a, b)
+            agg_prev = agg_period(metrics_d, actions_d, *prev) if prev else None
             leads, types = leads_in(leads_log, a, b)
-            leads_prev, types_prev = leads_in(leads_log, *ranges[i - 1]) if i else (None, None)
-            per = build_period(aggs[i], aggs[i - 1] if i else None, a, b,
-                               ranges[i - 1] if i else None, leads, leads_prev, fetch_keywords(a, b),
+            leads_prev, types_prev = leads_in(leads_log, *prev) if prev else (None, None)
+            per = build_period(agg, agg_prev, a, b, prev, leads, leads_prev, fetch_keywords(a, b),
                                types, types_prev)
             per['chart'] = daily_chart(metrics_d, a, b)
+            if partial:
+                per['partial'] = True
             out.append(per)
         return out
 
@@ -418,17 +443,21 @@ def main():
         'agency': {'name': 'Bohatyrov Marketing'},
         'updated_at': datetime.now().isoformat() + 'Z',
         'source': 'google_ads_api',
-        'weekly': build_all(weeks),
+        'weekly': build_all(week_plan),
         'monthly': build_all(months),
     }
     path = os.path.join(HERE, 'data.json')
     with open(path, 'w') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    lw = data['weekly'][-1]
-    k = {x['key']: x['value'] for x in lw['kpi'] + lw['kpi_secondary']}
     print(f'OK: {len(data["weekly"])} weeks, {len(data["monthly"])} months → {path}')
-    print(f'Latest week ({lw["label"]}): spend={k["spend"]} conv={k["conversions"]} leads={k["leads"]} '
-          f'cpl={k["cpl"]} clicks={k["clicks"]} campaigns={len(lw["campaigns"])}')
+    for kind in ('weekly', 'monthly'):
+        if not data[kind]:
+            continue
+        lw = data[kind][-1]
+        k = {x['key']: x['value'] for x in lw['kpi'] + lw['kpi_secondary']}
+        print(f'Latest {kind} ({lw["label"]}{", partial" if lw.get("partial") else ""}): spend={k["spend"]} '
+              f'conv={k["conversions"]} leads={k["leads"]} cpl={k["cpl"]} clicks={k["clicks"]} '
+              f'campaigns={len(lw["campaigns"])}')
 
 
 if __name__ == '__main__':

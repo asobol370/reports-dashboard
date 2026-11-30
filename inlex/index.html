@@ -573,7 +573,7 @@ function populateArchive() {
   // новые сверху
   const ordered = list.map((p, i) => ({p, i})).slice().reverse();
   sel.innerHTML = ordered.map(({p, i}) =>
-    `<option value="${i}">${currentPeriod === 'weekly' ? 'Тиждень: ' : 'Місяць: '}${p.label}</option>`
+    `<option value="${i}">${currentPeriod === 'weekly' ? 'Тиждень: ' : 'Місяць: '}${p.label}${p.partial ? ' (триває)' : ''}</option>`
   ).join('');
   sel.value = currentPeriodIdx;
 }
@@ -584,9 +584,10 @@ function render() {
   if (!d) return;
   document.getElementById('pageTitle').textContent = currentPeriod === 'weekly' ? 'Тижневий звіт' : 'Місячний звіт';
   const meta = `${formatDate(d.period.current.from)} — ${formatDate(d.period.current.to)}`;
-  document.getElementById('periodMeta').textContent = d.period.previous
+  document.getElementById('periodMeta').textContent = (d.period.previous
     ? `${meta} · порівняння з ${formatDate(d.period.previous.from)} — ${formatDate(d.period.previous.to)}`
-    : `${meta} · перший період (немає з чим порівнювати)`;
+    : `${meta} · перший період (немає з чим порівнювати)`)
+    + (d.partial ? ' · місяць триває, дані до вчора' : '');
 
   renderKpi(d.kpi, 'kpiGrid');
   renderKpi(d.kpi_secondary || [], 'kpiSecondaryGrid');
