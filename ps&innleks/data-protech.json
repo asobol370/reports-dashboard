@@ -7,7 +7,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-01T09:31:25.463144Z",
+  "updated_at": "2026-12-01T12:30:52.544943Z",
   "source": "google_ads_api",
   "weekly": [
     {
@@ -96259,18 +96259,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 54,
+          "value": 58,
           "unit": "",
-          "delta_pct": -1.82,
+          "delta_pct": 5.45,
           "prev": 55,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 993.54,
+          "value": 925.02,
           "unit": "грн",
-          "delta_pct": -20.66,
+          "delta_pct": -26.13,
           "prev": 1252.2,
           "delta_inverted": true
         },
@@ -96377,20 +96377,20 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 54,
+          "current": 58,
           "previous": 55,
           "unit": "",
           "bold": true
         },
         {
           "name": "· Сайт PS",
-          "current": 30,
+          "current": 31,
           "previous": 27,
           "unit": ""
         },
         {
           "name": "· Сайт",
-          "current": 21,
+          "current": 24,
           "previous": 23,
           "unit": ""
         },
@@ -96414,7 +96414,7 @@
         },
         {
           "name": "Ціна ліда",
-          "current": 993.54,
+          "current": 925.02,
           "previous": 1252.2,
           "unit": "грн",
           "delta_inverted": true,
@@ -97206,7 +97206,7 @@
             2,
             0,
             0,
-            0
+            4
           ],
           "cpl": [
             null,
@@ -97238,7 +97238,7 @@
             838.64,
             null,
             null,
-            null
+            676.19
           ],
           "conversions": [
             5.53,
