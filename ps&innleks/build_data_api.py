@@ -1,5 +1,5 @@
 """
-Лідген-дашборд одного власника, два проєкти з перемикачем в інтерфейсі (/inlex/):
+Лідген-дашборд одного власника, два проєкти з перемикачем в інтерфейсі (/ps&innleks/, з 01.12.2026; /inlex/ і /protech/ — редіректи):
   inlex   — INN-LEKS (innleks.com),            customer_id 3682200696 → data.json
   protech — Protech Solutions (protech-solutions.com.ua), 9218859970 → data-protech.json
 Запуск: python3 build_data_api.py [inlex|protech|all]   (без аргументу = all)

@@ -13,8 +13,9 @@
 | `/minelly/` | Minelly Coffee (кава) | 1392573958 | `minelly2026` |
 | `/kancbaza/` | Kancbaza (канцтовари) | 7320619864 + Horoshop API + Meta CSV | `kancbaza2026` |
 | `/stream-market/` | Stream Market (інструменти) | 9496496231 | `stream2026` |
-| `/inlex/` | INN-LEKS + Protech Solutions (один власник, перемикач проєктів у шапці; `?p=protech`) | 3682200696 / 9218859970 + ліди з Google Sheet | `innleks2026` |
-| `/protech/` | → редірект на `/inlex/?p=protech` | — | — |
+| `/ps&innleks/` | INN-LEKS + Protech Solutions (один власник, перемикач проєктів у шапці; `?p=protech`) | 3682200696 / 9218859970 + ліди з Google Sheet | `innleks2026` |
+| `/protech/` | → редірект на `/ps&innleks/?p=protech` | — | — |
+| `/inlex/` | → редірект на `/ps&innleks/` (старий адрес, 01.12.2026) | — | — |
 
 ## Структура репо
 
