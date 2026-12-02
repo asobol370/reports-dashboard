@@ -21,6 +21,9 @@ from datetime import datetime, date, timedelta
 sys.path.insert(0, '/Users/vlad/claude_gads/api mcc')
 from google.ads.googleads.client import GoogleAdsClient  # noqa: E402
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import categories  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 GOOGLE_CID = '7320619864'
@@ -75,9 +78,9 @@ def horoshop_token():
         return json.loads(r.read())['response']['token']
 
 
-def horoshop_daily(token, date_from, date_to):
-    daily = defaultdict(lambda: {'orders': 0, 'revenue': 0.0, 'total': 0})
-    offset = 0
+def horoshop_orders(token, date_from, date_to):
+    """Сирі замовлення Horoshop за період (усі статуси)."""
+    out, offset = [], 0
     while True:
         req = urllib.request.Request(
             f'https://{HOROSHOP_DOMAIN}/api/orders/get/',
@@ -86,16 +89,41 @@ def horoshop_daily(token, date_from, date_to):
             headers={'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=60) as r:
             batch = json.loads(r.read()).get('response', {}).get('orders', [])
-        for o in batch:
-            d = o['stat_created'][:10]
-            daily[d]['total'] += 1
-            if int(o['stat_status']) in SUCCESS_STATUSES:
-                daily[d]['orders'] += 1
-                daily[d]['revenue'] += float(o['total_sum'])
+        out += batch
         if len(batch) < 1000:
             break
         offset += 1000
+    return out
+
+
+def horoshop_daily(orders):
+    daily = defaultdict(lambda: {'orders': 0, 'revenue': 0.0, 'total': 0})
+    for o in orders:
+        d = o['stat_created'][:10]
+        daily[d]['total'] += 1
+        if int(o['stat_status']) in SUCCESS_STATUSES:
+            daily[d]['orders'] += 1
+            daily[d]['revenue'] += float(o['total_sum'])
     return daily
+
+
+def horoshop_catalog(token):
+    """{артикул: 'шлях/категорії'} для всього каталогу (для блоку категорій)."""
+    out, offset = {}, 0
+    while True:
+        req = urllib.request.Request(
+            f'https://{HOROSHOP_DOMAIN}/api/catalog/export/',
+            data=json.dumps({'token': token, 'offset': offset, 'limit': 500,
+                             'includedParams': ['article', 'parent']}).encode(),
+            headers={'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            ps = json.loads(r.read()).get('response', {}).get('products', [])
+        for p in ps:
+            out[p['article']] = categories.norm_path((p.get('parent') or {}).get('value'))
+        if len(ps) < 500:
+            break
+        offset += 500
+    return out
 
 
 # ─── Google ───
@@ -393,8 +421,9 @@ def main():
     full_to = max(LAST_SUNDAY, LAST_MONTH_END)
 
     print(f'Horoshop orders {full_from}..{full_to}...')
-    shop_d = horoshop_daily(token, full_from, full_to)
-    print(f'  {sum(v["orders"] for v in shop_d.values())} successful orders')
+    orders = horoshop_orders(token, full_from, full_to)
+    shop_d = horoshop_daily(orders)
+    print(f'  {len(orders)} orders, {sum(v["orders"] for v in shop_d.values())} successful')
 
     print('Google Ads...')
     g_daily = google_daily(full_from, full_to)
@@ -411,7 +440,23 @@ def main():
         return out
 
     weekly = build_all(weekly_ranges(FIRST_MONDAY, LAST_SUNDAY))
-    monthly = build_all(monthly_ranges(FIRST_MONTH_DAY, LAST_MONTH_END))
+    m_ranges = monthly_ranges(FIRST_MONTH_DAY, LAST_MONTH_END)
+    monthly = build_all(m_ranges)
+
+    # ─── блок «Категорії товарів» (тільки місяці) ───
+    print('Horoshop catalog (categories)...')
+    catalog = horoshop_catalog(token)
+    print(f'  {len(catalog)} products')
+    gs = GoogleAdsClient.load_from_storage('/Users/vlad/claude_gads/api mcc/google-ads.yaml').get_service('GoogleAdsService')
+    raws = []
+    for a, b in m_ranges:
+        spv = categories.google_products(gs, GOOGLE_CID, fmt(a), fmt(b))
+        raws.append(categories.raw_month(a, b, orders, catalog, spv, g_daily, meta_for(meta_rows, a, b)))
+    for i, (mo, raw) in enumerate(zip(monthly, raws)):
+        mo['categories'] = categories.build_block(raw, raws[i - 1] if i > 0 else None)
+        ch = mo['categories']['checks']
+        print(f"  {mo['label']}: spend diff {ch['spend_diff']}, fact diff {ch['fact_diff']}, "
+              f"unalloc {mo['categories']['unallocated']['spend_pct']}%")
 
     out = {
         'client': {'name': 'Kancbaza', 'logo': 'logo-kancbaza.png'},
