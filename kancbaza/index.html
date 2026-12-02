@@ -1187,7 +1187,7 @@ function renderCategories(c) {
   c.rows.forEach(r => {
     const nameSub = r.other
       ? `<span class="sub" title="${escapeHtml(r.members.join(', '))}">${escapeHtml(r.members.slice(0, 4).join(', '))}${r.members.length > 4 ? ' та ін.' : ''}</span>`
-      : (r.spend_campaign > 0.5 ? `<span class="sub">вкл. ${uah(r.spend_campaign)} — кампанія під категорію</span>` : '');
+      : (r.spend_campaign > 0.5 ? `<span class="sub">вкл. ${uah(r.spend_campaign)} — покази кампаній під категорію поза товарами</span>` : '');
     html += `<tr class="${r.below_breakeven ? 'below' : ''}">
       <td class="name">${escapeHtml(r.name)}${nameSub}</td>
       <td class="right num"><b>${n0(r.spend)}</b><span class="sub">${pctSmall(r.spend_pct)} витрат</span></td>
@@ -1201,7 +1201,7 @@ function renderCategories(c) {
   });
 
   html += `<tr class="grp">
-      <td class="name">Не розподілено<span class="sub">бренд / загальні / Meta / не-товарний показ — не прив'язується до товару</span></td>
+      <td class="name">Не розподілено<span class="sub">бренд / Meta / інше — не прив'язується до категорії</span></td>
       <td class="right num">${n0(U.spend)}<span class="sub">${pctSmall(U.spend_pct)} витрат</span></td>
       <td class="right" style="white-space:normal;max-width:130px;">${dash('Продажі з цих кампаній уже враховані у фактичній виручці категорій вище')}<span class="sub" style="white-space:normal;">продажі вже в категоріях вище</span></td>
       <td class="right">${dash()}</td><td class="right">${dash()}</td><td class="right">${dash()}</td>
@@ -1235,7 +1235,7 @@ function renderCategories(c) {
   const paperM = Object.entries(CFG.margins || {}).map(([k, v]) => `${k.split(' (')[0].toLowerCase()} — ${Math.round(v * 100)}% (беззбитковість ${Math.round(100 / v)}%)`).join('; ');
   html += `<div class="cat-notes">
     <p><b>Виручка Horoshop</b> — усі успішні замовлення магазину за місяць (статуси «Узгоджено», «Доставляється», «Виконано»; скасовані не враховуються), з будь-якого джерела: реклама, пошук, прямі заходи, повторні покупці. Сума ділиться по позиціях замовлення (з урахуванням знижок), а не вся йде в одну категорію. Разом — та сама «Виручка (Horoshop)», що й угорі звіту.</p>
-    <p><b>Витрати по категорії — оцінка.</b> Товарна частина PMax і Shopping (${pctSmall(shopPart)} бюджету) рахується точно — по товарах, на які клікали. Пошукові кампанії, створені під конкретну категорію (наприклад, «папір B2B»), віднесено до неї. Бренд, Пакунок Школяра, показ загальних PMax поза товарною стрічкою і Meta до товару не прив'язуються — вони в рядку «Не розподілено» і по категоріях не розмазуються. Тому ROAS окремої категорії — оцінка зверху (особливо там, де реклами майже немає, а продажі є), а чесний підсумок — рядок «Разом».</p>
+    <p><b>Витрати по категорії — оцінка.</b> Товарна частина PMax і Shopping (${pctSmall(shopPart)} бюджету) рахується точно — по товарах, на які клікали. Кампанії, що працюють під одну категорію (наприклад, «папір B2B», Пакунок Школяра, PMax тільки зі шкільними товарами), віднесено до неї повністю — разом із показами поза товарною стрічкою. Бренд і Meta до категорії не прив'язуються — вони в рядку «Не розподілено» і по категоріях не розмазуються. Тому ROAS окремої категорії — оцінка зверху (особливо там, де реклами майже немає, а продажі є), а чесний підсумок — рядок «Разом».</p>
     <p><b>Беззбитковість.</b> ROAS беззбитковості = 1 / маржа. Маржа за замовчуванням ${Math.round(CFG.margin_default * 100)}% (беззбитковість ${Math.round(100 / CFG.margin_default)}%)${paperM ? '; ' + paperM : ''}. Маржинальний результат ≈ виручка × маржа − витрати на рекламу. <span style="color:var(--neg);font-weight:600;">Червоним</span> — категорії, де фактичний ROAS нижчий за беззбитковість.</p>
   </div>`;
   document.getElementById('catCard').innerHTML = html;

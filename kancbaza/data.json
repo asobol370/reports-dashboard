@@ -6,7 +6,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-02T13:31:46.008456Z",
+  "updated_at": "2026-12-02T14:34:52.404714Z",
   "source": "horoshop_api + google_ads_api + meta_csv",
   "weekly": [
     {
@@ -21634,24 +21634,24 @@
             "name": "Школа",
             "other": false,
             "members": [],
-            "spend": 21755.29,
+            "spend": 68793.49,
             "spend_shop": 21755.29,
-            "spend_campaign": 0.0,
-            "spend_pct": 15.0,
-            "cab": 218885.05,
+            "spend_campaign": 47038.2,
+            "spend_pct": 47.6,
+            "cab": 687737.29,
             "fact": 851277.64,
             "fact_wip": 0.0,
             "fact_pct": 79.7,
             "orders": 484,
             "lines": 9141,
             "units": 31401,
-            "roas_cab": 1006.0,
-            "roas_fact": 3913.0,
+            "roas_cab": 1000.0,
+            "roas_fact": 1237.0,
             "low_spend": false,
             "margin": 0.47,
             "breakeven_roas": 213.0,
             "below_breakeven": false,
-            "margin_result": 378345.0,
+            "margin_result": 331307.0,
             "prev_spend": null,
             "prev_fact": null,
             "d_spend": null,
@@ -21913,10 +21913,10 @@
           }
         ],
         "unallocated": {
-          "spend": 109125.1,
-          "spend_pct": 75.4,
-          "cab": 967776.56,
-          "roas_cab": 887.0,
+          "spend": 62086.9,
+          "spend_pct": 42.9,
+          "cab": 498924.33,
+          "roas_cab": 804.0,
           "d_spend": null,
           "parts": [
             {
@@ -21954,28 +21954,6 @@
               "d_spend": null
             },
             {
-              "name": "Загальні PMax: показ поза товарною стрічкою",
-              "spend": 44338.37,
-              "spend_pct": 30.6,
-              "cab": 451190.65,
-              "roas_cab": 1018.0,
-              "campaigns": [
-                {
-                  "name": "BV | pmax general | 210426",
-                  "spend": 42216.15,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                },
-                {
-                  "name": "BV | pmax general other geo | 100726",
-                  "spend": 2122.22,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                }
-              ],
-              "d_spend": null
-            },
-            {
               "name": "Інші PMax: показ поза товарною стрічкою",
               "spend": 12828.2,
               "spend_pct": 8.9,
@@ -22004,22 +21982,6 @@
               "d_spend": null
             },
             {
-              "name": "Пакунок Школяра (замовлення з різних категорій)",
-              "spend": 2699.83,
-              "spend_pct": 1.9,
-              "cab": 17661.58,
-              "roas_cab": 654.0,
-              "campaigns": [
-                {
-                  "name": "BV | Search | Пакунок Школяра | 260326",
-                  "spend": 2699.83,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                }
-              ],
-              "d_spend": null
-            },
-            {
               "name": "Бренд (пошук за назвою магазину)",
               "spend": 2200.01,
               "spend_pct": 1.5,
@@ -22037,7 +21999,26 @@
             }
           ]
         },
-        "allocated_by_campaign": [],
+        "allocated_by_campaign": [
+          {
+            "campaign": "BV | Search | Пакунок Школяра | 260326",
+            "row": "Школа",
+            "spend": 2699.83,
+            "how": "назва кампанії"
+          },
+          {
+            "campaign": "BV | pmax general | 210426",
+            "row": "Школа",
+            "spend": 42216.15,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | pmax general other geo | 100726",
+            "row": "Школа",
+            "spend": 2122.22,
+            "how": "100% товарних витрат кампанії"
+          }
+        ],
         "meta": null,
         "total": {
           "has_meta": true,
@@ -23234,27 +23215,27 @@
             "name": "Школа",
             "other": false,
             "members": [],
-            "spend": 23637.2,
+            "spend": 76513.42,
             "spend_shop": 23637.2,
-            "spend_campaign": 0.0,
-            "spend_pct": 19.3,
-            "cab": 424895.64,
+            "spend_campaign": 52876.22,
+            "spend_pct": 62.6,
+            "cab": 1726962.09,
             "fact": 2495813.8,
             "fact_wip": 0.0,
             "fact_pct": 87.0,
             "orders": 1304,
             "lines": 26184,
             "units": 79811,
-            "roas_cab": 1798.0,
-            "roas_fact": 10559.0,
+            "roas_cab": 2257.0,
+            "roas_fact": 3262.0,
             "low_spend": false,
             "margin": 0.47,
             "breakeven_roas": 213.0,
             "below_breakeven": false,
-            "margin_result": 1149395.0,
-            "prev_spend": 21755.29,
+            "margin_result": 1096519.0,
+            "prev_spend": 68793.49,
             "prev_fact": 851277.64,
-            "d_spend": 8.7,
+            "d_spend": 11.2,
             "d_fact": 193.2
           },
           {
@@ -23383,34 +23364,12 @@
           }
         ],
         "unallocated": {
-          "spend": 96162.9,
-          "spend_pct": 78.7,
-          "cab": 2346904.86,
-          "roas_cab": 2441.0,
-          "d_spend": -11.9,
+          "spend": 43286.68,
+          "spend_pct": 35.4,
+          "cab": 1044838.41,
+          "roas_cab": 2414.0,
+          "d_spend": -30.3,
           "parts": [
-            {
-              "name": "Загальні PMax: показ поза товарною стрічкою",
-              "spend": 45870.97,
-              "spend_pct": 37.5,
-              "cab": 936638.66,
-              "roas_cab": 2042.0,
-              "campaigns": [
-                {
-                  "name": "BV | pmax general | 210426",
-                  "spend": 42630.81,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                },
-                {
-                  "name": "BV | pmax general other geo | 100726",
-                  "spend": 3240.16,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 98
-                }
-              ],
-              "d_spend": 3.5
-            },
             {
               "name": "Meta Ads (звіт Meta не ділить витрати по товарах)",
               "spend": 29337.14,
@@ -23462,22 +23421,6 @@
               "d_spend": -5.4
             },
             {
-              "name": "Пакунок Школяра (замовлення з різних категорій)",
-              "spend": 7005.25,
-              "spend_pct": 5.7,
-              "cab": 365427.79,
-              "roas_cab": 5216.0,
-              "campaigns": [
-                {
-                  "name": "BV | Search | Пакунок Школяра | 260326",
-                  "spend": 7005.25,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                }
-              ],
-              "d_spend": 159.5
-            },
-            {
               "name": "Бренд (пошук за назвою магазину)",
               "spend": 1816.35,
               "spend_pct": 1.5,
@@ -23495,7 +23438,26 @@
             }
           ]
         },
-        "allocated_by_campaign": [],
+        "allocated_by_campaign": [
+          {
+            "campaign": "BV | Search | Пакунок Школяра | 260326",
+            "row": "Школа",
+            "spend": 7005.25,
+            "how": "назва кампанії"
+          },
+          {
+            "campaign": "BV | pmax general | 210426",
+            "row": "Школа",
+            "spend": 42630.81,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | pmax general other geo | 100726",
+            "row": "Школа",
+            "spend": 3240.16,
+            "how": "98% товарних витрат кампанії"
+          }
+        ],
         "meta": null,
         "total": {
           "has_meta": true,
@@ -25019,27 +24981,27 @@
             "name": "Школа",
             "other": false,
             "members": [],
-            "spend": 30195.8,
+            "spend": 74497.71,
             "spend_shop": 30195.8,
-            "spend_campaign": 0.0,
-            "spend_pct": 23.3,
-            "cab": 227328.49,
+            "spend_campaign": 44301.92,
+            "spend_pct": 57.5,
+            "cab": 545941.56,
             "fact": 460820.04,
             "fact_wip": 0.0,
             "fact_pct": 61.7,
             "orders": 383,
             "lines": 3015,
             "units": 14960,
-            "roas_cab": 753.0,
-            "roas_fact": 1526.0,
+            "roas_cab": 733.0,
+            "roas_fact": 619.0,
             "low_spend": false,
             "margin": 0.47,
             "breakeven_roas": 213.0,
             "below_breakeven": false,
-            "margin_result": 186390.0,
-            "prev_spend": 23637.2,
+            "margin_result": 142088.0,
+            "prev_spend": 76513.42,
             "prev_fact": 2495813.8,
-            "d_spend": 27.7,
+            "d_spend": -2.6,
             "d_fact": -81.5
           },
           {
@@ -25324,34 +25286,12 @@
           }
         ],
         "unallocated": {
-          "spend": 75852.89,
-          "spend_pct": 58.6,
-          "cab": 490195.37,
-          "roas_cab": 646.0,
-          "d_spend": -21.1,
+          "spend": 31550.97,
+          "spend_pct": 24.4,
+          "cab": 171582.3,
+          "roas_cab": 544.0,
+          "d_spend": -27.1,
           "parts": [
-            {
-              "name": "Пакунок Школяра (замовлення з різних категорій)",
-              "spend": 27117.64,
-              "spend_pct": 20.9,
-              "cab": 199216.77,
-              "roas_cab": 735.0,
-              "campaigns": [
-                {
-                  "name": "BV | Пакунок Школяра | PMax not feed | 020926",
-                  "spend": 15766.41,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                },
-                {
-                  "name": "BV | Search | Пакунок Школяра | 260326",
-                  "spend": 11351.23,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                }
-              ],
-              "d_spend": 287.1
-            },
             {
               "name": "Meta Ads (звіт Meta не ділить витрати по товарах)",
               "spend": 23374.61,
@@ -25393,28 +25333,6 @@
               "d_spend": -20.3
             },
             {
-              "name": "Загальні PMax: показ поза товарною стрічкою",
-              "spend": 17184.28,
-              "spend_pct": 13.3,
-              "cab": 119396.3,
-              "roas_cab": 695.0,
-              "campaigns": [
-                {
-                  "name": "BV | pmax general | 210426",
-                  "spend": 9402.39,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                },
-                {
-                  "name": "BV | pmax general other geo | 100726",
-                  "spend": 7781.88,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 85
-                }
-              ],
-              "d_spend": -62.5
-            },
-            {
               "name": "Інші PMax: показ поза товарною стрічкою",
               "spend": 5999.07,
               "spend_pct": 4.6,
@@ -25448,7 +25366,32 @@
             }
           ]
         },
-        "allocated_by_campaign": [],
+        "allocated_by_campaign": [
+          {
+            "campaign": "BV | Search | Пакунок Школяра | 260326",
+            "row": "Школа",
+            "spend": 11351.23,
+            "how": "назва кампанії"
+          },
+          {
+            "campaign": "BV | pmax general | 210426",
+            "row": "Школа",
+            "spend": 9402.39,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | pmax general other geo | 100726",
+            "row": "Школа",
+            "spend": 7781.88,
+            "how": "85% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | Пакунок Школяра | PMax not feed | 020926",
+            "row": "Школа",
+            "spend": 15766.41,
+            "how": "назва кампанії"
+          }
+        ],
         "meta": null,
         "total": {
           "has_meta": true,
@@ -26897,27 +26840,27 @@
             "name": "Школа",
             "other": false,
             "members": [],
-            "spend": 29688.09,
+            "spend": 85201.73,
             "spend_shop": 29688.09,
-            "spend_campaign": 0.0,
-            "spend_pct": 26.1,
-            "cab": 163870.51,
+            "spend_campaign": 55513.64,
+            "spend_pct": 74.9,
+            "cab": 548646.88,
             "fact": 375827.21,
             "fact_wip": 0.0,
             "fact_pct": 53.4,
             "orders": 279,
             "lines": 2483,
             "units": 10965,
-            "roas_cab": 552.0,
-            "roas_fact": 1266.0,
+            "roas_cab": 644.0,
+            "roas_fact": 441.0,
             "low_spend": false,
             "margin": 0.47,
             "breakeven_roas": 213.0,
             "below_breakeven": false,
-            "margin_result": 146951.0,
-            "prev_spend": 30195.8,
+            "margin_result": 91437.0,
+            "prev_spend": 74497.71,
             "prev_fact": 460820.04,
-            "d_spend": -1.7,
+            "d_spend": 14.4,
             "d_fact": -18.4
           },
           {
@@ -27202,56 +27145,12 @@
           }
         ],
         "unallocated": {
-          "spend": 60596.41,
-          "spend_pct": 53.2,
-          "cab": 454189.22,
-          "roas_cab": 750.0,
-          "d_spend": -20.1,
+          "spend": 5082.76,
+          "spend_pct": 4.5,
+          "cab": 69412.85,
+          "roas_cab": 1366.0,
+          "d_spend": -83.9,
           "parts": [
-            {
-              "name": "Пакунок Школяра (замовлення з різних категорій)",
-              "spend": 35869.39,
-              "spend_pct": 31.5,
-              "cab": 242636.61,
-              "roas_cab": 676.0,
-              "campaigns": [
-                {
-                  "name": "BV | Пакунок Школяра | PMax not feed | 020926",
-                  "spend": 19321.07,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                },
-                {
-                  "name": "BV | Search | Пакунок Школяра | 260326",
-                  "spend": 16548.33,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                }
-              ],
-              "d_spend": 32.3
-            },
-            {
-              "name": "Загальні PMax: показ поза товарною стрічкою",
-              "spend": 19644.25,
-              "spend_pct": 17.3,
-              "cab": 142139.75,
-              "roas_cab": 724.0,
-              "campaigns": [
-                {
-                  "name": "BV | pmax general other geo | 100726",
-                  "spend": 14787.13,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                },
-                {
-                  "name": "BV | pmax general | 210426",
-                  "spend": 4857.12,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                }
-              ],
-              "d_spend": 14.3
-            },
             {
               "name": "Meta Ads (звіт Meta не ділить витрати по товарах)",
               "spend": 4085.3,
@@ -27304,6 +27203,30 @@
         },
         "allocated_by_campaign": [
           {
+            "campaign": "BV | Search | Пакунок Школяра | 260326",
+            "row": "Школа",
+            "spend": 16548.33,
+            "how": "назва кампанії"
+          },
+          {
+            "campaign": "BV | pmax general | 210426",
+            "row": "Школа",
+            "spend": 4857.12,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | pmax general other geo | 100726",
+            "row": "Школа",
+            "spend": 14787.13,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | Пакунок Школяра | PMax not feed | 020926",
+            "row": "Школа",
+            "spend": 19321.07,
+            "how": "назва кампанії"
+          },
+          {
             "campaign": "bv | cosmetics | pmax feed only | 261026",
             "row": "Косметика та аксесуари",
             "spend": 40.73,
@@ -27340,7 +27263,7 @@
         "checks": {
           "ad_spend_google_plus_meta": 113821.54,
           "rows_plus_unalloc_spend": 113821.54,
-          "spend_diff": -0.0,
+          "spend_diff": 0.0,
           "cab_google_plus_meta": 728922.39,
           "rows_plus_unalloc_cab": 728922.39,
           "shop_revenue_orders_total_sum": 703420.02,
@@ -29001,27 +28924,27 @@
             "name": "Школа",
             "other": false,
             "members": [],
-            "spend": 16124.92,
+            "spend": 57930.96,
             "spend_shop": 16124.92,
-            "spend_campaign": 0.0,
-            "spend_pct": 16.7,
-            "cab": 56177.85,
+            "spend_campaign": 41806.04,
+            "spend_pct": 60.1,
+            "cab": 309245.6,
             "fact": 248988.52,
             "fact_wip": 77.45,
             "fact_pct": 46.4,
             "orders": 173,
             "lines": 1292,
             "units": 8648,
-            "roas_cab": 348.0,
-            "roas_fact": 1544.0,
+            "roas_cab": 534.0,
+            "roas_fact": 430.0,
             "low_spend": false,
             "margin": 0.47,
             "breakeven_roas": 213.0,
             "below_breakeven": false,
-            "margin_result": 100900.0,
-            "prev_spend": 29688.09,
+            "margin_result": 59094.0,
+            "prev_spend": 85201.73,
             "prev_fact": 375827.21,
-            "d_spend": -45.7,
+            "d_spend": -32.0,
             "d_fact": -33.7
           },
           {
@@ -29305,56 +29228,12 @@
           }
         ],
         "unallocated": {
-          "spend": 49293.28,
-          "spend_pct": 51.1,
-          "cab": 304796.56,
-          "roas_cab": 618.0,
-          "d_spend": -18.7,
+          "spend": 7487.24,
+          "spend_pct": 7.8,
+          "cab": 51728.82,
+          "roas_cab": 691.0,
+          "d_spend": 47.3,
           "parts": [
-            {
-              "name": "Загальні PMax: показ поза товарною стрічкою",
-              "spend": 24977.74,
-              "spend_pct": 25.9,
-              "cab": 177145.02,
-              "roas_cab": 709.0,
-              "campaigns": [
-                {
-                  "name": "BV | pmax general other geo | 100726",
-                  "spend": 17663.46,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                },
-                {
-                  "name": "BV | pmax general | 210426",
-                  "spend": 7314.28,
-                  "shop_top_row": "Школа",
-                  "shop_top_share": 100
-                }
-              ],
-              "d_spend": 27.2
-            },
-            {
-              "name": "Пакунок Школяра (замовлення з різних категорій)",
-              "spend": 16828.3,
-              "spend_pct": 17.4,
-              "cab": 75922.73,
-              "roas_cab": 451.0,
-              "campaigns": [
-                {
-                  "name": "BV | Search | Пакунок Школяра | 260326",
-                  "spend": 16179.66,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                },
-                {
-                  "name": "BV | Пакунок Школяра | PMax not feed | 020926",
-                  "spend": 648.64,
-                  "shop_top_row": null,
-                  "shop_top_share": 0
-                }
-              ],
-              "d_spend": -53.1
-            },
             {
               "name": "Meta Ads (звіт Meta не ділить витрати по товарах)",
               "spend": 6047.06,
@@ -29402,6 +29281,30 @@
           ]
         },
         "allocated_by_campaign": [
+          {
+            "campaign": "BV | Search | Пакунок Школяра | 260326",
+            "row": "Школа",
+            "spend": 16179.66,
+            "how": "назва кампанії"
+          },
+          {
+            "campaign": "BV | pmax general | 210426",
+            "row": "Школа",
+            "spend": 7314.28,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | pmax general other geo | 100726",
+            "row": "Школа",
+            "spend": 17663.46,
+            "how": "100% товарних витрат кампанії"
+          },
+          {
+            "campaign": "BV | Пакунок Школяра | PMax not feed | 020926",
+            "row": "Школа",
+            "spend": 648.64,
+            "how": "назва кампанії"
+          },
           {
             "campaign": "bv | cosmetics | pmax feed only | 261026",
             "row": "Косметика та аксесуари",
@@ -29451,7 +29354,7 @@
         "checks": {
           "ad_spend_google_plus_meta": 96457.38,
           "rows_plus_unalloc_spend": 96457.38,
-          "spend_diff": -0.0,
+          "spend_diff": 0.0,
           "cab_google_plus_meta": 529754.11,
           "rows_plus_unalloc_cab": 529754.11,
           "shop_revenue_orders_total_sum": 536559.28,
