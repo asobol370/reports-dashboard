@@ -8,11 +8,13 @@ Kancbaza — блок «Категорії товарів: витрати на �
       – кампанія явно під категорію (CAMPAIGN_ROW_RULES) → в цю категорію;
       – PMax/Shopping, у якої ≥ DOMINANT_SHARE товарних витрат в одній категорії → залишок туди ж;
       – решта → «Не розподілено» з підрядками (бренд / Пакунок / загальні PMax / інше).
-  • Meta — CSV без розбивки по товарах → окремий рядок «Meta (без розбивки)».
+  • Meta — CSV без розбивки по товарах → підрядок «Не розподілено».
+  • Разом витрати = Google + Meta = «Витрати на рекламу» у KPI дашборду.
 
-ФАКТИЧНА ВІДДАЧА (Horoshop):
-  • замовлення місяця з utm_source=google + utm_medium cpc/ppc/paid, статуси як у дашборді (2,3,6);
+ФАКТИЧНА ВІДДАЧА (Horoshop) — рішення Влада 02.12.2026: ЗАГАЛЬНА виручка, не тільки utm google:
+  • усі замовлення місяця зі статусами як у дашборді (2,3,6), з будь-якого джерела;
     скасовані (4) не враховуються; статус 2 «в роботі» показується окремо (wip).
+    Разом = «Виручка (Horoshop)» у KPI дашборду.
   • виручка рахується ПО ПОЗИЦІЯХ замовлення за категорією товару; якщо на замовлення діяла
     знижка/купон — позиції пропорційно масштабуються до total_sum.
 """
@@ -54,13 +56,12 @@ DOMINANT_SHARE = 0.90
 # 4) решта → «Не розподілено».
 UNALLOC_PMAX = 'Інші PMax: показ поза товарною стрічкою'
 UNALLOC_OTHER = 'Інші пошукові / загальні кампанії'
+UNALLOC_META = 'Meta Ads (звіт Meta не ділить витрати по товарах)'
 
 ROAS_MIN_SPEND = 300   # грн: менше — ROAS не показуємо (реклама майже не крутилась, цифра без сенсу)
 
 SUCCESS_STATUSES = {2, 3, 6}
 WIP_STATUSES = {2}
-GOOGLE_PAID = lambda s, m: s == 'google' and m in ('cpc', 'ppc', 'paid')
-META_PAID = lambda s, m: s in ('facebook', 'instagram', 'fb', 'ig') and m in ('cpc', 'ppc', 'paid')
 
 
 # ─────────── helpers ───────────
@@ -182,22 +183,24 @@ def raw_month(a, b, orders, catalog, spv, g_daily, meta_hits):
         u['campaigns'].append({'name': c['name'], 'spend': round(rest_spend, 2),
                                'shop_top_row': top_row, 'shop_top_share': round(top_share * 100)})
 
-    # 4) фактична виручка по позиціях
-    g_orders = []
-    meta_fact = {'fact': 0.0, 'orders': 0}
+    # 3b) Meta — без розбивки по товарах
+    meta_spend = meta_cab = 0.0
+    if meta_hits:
+        u = unalloc[UNALLOC_META]
+        for r in meta_hits:
+            meta_spend += r['spend']
+            meta_cab += r['revenue']
+            u['campaigns'].append({'name': r['campaign'], 'spend': round(r['spend'], 2),
+                                   'shop_top_row': None, 'shop_top_share': 0})
+        u['spend'] += meta_spend
+        u['cab'] += meta_cab
+
+    # 4) фактична виручка по позиціях — усі успішні замовлення (будь-яке джерело)
+    s_orders = []
     for o in orders:
         if o['stat_created'][:10] not in days or int(o['stat_status']) not in SUCCESS_STATUSES:
             continue
-        an = o.get('analytics') or {}
-        src = (an.get('utm_source') or '').lower()
-        med = (an.get('utm_medium') or '').lower()
-        if META_PAID(src, med):
-            meta_fact['fact'] += float(o['total_sum'])
-            meta_fact['orders'] += 1
-            continue
-        if not GOOGLE_PAID(src, med):
-            continue
-        g_orders.append(o)
+        s_orders.append(o)
         lines = [p for p in o.get('products') or [] if float(p.get('total_price') or 0) > 0 or p.get('type') == 'product']
         lsum = sum(float(p.get('total_price') or 0) for p in lines)
         k = sdiv(float(o['total_sum']), lsum) if lsum else 0
@@ -213,25 +216,25 @@ def raw_month(a, b, orders, catalog, spv, g_daily, meta_hits):
             r['lines'] += 1
             r['units'] += int(p.get('quantity') or 0)
 
-    meta = None
-    if meta_hits is not None:
-        meta = {'spend': sum(r['spend'] for r in meta_hits), 'cab': sum(r['revenue'] for r in meta_hits), **meta_fact}
-
+    google_spend = sum(c['spend'] for c in camp.values())
+    google_cab = sum(c['cab'] for c in camp.values())
     return {
-        'rows': rows, 'unalloc': unalloc, 'allocated_campaigns': allocated_campaigns, 'meta': meta,
-        'google_spend': sum(c['spend'] for c in camp.values()),
-        'google_cab': sum(c['cab'] for c in camp.values()),
-        'google_fact': sum(float(o['total_sum']) for o in g_orders),
-        'google_wip': sum(float(o['total_sum']) for o in g_orders if int(o['stat_status']) in WIP_STATUSES),
-        'google_orders': len(g_orders),
+        'rows': rows, 'unalloc': unalloc, 'allocated_campaigns': allocated_campaigns,
+        'has_meta': bool(meta_hits),
+        'google_spend': google_spend, 'meta_spend': meta_spend,
+        'total_spend': google_spend + meta_spend,
+        'total_cab': google_cab + meta_cab,
+        'fact': sum(float(o['total_sum']) for o in s_orders),
+        'wip': sum(float(o['total_sum']) for o in s_orders if int(o['stat_status']) in WIP_STATUSES),
+        'orders_n': len(s_orders),
         'shop_spend': sum(s['spend'] for s in shop_by_camp.values()),
     }
 
 
 # ─────────── фінальний блок для data.json ───────────
 def build_block(cur, prev):
-    tot_spend = cur['google_spend']
-    tot_fact = cur['google_fact']
+    tot_spend = cur['total_spend']
+    tot_fact = cur['fact']
 
     # мінорні категорії → «Інші категорії» (за поточним місяцем; попередній групуємо так само)
     main_rows = set()
@@ -314,35 +317,19 @@ def build_block(cur, prev):
 
     margin_total_x = sum(r['margin_x_fact'] for r in gc.values())
     wm = sdiv(margin_total_x, tot_fact)
-    prev_tot = prev['google_spend'] if prev else None
-    prev_fact = prev['google_fact'] if prev else None
-
-    meta = None
-    if cur['meta']:
-        mm = cur['meta']
-        pm = (prev or {}).get('meta') or None
-        meta = {
-            'spend': round(mm['spend'], 2), 'cab': round(mm['cab'], 2),
-            'fact': round(mm['fact'], 2), 'orders': mm['orders'],
-            'roas_cab': round(sdiv(mm['cab'], mm['spend']) * 100, 0) if mm['spend'] else None,
-            'roas_fact': round(sdiv(mm['fact'], mm['spend']) * 100, 0) if mm['spend'] else None,
-            'margin': MARGIN_DEFAULT, 'breakeven_roas': round(100 / MARGIN_DEFAULT, 0),
-            'below_breakeven': bool(mm['spend'] and sdiv(mm['fact'], mm['spend']) < 1 / MARGIN_DEFAULT),
-            'margin_result': round(mm['fact'] * MARGIN_DEFAULT - mm['spend'], 0),
-            'd_spend': pct_delta(mm['spend'], pm['spend']) if pm else None,
-            'd_fact': pct_delta(mm['fact'], pm['fact']) if pm else None,
-        }
+    prev_tot = prev['total_spend'] if prev else None
+    prev_fact = prev['fact'] if prev else None
 
     rows_spend = sum(r['spend'] for r in gc.values())
     rows_fact = sum(r['fact'] for r in gc.values())
     rows_cab = sum(r['cab'] for r in gc.values())
     checks = {
-        'google_spend': round(tot_spend, 2),
+        'ad_spend_google_plus_meta': round(tot_spend, 2),
         'rows_plus_unalloc_spend': round(rows_spend + un_spend, 2),
         'spend_diff': round(tot_spend - rows_spend - un_spend, 2),
-        'google_cab': round(cur['google_cab'], 2),
+        'cab_google_plus_meta': round(cur['total_cab'], 2),
         'rows_plus_unalloc_cab': round(rows_cab + un_cab, 2),
-        'google_fact_orders_total_sum': round(tot_fact, 2),
+        'shop_revenue_orders_total_sum': round(tot_fact, 2),
         'rows_fact': round(rows_fact, 2),
         'fact_diff': round(tot_fact - rows_fact, 2),
     }
@@ -357,13 +344,15 @@ def build_block(cur, prev):
             'parts': un_parts,
         },
         'allocated_by_campaign': cur['allocated_campaigns'],
-        'meta': meta,
+        'meta': None,
         'total': {
-            'spend': round(tot_spend, 2), 'cab': round(cur['google_cab'], 2),
-            'fact': round(tot_fact, 2), 'fact_wip': round(cur['google_wip'], 2),
-            'orders': cur['google_orders'],
+            'has_meta': cur['has_meta'],
+            'spend': round(tot_spend, 2), 'google_spend': round(cur['google_spend'], 2),
+            'meta_spend': round(cur['meta_spend'], 2), 'cab': round(cur['total_cab'], 2),
+            'fact': round(tot_fact, 2), 'fact_wip': round(cur['wip'], 2),
+            'orders': cur['orders_n'],
             'shop_spend_pct': round(sdiv(cur['shop_spend'], tot_spend) * 100, 1),
-            'roas_cab': round(sdiv(cur['google_cab'], tot_spend) * 100, 0),
+            'roas_cab': round(sdiv(cur['total_cab'], tot_spend) * 100, 0),
             'roas_fact': round(sdiv(tot_fact, tot_spend) * 100, 0),
             'margin': round(wm, 3),
             'breakeven_roas': round(100 / wm, 0) if wm else None,

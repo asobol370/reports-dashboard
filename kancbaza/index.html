@@ -529,7 +529,7 @@
     <div class="section" id="categories" style="display:none;">
       <div class="section-header">
         <div class="section-title">Категорії товарів: витрати на рекламу → фактична віддача</div>
-        <div class="section-note">Google Ads + замовлення Horoshop · Δ vs попередній місяць</div>
+        <div class="section-note">Google Ads + Meta + замовлення Horoshop · Δ vs попередній місяць</div>
       </div>
       <div class="card" id="catCard"></div>
     </div>
@@ -1157,8 +1157,8 @@ function renderCategories(c) {
 
   let html = `
     <div class="cat-summary">
-      <div class="cat-stat"><small>Витрати Google Ads</small><b>${uah(T.spend)}</b><span>${chip(T.d_spend, true)} до попер. місяця</span></div>
-      <div class="cat-stat"><small>Факт. виручка з Google (Horoshop)</small><b>${uah(T.fact)}</b><span>${T.orders} замовлень · ${chip(T.d_fact)}</span></div>
+      <div class="cat-stat"><small>Витрати на рекламу${T.has_meta ? ' (Google + Meta)' : ' (Google)'}</small><b>${uah(T.spend)}</b><span>${chip(T.d_spend, true)} до попер. місяця</span></div>
+      <div class="cat-stat"><small>Виручка Horoshop (усі замовлення)</small><b>${uah(T.fact)}</b><span>${T.orders} замовлень · ${chip(T.d_fact)}</span></div>
       <div class="cat-stat"><small>ROAS фактичний</small><b>${fmtNum(T.roas_fact)}%</b><span>беззбитковість ${fmtNum(T.breakeven_roas)}% (сер. маржа ${Math.round(T.margin * 100)}%)</span></div>
       <div class="cat-stat"><small>Маржинальний результат</small><b class="${T.margin_result >= 0 ? 'res-pos' : 'res-neg'}">${signed(T.margin_result)}</b><span>≈ виручка × маржа − реклама</span></div>
     </div>
@@ -1175,15 +1175,15 @@ function renderCategories(c) {
     <table class="cat-table">
       <thead><tr>
         <th>Категорія</th>
-        <th class="right" title="Витрати Google Ads на категорію, грн">Витрати<br>Google, грн</th>
-        <th class="right" title="Цінність конверсій за Google Ads (по товару, на який клікнули), грн">Цінність<br>Google, грн</th>
+        <th class="right" title="Витрати Google Ads на категорію, грн (Meta не ділиться по товарах — вона в «Не розподілено»)">Витрати<br>реклами, грн</th>
+        <th class="right" title="Цінність конверсій за даними рекламного кабінету (Google — по товару, на який клікнули), грн">Цінність<br>кабінет, грн</th>
         <th class="right" title="ROAS за даними кабінету Google Ads">ROAS<br>кабінет</th>
-        <th class="right" title="Фактична виручка з замовлень Horoshop (мітка google / cpc), грн">Факт. виручка<br>Horoshop, грн</th>
-        <th class="right" title="Фактична виручка / витрати; поруч — ROAS беззбитковості">ROAS<br>фактичний</th>
+        <th class="right" title="Виручка категорії з усіх успішних замовлень Horoshop за місяць, грн">Виручка<br>Horoshop, грн</th>
+        <th class="right" title="Виручка Horoshop категорії / витрати реклами на неї; поруч — ROAS беззбитковості">ROAS<br>фактичний</th>
         <th class="right" title="Замовлень з цією категорією · позицій · проданих одиниць">Замовл. · поз.<br>· одиниць</th>
-        <th class="right" title="≈ фактична виручка × маржа − витрати на рекламу, грн">Марж.<br>результат, грн</th>
+        <th class="right" title="≈ виручка × маржа − витрати на рекламу, грн">Марж.<br>результат, грн</th>
         <th class="right" title="Зміна витрат до попереднього місяця">Δ<br>витрат</th>
-        <th class="right" title="Зміна фактичної виручки до попереднього місяця">Δ факт.<br>виручки</th>
+        <th class="right" title="Зміна виручки Horoshop до попереднього місяця">Δ<br>виручки</th>
       </tr></thead><tbody>`;
 
   c.rows.forEach(r => {
@@ -1205,7 +1205,7 @@ function renderCategories(c) {
   });
 
   html += `<tr class="grp">
-      <td class="name">Не розподілено<span class="sub">бренд / загальні / не-товарний показ — не прив'язується до товару</span></td>
+      <td class="name">Не розподілено<span class="sub">бренд / загальні / Meta / не-товарний показ — не прив'язується до товару</span></td>
       <td class="right num">${n0(U.spend)}<span class="sub">${pctSmall(U.spend_pct)} витрат</span></td>
       <td class="right num">${n0(U.cab)}</td>
       <td class="right num">${U.roas_cab == null ? dash() : fmtNum(U.roas_cab) + '%'}</td>
@@ -1228,7 +1228,7 @@ function renderCategories(c) {
   });
 
   html += `<tr class="total">
-      <td class="name">Разом Google Ads</td>
+      <td class="name">Разом${T.has_meta ? ' (Google + Meta)' : ' (Google Ads)'}</td>
       <td class="right num">${n0(T.spend)}<span class="sub">100%</span></td>
       <td class="right num">${n0(T.cab)}</td>
       <td class="right num">${fmtNum(T.roas_cab)}%</td>
@@ -1240,30 +1240,14 @@ function renderCategories(c) {
       <td class="right">${chip(T.d_fact)}</td>
     </tr>`;
 
-  if (c.meta) {
-    const M = c.meta;
-    html += `<tr class="spacer"><td colspan="10"></td></tr>
-    <tr class="meta-row ${M.below_breakeven ? 'below' : ''}">
-      <td class="name"><img class="ch-logo" src="${CH_LOGOS.meta}" alt="">Meta Ads (без розбивки)<span class="sub">звіт Meta не ділить витрати по товарах; факт — замовлення з міткою facebook</span></td>
-      <td class="right num"><b>${n0(M.spend)}</b></td>
-      <td class="right num">${n0(M.cab)}</td>
-      <td class="right num">${M.roas_cab == null ? dash() : fmtNum(M.roas_cab) + '%'}</td>
-      <td class="right num"><b>${n0(M.fact)}</b></td>
-      <td class="right num">${M.roas_fact == null ? dash() : `<span class="roas-chip ${M.below_breakeven ? 'roas-bad' : 'roas-ok'}">${fmtNum(M.roas_fact)}%</span><span class="sub">беззбит. ${fmtNum(M.breakeven_roas)}%</span>`}</td>
-      <td class="right num">${M.orders} замовл.</td>
-      <td class="right num">${res(M.margin_result)}<span class="sub">${marginTxt(M.margin)}</span></td>
-      <td class="right">${chip(M.d_spend, true)}</td>
-      <td class="right">${chip(M.d_fact)}</td>
-    </tr>`;
-  }
   html += `</tbody></table></div>`;
 
   const paperM = Object.entries(CFG.margins || {}).map(([k, v]) => `${k.split(' (')[0].toLowerCase()} — ${Math.round(v * 100)}% (беззбитковість ${Math.round(100 / v)}%)`).join('; ');
   html += `<div class="cat-notes">
-    <p><b>Витрати по категорії — оцінка.</b> Товарна частина PMax і Shopping (${pctSmall(shopPart)} бюджету) рахується точно — по товарах, на які клікали. Пошукові кампанії, створені під конкретну категорію (наприклад, «папір B2B»), віднесено до неї. Бренд, Пакунок Школяра і показ загальних PMax поза товарною стрічкою до товару не прив'язуються — вони в рядку «Не розподілено» і по категоріях не розмазуються. Тому ROAS окремої категорії — оцінка зверху, а чесний підсумок — рядок «Разом Google Ads».</p>
-    <p><b>Чому «кабінетна» і фактична віддача різняться.</b> Google приписує покупку товару, по якому клікнули. Horoshop показує, що купили насправді: людина клікає на зошит, а в кошик кладе ще фарби і рюкзак (крос-продажі). Крім того, Horoshop зараховує замовлення останній utm-мітці перед покупкою.</p>
-    <p><b>Фактична виручка</b> — замовлення Horoshop з міткою google / cpc, статуси «Узгоджено», «Доставляється», «Виконано»; скасовані не враховуються. Сума ділиться по позиціях замовлення (з урахуванням знижок), а не вся йде в одну категорію.</p>
-    <p><b>Беззбитковість.</b> ROAS беззбитковості = 1 / маржа. Маржа за замовчуванням ${Math.round(CFG.margin_default * 100)}% (беззбитковість ${Math.round(100 / CFG.margin_default)}%)${paperM ? '; ' + paperM : ''}. Маржинальний результат ≈ фактична виручка × маржа − витрати на рекламу. <span style="color:var(--neg);font-weight:600;">Червоним</span> — категорії, де фактичний ROAS нижчий за беззбитковість.</p>
+    <p><b>Виручка Horoshop</b> — усі успішні замовлення магазину за місяць (статуси «Узгоджено», «Доставляється», «Виконано»; скасовані не враховуються), з будь-якого джерела: реклама, пошук, прямі заходи, повторні покупці. Сума ділиться по позиціях замовлення (з урахуванням знижок), а не вся йде в одну категорію. Разом — та сама «Виручка (Horoshop)», що й угорі звіту.</p>
+    <p><b>Витрати по категорії — оцінка.</b> Товарна частина PMax і Shopping (${pctSmall(shopPart)} бюджету) рахується точно — по товарах, на які клікали. Пошукові кампанії, створені під конкретну категорію (наприклад, «папір B2B»), віднесено до неї. Бренд, Пакунок Школяра, показ загальних PMax поза товарною стрічкою і Meta до товару не прив'язуються — вони в рядку «Не розподілено» і по категоріях не розмазуються. Тому ROAS окремої категорії — оцінка зверху (особливо там, де реклами майже немає, а продажі є), а чесний підсумок — рядок «Разом».</p>
+    <p><b>Чому кабінетна і фактична віддача різняться.</b> Кабінет Google приписує покупку товару, по якому клікнули, і бачить лише свої конверсії. Horoshop показує, що продано насправді: людина клікає на зошит, а в кошик кладе ще фарби і рюкзак (крос-продажі), плюс замовлення, що прийшли не з реклами.</p>
+    <p><b>Беззбитковість.</b> ROAS беззбитковості = 1 / маржа. Маржа за замовчуванням ${Math.round(CFG.margin_default * 100)}% (беззбитковість ${Math.round(100 / CFG.margin_default)}%)${paperM ? '; ' + paperM : ''}. Маржинальний результат ≈ виручка × маржа − витрати на рекламу. <span style="color:var(--neg);font-weight:600;">Червоним</span> — категорії, де фактичний ROAS нижчий за беззбитковість.</p>
   </div>`;
   document.getElementById('catCard').innerHTML = html;
 }
