@@ -1,0 +1,376 @@
+{
+  "totals": {
+    "players": 11,
+    "websites": 11,
+    "advertisers": 11,
+    "ads_30d": 445,
+    "active_ads": 211
+  },
+  "topAdFormats": [
+    {
+      "format": "image",
+      "count": 235,
+      "pct": 0.5281
+    },
+    {
+      "format": "text",
+      "count": 166,
+      "pct": 0.373
+    },
+    {
+      "format": "video",
+      "count": 44,
+      "pct": 0.0989
+    }
+  ],
+  "topCompetitors": [
+    {
+      "website": "radiokava.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=radiokava.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR11388149181693558785",
+          "name": "Евгений Бручко",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR11388149181693558785?region=UA"
+        }
+      ],
+      "active": 59
+    },
+    {
+      "website": "gemini.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=gemini.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR00401341913304662017",
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «КОМПАНІЯ «ФУД ПАК»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR00401341913304662017?region=UA"
+        }
+      ],
+      "active": 36
+    },
+    {
+      "website": "goracoffee.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=goracoffee.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR14961752960571277313",
+          "name": "Тарас Шевченко",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR14961752960571277313?region=UA"
+        }
+      ],
+      "active": 26
+    },
+    {
+      "website": "onelove.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=onelove.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR06046742009153060865",
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСЮ «КАВА ІНДАСТРІ УКРАЇНА»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR06046742009153060865?region=UA"
+        }
+      ],
+      "active": 24
+    },
+    {
+      "website": "royal-life.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=royal-life.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR15578424210312134657",
+          "name": "⁨Ірина Салівончук⁩",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR15578424210312134657?region=UA"
+        }
+      ],
+      "active": 21
+    },
+    {
+      "website": "idealistcoffee.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=idealistcoffee.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR06835643414558539777",
+          "name": "ТОВ «САНЕКО ТРЕЙД»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR06835643414558539777?region=UA"
+        }
+      ],
+      "active": 16
+    },
+    {
+      "website": "coffeeme.com.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=coffeeme.com.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR17182012097802797057",
+          "name": "Novikov Yevhen",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR17182012097802797057?region=UA"
+        }
+      ],
+      "active": 12
+    },
+    {
+      "website": "coffee-ucc.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=coffee-ucc.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR07646408789070970881",
+          "name": "Поліщук Олена",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR07646408789070970881?region=UA"
+        }
+      ],
+      "active": 9
+    },
+    {
+      "website": "s-linecoffeecompany.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=s-linecoffeecompany.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR10356020161953136641",
+          "name": "Дмитро Петренко",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR10356020161953136641?region=UA"
+        }
+      ],
+      "active": 4
+    },
+    {
+      "website": "craft-coffee.com.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=craft-coffee.com.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR06828829741001211905",
+          "name": "Попов Дмитро",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR06828829741001211905?region=UA"
+        }
+      ],
+      "active": 2
+    },
+    {
+      "website": "kyivcityroast.com.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=kyivcityroast.com.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR13297939272129576961",
+          "name": "ТзОВ \"Київська міська ростерія\"",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR13297939272129576961?region=UA"
+        }
+      ],
+      "active": 2
+    }
+  ],
+  "risingCompetitors": [
+    {
+      "website": "gemini.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=gemini.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR00401341913304662017",
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «КОМПАНІЯ «ФУД ПАК»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR00401341913304662017?region=UA"
+        }
+      ],
+      "new": 4
+    },
+    {
+      "website": "goracoffee.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=goracoffee.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR14961752960571277313",
+          "name": "Тарас Шевченко",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR14961752960571277313?region=UA"
+        }
+      ],
+      "new": 3
+    },
+    {
+      "website": "onelove.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=onelove.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR06046742009153060865",
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСЮ «КАВА ІНДАСТРІ УКРАЇНА»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR06046742009153060865?region=UA"
+        }
+      ],
+      "new": 2
+    },
+    {
+      "website": "idealistcoffee.com",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=idealistcoffee.com",
+      "advertisers": [
+        {
+          "advertiserId": "AR06835643414558539777",
+          "name": "ТОВ «САНЕКО ТРЕЙД»",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR06835643414558539777?region=UA"
+        }
+      ],
+      "new": 2
+    },
+    {
+      "website": "radiokava.ua",
+      "adsTransparencyLink": "https://adstransparency.google.com/?region=UA&domain=radiokava.ua",
+      "advertisers": [
+        {
+          "advertiserId": "AR11388149181693558785",
+          "name": "Евгений Бручко",
+          "advertiserLink": "https://adstransparency.google.com/advertiser/AR11388149181693558785?region=UA"
+        }
+      ],
+      "new": 1
+    }
+  ],
+  "topMediaAds": [
+    {
+      "creativeId": "CR14771463489629192193",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR14771463489629192193",
+      "approxDaysShown": 1142
+    },
+    {
+      "creativeId": "CR16369382226447564801",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR16369382226447564801",
+      "approxDaysShown": 980
+    },
+    {
+      "creativeId": "CR07546489432946245633",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR07546489432946245633",
+      "approxDaysShown": 978
+    },
+    {
+      "creativeId": "CR08942859923092406273",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR08942859923092406273",
+      "approxDaysShown": 924
+    },
+    {
+      "creativeId": "CR11487560958583242753",
+      "website": "coffeeme.com.ua",
+      "advertiserName": "Novikov Yevhen",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR17182012097802797057/creative/CR11487560958583242753",
+      "approxDaysShown": 906
+    },
+    {
+      "creativeId": "CR15450525375636963329",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR15450525375636963329",
+      "approxDaysShown": 900
+    },
+    {
+      "creativeId": "CR06533185959238828033",
+      "website": "royal-life.ua",
+      "advertiserName": "⁨Ірина Салівончук⁩",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR15578424210312134657/creative/CR06533185959238828033",
+      "approxDaysShown": 888
+    },
+    {
+      "creativeId": "CR05730709390571339777",
+      "website": "coffeeme.com.ua",
+      "advertiserName": "Novikov Yevhen",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR17182012097802797057/creative/CR05730709390571339777",
+      "approxDaysShown": 878
+    },
+    {
+      "creativeId": "CR15563399366738706433",
+      "website": "coffee-ucc.com",
+      "advertiserName": "Поліщук Олена",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR07646408789070970881/creative/CR15563399366738706433",
+      "approxDaysShown": 704
+    },
+    {
+      "creativeId": "CR02367462131915292673",
+      "website": "coffee-ucc.com",
+      "advertiserName": "Поліщук Олена",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR07646408789070970881/creative/CR02367462131915292673",
+      "approxDaysShown": 703
+    }
+  ],
+  "trendingMediaAds": [
+    {
+      "creativeId": "CR15541943385165135873",
+      "website": "gemini.ua",
+      "advertiserName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «КОМПАНІЯ «ФУД ПАК»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR00401341913304662017/creative/CR15541943385165135873"
+    },
+    {
+      "creativeId": "CR01937485903576432641",
+      "website": "gemini.ua",
+      "advertiserName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «КОМПАНІЯ «ФУД ПАК»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR00401341913304662017/creative/CR01937485903576432641"
+    },
+    {
+      "creativeId": "CR03619042290896470017",
+      "website": "goracoffee.com",
+      "advertiserName": "Тарас Шевченко",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR14961752960571277313/creative/CR03619042290896470017"
+    },
+    {
+      "creativeId": "CR18203127661755105281",
+      "website": "onelove.ua",
+      "advertiserName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСЮ «КАВА ІНДАСТРІ УКРАЇНА»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR06046742009153060865/creative/CR18203127661755105281"
+    },
+    {
+      "creativeId": "CR12907288125130145793",
+      "website": "onelove.ua",
+      "advertiserName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСЮ «КАВА ІНДАСТРІ УКРАЇНА»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR06046742009153060865/creative/CR12907288125130145793"
+    },
+    {
+      "creativeId": "CR05369934293780922369",
+      "website": "goracoffee.com",
+      "advertiserName": "Тарас Шевченко",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR14961752960571277313/creative/CR05369934293780922369"
+    },
+    {
+      "creativeId": "CR10002135412476215297",
+      "website": "idealistcoffee.com",
+      "advertiserName": "ТОВ «САНЕКО ТРЕЙД»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR06835643414558539777/creative/CR10002135412476215297"
+    },
+    {
+      "creativeId": "CR06547454484841234433",
+      "website": "idealistcoffee.com",
+      "advertiserName": "ТОВ «САНЕКО ТРЕЙД»",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR06835643414558539777/creative/CR06547454484841234433"
+    },
+    {
+      "creativeId": "CR10662152039103987713",
+      "website": "goracoffee.com",
+      "advertiserName": "Тарас Шевченко",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR14961752960571277313/creative/CR10662152039103987713"
+    },
+    {
+      "creativeId": "CR09370788826420609025",
+      "website": "s-linecoffeecompany.com",
+      "advertiserName": "Дмитро Петренко",
+      "adFormat": "image",
+      "adUrl": "https://adstransparency.google.com/advertiser/AR10356020161953136641/creative/CR09370788826420609025"
+    }
+  ]
+}

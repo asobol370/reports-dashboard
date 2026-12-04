@@ -1,0 +1,700 @@
+{
+  "totals": {
+    "players": 36,
+    "pages": 34,
+    "ads_90d": 452,
+    "active_ads": 430
+  },
+  "topAdFormats": [
+    {
+      "format": "video",
+      "count": 211,
+      "pct": 0.506
+    },
+    {
+      "format": "image",
+      "count": 117,
+      "pct": 0.2806
+    },
+    {
+      "format": "carousel",
+      "count": 89,
+      "pct": 0.2134
+    }
+  ],
+  "topLanguages": [
+    {
+      "lang": "uk",
+      "count": 394,
+      "pct": 0.8795
+    },
+    {
+      "lang": "en",
+      "count": 46,
+      "pct": 0.1027
+    },
+    {
+      "lang": "ru",
+      "count": 8,
+      "pct": 0.0179
+    }
+  ],
+  "adDestinations": [
+    {
+      "category": "Website",
+      "count": 348,
+      "pct": 0.7699
+    },
+    {
+      "category": "Instagram Page",
+      "count": 69,
+      "pct": 0.1527
+    },
+    {
+      "category": "Product",
+      "count": 30,
+      "pct": 0.0664
+    },
+    {
+      "category": "Direct Message",
+      "count": 5,
+      "pct": 0.0111
+    }
+  ],
+  "topCompetitors": [
+    {
+      "page_name": "Gemini Espresso",
+      "Meta page URL": "https://www.facebook.com/espressogemini/",
+      "Meta Ads Library link": "",
+      "active": 45
+    },
+    {
+      "page_name": "Висока",
+      "Meta page URL": "https://www.facebook.com/vysokakava/",
+      "Meta Ads Library link": "",
+      "active": 45
+    },
+    {
+      "page_name": "Idealist Coffee",
+      "Meta page URL": "https://www.facebook.com/iamidealistcoffeeco/",
+      "Meta Ads Library link": "",
+      "active": 44
+    },
+    {
+      "page_name": "Bacara Roastery",
+      "Meta page URL": "https://www.facebook.com/bacararoastery/",
+      "Meta Ads Library link": "",
+      "active": 31
+    },
+    {
+      "page_name": "Adamaris-coffee",
+      "Meta page URL": "https://www.facebook.com/61558872672323/",
+      "Meta Ads Library link": "",
+      "active": 29
+    },
+    {
+      "page_name": "Kulturrra",
+      "Meta page URL": "https://www.facebook.com/kulturrra.coffee/",
+      "Meta Ads Library link": "",
+      "active": 23
+    },
+    {
+      "page_name": "Магазин свіжообсмаженої кави KNBK",
+      "Meta page URL": "https://www.facebook.com/KNBKCoffe/",
+      "Meta Ads Library link": "",
+      "active": 23
+    },
+    {
+      "page_name": "Flames Coffee",
+      "Meta page URL": "https://www.facebook.com/61555631292606/",
+      "Meta Ads Library link": "",
+      "active": 20
+    },
+    {
+      "page_name": "Le Petrov coffee",
+      "Meta page URL": "https://www.facebook.com/61564406247716/",
+      "Meta Ads Library link": "",
+      "active": 20
+    },
+    {
+      "page_name": "Wonderfull.coffee",
+      "Meta page URL": "https://www.facebook.com/61556759163246/",
+      "Meta Ads Library link": "",
+      "active": 17
+    },
+    {
+      "page_name": "Coffee Grounds",
+      "Meta page URL": "https://www.facebook.com/100063624757719/",
+      "Meta Ads Library link": "",
+      "active": 12
+    },
+    {
+      "page_name": "Radiokava Coffee Roasters New",
+      "Meta page URL": "https://www.facebook.com/61572375081508/",
+      "Meta Ads Library link": "",
+      "active": 11
+    },
+    {
+      "page_name": "KAVA OPT",
+      "Meta page URL": "https://www.facebook.com/61587002241414/",
+      "Meta Ads Library link": "",
+      "active": 11
+    },
+    {
+      "page_name": "ONE LOVE coffee",
+      "Meta page URL": "https://www.facebook.com/onelovecoffeeua/",
+      "Meta Ads Library link": "",
+      "active": 10
+    },
+    {
+      "page_name": "Hands & Hearts I Coffee Roasters",
+      "Meta page URL": "https://www.facebook.com/100089674922225/",
+      "Meta Ads Library link": "",
+      "active": 10
+    },
+    {
+      "page_name": "Кава ISLA",
+      "Meta page URL": "https://www.facebook.com/isla.ua/",
+      "Meta Ads Library link": "",
+      "active": 8
+    },
+    {
+      "page_name": "Perea Coffee family",
+      "Meta page URL": "https://www.facebook.com/vpoiskahcappuccino/",
+      "Meta Ads Library link": "",
+      "active": 8
+    },
+    {
+      "page_name": "3ChampsRoastery",
+      "Meta page URL": "https://www.facebook.com/3ChampsRoastery/",
+      "Meta Ads Library link": "",
+      "active": 8
+    },
+    {
+      "page_name": "Kava Masters - Преміальна кава",
+      "Meta page URL": "https://www.facebook.com/61586718659134/",
+      "Meta Ads Library link": "",
+      "active": 6
+    },
+    {
+      "page_name": "Bestwaytocup",
+      "Meta page URL": "https://www.facebook.com/Bestwaytocup/",
+      "Meta Ads Library link": "",
+      "active": 5
+    },
+    {
+      "page_name": "Black&Brown Coffee Roastery",
+      "Meta page URL": "https://www.facebook.com/100095286340258/",
+      "Meta Ads Library link": "",
+      "active": 5
+    },
+    {
+      "page_name": "Don_Alvarez",
+      "Meta page URL": "https://www.facebook.com/Coffee.Don.Alvarez/",
+      "Meta Ads Library link": "",
+      "active": 5
+    },
+    {
+      "page_name": "Sкріпка кава",
+      "Meta page URL": "https://www.facebook.com/61582382820150/",
+      "Meta Ads Library link": "",
+      "active": 4
+    },
+    {
+      "page_name": "Ekava Є кава",
+      "Meta page URL": "https://www.facebook.com/ekava.com.ua/",
+      "Meta Ads Library link": "",
+      "active": 4
+    },
+    {
+      "page_name": "Fabrika Coffee",
+      "Meta page URL": "https://www.facebook.com/ffabrikacoffee/",
+      "Meta Ads Library link": "",
+      "active": 4
+    },
+    {
+      "page_name": "Dam Coffee Roasters",
+      "Meta page URL": "https://www.facebook.com/100084954556041/",
+      "Meta Ads Library link": "",
+      "active": 4
+    },
+    {
+      "page_name": "coffee.town",
+      "Meta page URL": "https://www.facebook.com/coffee.town.kiev/",
+      "Meta Ads Library link": "",
+      "active": 3
+    },
+    {
+      "page_name": "Vyshneve Coffee Roasters",
+      "Meta page URL": "https://www.facebook.com/61586750422822/",
+      "Meta Ads Library link": "",
+      "active": 3
+    },
+    {
+      "page_name": "25 Coffee Roasters",
+      "Meta page URL": "https://www.facebook.com/25CoffeeRoasters/",
+      "Meta Ads Library link": "",
+      "active": 3
+    },
+    {
+      "page_name": "Українська Компанія Кави",
+      "Meta page URL": "https://www.facebook.com/ucc.net.ua/",
+      "Meta Ads Library link": "",
+      "active": 2
+    },
+    {
+      "page_name": "Arabica.com.ua",
+      "Meta page URL": "https://www.facebook.com/arabica.com.ua/",
+      "Meta Ads Library link": "",
+      "active": 2
+    },
+    {
+      "page_name": "Doppio UA Coffee Roasterу",
+      "Meta page URL": "https://www.facebook.com/doppiocoffeekiev/",
+      "Meta Ads Library link": "",
+      "active": 2
+    },
+    {
+      "page_name": "Coffee 32 Pounds",
+      "Meta page URL": "https://www.facebook.com/61588386972867/",
+      "Meta Ads Library link": "",
+      "active": 2
+    },
+    {
+      "page_name": "Свіжообсмажена кава від Gangster coffee",
+      "Meta page URL": "https://www.facebook.com/rosteriya.ukraine/",
+      "Meta Ads Library link": "",
+      "active": 1
+    }
+  ],
+  "risingCompetitors": [
+    {
+      "page_name": "Kulturrra",
+      "Meta page URL": "https://www.facebook.com/kulturrra.coffee/",
+      "Meta Ads Library link": "",
+      "new": 23
+    },
+    {
+      "page_name": "Le Petrov coffee",
+      "Meta page URL": "https://www.facebook.com/61564406247716/",
+      "Meta Ads Library link": "",
+      "new": 20
+    },
+    {
+      "page_name": "Wonderfull.coffee",
+      "Meta page URL": "https://www.facebook.com/61556759163246/",
+      "Meta Ads Library link": "",
+      "new": 17
+    },
+    {
+      "page_name": "Gemini Espresso",
+      "Meta page URL": "https://www.facebook.com/espressogemini/",
+      "Meta Ads Library link": "",
+      "new": 15
+    },
+    {
+      "page_name": "Coffee Grounds",
+      "Meta page URL": "https://www.facebook.com/100063624757719/",
+      "Meta Ads Library link": "",
+      "new": 12
+    }
+  ],
+  "topAdTexts": [
+    {
+      "text": "Різдвяний набір дріпів від kulturrra🎄\n\nУ наборі — 5 дріпів із фруктовими смаками: полуниця, малина, апельсин, грейпфрут та ягідний мікс.\n\nДля себе, для близьких або як подарунок❤️\n\nЗамовляй з доставкою на kulturrra.coffee",
+      "pages": [
+        "Kulturrra"
+      ],
+      "count": 20
+    },
+    {
+      "text": "Кажуть, треба знайти свою каву й заспокоїтися.",
+      "pages": [
+        "Radiokava Coffee Roasters New"
+      ],
+      "count": 8
+    },
+    {
+      "text": "☕ Шукаєте справді смачну каву? Ви за адресою! 🤎\n\nLavazza, Dallmayr, Mövenpick, Chicco d'Oro та багато інших популярних брендів в одному місці! 😍\n\n✨ Великий вибір кави на будь-який смак\n\n🔥 Від ніжної та ароматної до міцної й насиченої\n\n🤎 Для ідеального ранку та затишних кавових перерв\n\nЗнайдіть свою улюблену каву вже сьогодні!\n\n🛒 Переходьте на сайт, обирайте та замовляйте онлайн!",
+      "pages": [
+        "Le Petrov coffee"
+      ],
+      "count": 8
+    },
+    {
+      "text": "Почни свій ранок з кави 😉\n\nПросто натиснув кнопку - і вже за кілька секунд у чашці той самий смак, який ви знаєте з наших кав’ярень\n\nкапсули IDEALIST :\n\n• бразилія — нуга, виноград, какао\n• колумбія — червоне яблуко, ягоди, ніжний шоколад\n• ефіопія — червоні ягоди, молочний шоколад, цитрусові нотки\n\nобирайте, який ранок хочеться сьогодні\n\nсумісні з кавомашинами системи Nespresso® Original",
+      "pages": [
+        "Idealist Coffee"
+      ],
+      "count": 7
+    },
+    {
+      "text": "Зібрали улюблені товари у вигідні набори\n\nБільше кави, чаю та смаколиків за кращою ціною\n\nОбирайте на сайті",
+      "pages": [
+        "Gemini Espresso"
+      ],
+      "count": 7
+    },
+    {
+      "text": "Кава — це більше, ніж напій ☕\nМи показуємо, як обираємо зерно, працюємо з обладнанням і створюємо якісний кавовий продукт.\n\n👉 Підписуйтесь на нашу сторінку та будьте ближче до справжньої кави",
+      "pages": [
+        "Gemini Espresso"
+      ],
+      "count": 6
+    },
+    {
+      "text": "Я взагалі не розумію фрази «та кава як кава» 😄\n\nБо комусь подобається міцна.\nКомусь — м’яка і насичена.\nКомусь хочеться ароматну.\nА хтось взагалі шукає варіант без кофеїну.\n⠀\nІ це нормально. У кожного своя кава.\n⠀\nСаме тому в ADAMARIS є різні сорти й різні характери смаку — щоб не пити те, що «ну, нормально», а знайти ту саму пачку, яку реально хочеться відкривати щоранку.\n⠀\nА якщо обираєте 1 кг улюбленої кави — ще й отримуєте фірмову чашку в подарунок 🎁\n⠀\nСпочатку просто подивіться, які смаки є.\n⠀\nМожливо, ваша кава вже серед них 👇",
+      "pages": [
+        "Adamaris-coffee"
+      ],
+      "count": 6
+    },
+    {
+      "text": "Кавомашина? Не сьогодні 😏\n\nВідкриваєш дріп Flames, ставиш на чашку, додаєш гарячу воду — і за кілька хвилин маєш свій маленький кавовий ритуал. Без складних рухів.",
+      "pages": [
+        "Flames Coffee"
+      ],
+      "count": 5
+    },
+    {
+      "text": "Декаф від IDEALIST тепер у кожному потязі @ukrainianrailways 🚂\n\nВдень чи вночі — тепер не треба відмовляти собі в каві. Декаф вирішує це раз і назавжди.\nСаме той, після якого спокійно засинаєш. І який смакує однаково добре о восьмій ранку та опівночі .\n\nЦитруси. Трохи тростинного цукру. Легкі прянощі. І жодного кофеїну.\n\nЗамов під час подорожі — і нехай дорога пройде смачніше разом з Idealist Coffee & Co.​​​​​​​​​​​​​​​​ 💚",
+      "pages": [
+        "Idealist Coffee"
+      ],
+      "count": 5
+    },
+    {
+      "text": "Дріпи IDEALIST — найпростіший спосіб пити смачну каву будь-де\nМи вже перевірили, спробуйте і ви",
+      "pages": [
+        "Idealist Coffee"
+      ],
+      "count": 5
+    }
+  ],
+  "ctaStats": [
+    {
+      "cta": "Shop now",
+      "count": 240
+    },
+    {
+      "cta": "See details",
+      "count": 42
+    },
+    {
+      "cta": "Visit Instagram profile",
+      "count": 35
+    },
+    {
+      "cta": "Send message",
+      "count": 31
+    },
+    {
+      "cta": "Book now",
+      "count": 30
+    },
+    {
+      "cta": "Learn more",
+      "count": 21
+    },
+    {
+      "cta": "Order now",
+      "count": 16
+    },
+    {
+      "cta": "Apply now",
+      "count": 6
+    },
+    {
+      "cta": "Like Page",
+      "count": 6
+    },
+    {
+      "cta": "Contact us",
+      "count": 2
+    }
+  ],
+  "topAds": [
+    {
+      "ad_id": "880542648051843",
+      "page_name": "Flames Coffee",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=880542648051843",
+      "ad_active_duration_days": 328
+    },
+    {
+      "ad_id": "894827396615323",
+      "page_name": "Flames Coffee",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=894827396615323",
+      "ad_active_duration_days": 328
+    },
+    {
+      "ad_id": "25240929072275834",
+      "page_name": "KAVA OPT",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=25240929072275834",
+      "ad_active_duration_days": 317
+    },
+    {
+      "ad_id": "888338676941763",
+      "page_name": "KAVA OPT",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=888338676941763",
+      "ad_active_duration_days": 317
+    },
+    {
+      "ad_id": "1542771356816362",
+      "page_name": "Bacara Roastery",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1542771356816362",
+      "ad_active_duration_days": 298
+    },
+    {
+      "ad_id": "4573371486231099",
+      "page_name": "Bacara Roastery",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4573371486231099",
+      "ad_active_duration_days": 298
+    },
+    {
+      "ad_id": "3884169871718672",
+      "page_name": "Gemini Espresso",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3884169871718672",
+      "ad_active_duration_days": 262
+    },
+    {
+      "ad_id": "900333652994775",
+      "page_name": "Kava Masters - Преміальна кава",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=900333652994775",
+      "ad_active_duration_days": 256
+    },
+    {
+      "ad_id": "1477803677216953",
+      "page_name": "Flames Coffee",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1477803677216953",
+      "ad_active_duration_days": 229
+    },
+    {
+      "ad_id": "1658573005140052",
+      "page_name": "Hands & Hearts I Coffee Roasters",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1658573005140052",
+      "ad_active_duration_days": 217
+    },
+    {
+      "ad_id": "987853780259152",
+      "page_name": "Kava Masters - Преміальна кава",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=987853780259152",
+      "ad_active_duration_days": 214
+    },
+    {
+      "ad_id": "1300628988695128",
+      "page_name": "coffee.town",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1300628988695128",
+      "ad_active_duration_days": 213
+    },
+    {
+      "ad_id": "1492857799009178",
+      "page_name": "coffee.town",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1492857799009178",
+      "ad_active_duration_days": 212
+    },
+    {
+      "ad_id": "26626389927045931",
+      "page_name": "KAVA OPT",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=26626389927045931",
+      "ad_active_duration_days": 205
+    },
+    {
+      "ad_id": "2058385844744061",
+      "page_name": "Bacara Roastery",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2058385844744061",
+      "ad_active_duration_days": 202
+    },
+    {
+      "ad_id": "1107260915579898",
+      "page_name": "KAVA OPT",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1107260915579898",
+      "ad_active_duration_days": 186
+    },
+    {
+      "ad_id": "1176080354660061",
+      "page_name": "KAVA OPT",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1176080354660061",
+      "ad_active_duration_days": 186
+    },
+    {
+      "ad_id": "2369865026867896",
+      "page_name": "Українська Компанія Кави",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2369865026867896",
+      "ad_active_duration_days": 179
+    },
+    {
+      "ad_id": "1356111379795647",
+      "page_name": "Bacara Roastery",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1356111379795647",
+      "ad_active_duration_days": 163
+    },
+    {
+      "ad_id": "1681532979843179",
+      "page_name": "Gemini Espresso",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1681532979843179",
+      "ad_active_duration_days": 162
+    }
+  ],
+  "trendingAds": [
+    {
+      "ad_id": "1816671259605986",
+      "page_name": "Bestwaytocup",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1816671259605986",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1892751612072241",
+      "page_name": "Bestwaytocup",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1892751612072241",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "2193146862088174",
+      "page_name": "Ekava Є кава",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2193146862088174",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1138554072512593",
+      "page_name": "Kulturrra",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1138554072512593",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1182824684213556",
+      "page_name": "Kulturrra",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1182824684213556",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "2683488015425216",
+      "page_name": "Kulturrra",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2683488015425216",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1196273252822019",
+      "page_name": "Kulturrra",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1196273252822019",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1026076893187571",
+      "page_name": "Kulturrra",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1026076893187571",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1402219751794622",
+      "page_name": "Wonderfull.coffee",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1402219751794622",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "2048916229080419",
+      "page_name": "Wonderfull.coffee",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2048916229080419",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1205313215264946",
+      "page_name": "Wonderfull.coffee",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1205313215264946",
+      "ad_active_duration_days": 1
+    },
+    {
+      "ad_id": "1013188035191768",
+      "page_name": "Wonderfull.coffee",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1013188035191768",
+      "ad_active_duration_days": 0
+    },
+    {
+      "ad_id": "4417635948379993",
+      "page_name": "Wonderfull.coffee",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4417635948379993",
+      "ad_active_duration_days": 0
+    },
+    {
+      "ad_id": "3861375264009708",
+      "page_name": "Sкріпка кава",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3861375264009708",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "1727176735612847",
+      "page_name": "Sкріпка кава",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1727176735612847",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "1502810345041389",
+      "page_name": "Sкріпка кава",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1502810345041389",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "1513842147346432",
+      "page_name": "Coffee Grounds",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1513842147346432",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "1202150345728214",
+      "page_name": "Coffee Grounds",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1202150345728214",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "1182364521412897",
+      "page_name": "Coffee Grounds",
+      "ad_format": "video",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1182364521412897",
+      "ad_active_duration_days": 2
+    },
+    {
+      "ad_id": "2221266795124396",
+      "page_name": "Coffee Grounds",
+      "ad_format": "image",
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2221266795124396",
+      "ad_active_duration_days": 2
+    }
+  ]
+}
