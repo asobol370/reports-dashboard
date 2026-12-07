@@ -7,7 +7,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-01T12:30:52.544943Z",
+  "updated_at": "2026-12-07T10:51:34.412305Z",
   "source": "google_ads_api",
   "weekly": [
     {
@@ -74756,6 +74756,868 @@
           ]
         }
       }
+    },
+    {
+      "label": "30.11-06.12.2026",
+      "period": {
+        "current": {
+          "from": "2026-11-30",
+          "to": "2026-12-06"
+        },
+        "previous": {
+          "from": "2026-11-23",
+          "to": "2026-11-29"
+        }
+      },
+      "kpi": [
+        {
+          "key": "spend",
+          "label": "Бюджет",
+          "value": 11819.83,
+          "unit": "грн",
+          "delta_pct": 3.26,
+          "prev": 11446.53,
+          "delta_inverted": true
+        },
+        {
+          "key": "leads",
+          "label": "Ліди (підтверджені)",
+          "value": 4,
+          "unit": "",
+          "delta_pct": -55.56,
+          "prev": 9,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpl",
+          "label": "Ціна ліда",
+          "value": 2954.96,
+          "unit": "грн",
+          "delta_pct": 132.34,
+          "prev": 1271.84,
+          "delta_inverted": true
+        },
+        {
+          "key": "conversions",
+          "label": "Конверсії (основні)",
+          "value": 6,
+          "unit": "",
+          "delta_pct": -25.0,
+          "prev": 8,
+          "delta_inverted": false
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "cpa",
+          "label": "Ціна конверсії",
+          "value": 1969.97,
+          "unit": "грн",
+          "delta_pct": 37.68,
+          "prev": 1430.82,
+          "delta_inverted": true
+        },
+        {
+          "key": "clicks",
+          "label": "Кліки",
+          "value": 187,
+          "unit": "",
+          "delta_pct": -15.38,
+          "prev": 221,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpc",
+          "label": "CPC (ціна кліку)",
+          "value": 63.21,
+          "unit": "грн",
+          "delta_pct": 22.05,
+          "prev": 51.79,
+          "delta_inverted": true
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "value": 13.13,
+          "unit": "%",
+          "delta_pct": 25.65,
+          "prev": 10.45,
+          "delta_inverted": false
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Бюджет",
+          "current": 11819.83,
+          "previous": 11446.53,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Покази",
+          "current": 1424,
+          "previous": 2115,
+          "unit": ""
+        },
+        {
+          "name": "Кліки",
+          "current": 187,
+          "previous": 221,
+          "unit": ""
+        },
+        {
+          "name": "CPC (ціна за клік)",
+          "current": 63.21,
+          "previous": 51.79,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "CTR (клікабельність)",
+          "current": 13.13,
+          "previous": 10.45,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть конверсій (основних)",
+          "current": 6.0,
+          "previous": 8.0,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "Ціна конверсії",
+          "current": 1969.97,
+          "previous": 1430.82,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Конверсія сайту",
+          "current": 3.21,
+          "previous": 3.62,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть лідів (підтверджених)",
+          "current": 4,
+          "previous": 9,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "· Сайт",
+          "current": 3,
+          "previous": 2,
+          "unit": ""
+        },
+        {
+          "name": "· Сайт PS",
+          "current": 1,
+          "previous": 5,
+          "unit": ""
+        },
+        {
+          "name": "· E-mail",
+          "current": 0,
+          "previous": 2,
+          "unit": ""
+        },
+        {
+          "name": "Ціна ліда",
+          "current": 2954.96,
+          "previous": 1271.84,
+          "unit": "грн",
+          "delta_inverted": true,
+          "bold": true
+        }
+      ],
+      "actions": [
+        {
+          "name": "Відправка форм",
+          "current": 1.0,
+          "previous": 1.0,
+          "unit": ""
+        },
+        {
+          "name": "Кліки на телефон",
+          "current": 3.0,
+          "previous": 3.0,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: замовлення дзвінка",
+          "current": 0,
+          "previous": 1.0,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: контакт у чаті",
+          "current": 1.0,
+          "previous": 1.0,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: чат відбувся",
+          "current": 1.0,
+          "previous": 1.0,
+          "unit": ""
+        },
+        {
+          "name": "Завантаження файлів",
+          "current": 2.0,
+          "previous": 3.0,
+          "unit": ""
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Start_170125_New_site_UZD_vsi_bez_portable_ta_vscan_16042024",
+          "type": "Search",
+          "summary": {
+            "spend": 6648.93,
+            "clicks": 85,
+            "ctr": 12.32,
+            "cpc": 78.22,
+            "conversions": 1.0,
+            "cpa": 6648.93
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 6648.93,
+              "previous": 5966.5,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 690,
+              "previous": 1142,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 85,
+              "previous": 100,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 12.32,
+              "previous": 8.76,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 78.22,
+              "previous": 59.66,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 1.0,
+              "previous": 4.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 6648.93,
+              "previous": 1491.62,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 1.18,
+              "previous": 4.0,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: замовлення дзвінка",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "· Завантаження файлів",
+              "current": 1.0,
+              "previous": 3.0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 47.42,
+              "previous": 60.81,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 39.01,
+              "previous": 53.54,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 20.33,
+              "previous": 22.85,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "ge vivid",
+              "match": "Фразова",
+              "ad_group": "vivid (підкатегорія)",
+              "spend": 948.73,
+              "imp": 11,
+              "clk": 2,
+              "ctr": 18.18,
+              "cpc": 474.37,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 75.0,
+              "top_is": 75.0
+            },
+            {
+              "text": "vscan air",
+              "match": "Точна",
+              "ad_group": "vscan air (підкатегорія) | 100425",
+              "spend": 665.04,
+              "imp": 8,
+              "clk": 1,
+              "ctr": 12.5,
+              "cpc": 665.04,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 75.0,
+              "top_is": 62.5
+            },
+            {
+              "text": "ультразвуковий апарат",
+              "match": "Фразова",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 572.93,
+              "imp": 75,
+              "clk": 8,
+              "ctr": 10.67,
+              "cpc": 71.62,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 50.0,
+              "top_is": 42.5
+            },
+            {
+              "text": "купити УЗД",
+              "match": "Фразова",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 429.97,
+              "imp": 12,
+              "clk": 7,
+              "ctr": 58.33,
+              "cpc": 61.42,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 54.5,
+              "top_is": 50.0
+            },
+            {
+              "text": "ультразвуковой аппарат",
+              "match": "Точна",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 393.23,
+              "imp": 10,
+              "clk": 3,
+              "ctr": 30.0,
+              "cpc": 131.08,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 66.7,
+              "top_is": 66.7
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 166,
+            "top_share_pct": 45.3
+          }
+        },
+        {
+          "name": "bv | search medichni-mebli-ta-svitlo | 140726",
+          "type": "Search",
+          "summary": {
+            "spend": 4631.35,
+            "clicks": 72,
+            "ctr": 12.88,
+            "cpc": 64.32,
+            "conversions": 1.0,
+            "cpa": 4631.35
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 4631.35,
+              "previous": 4694.23,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 559,
+              "previous": 728,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 72,
+              "previous": 78,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 12.88,
+              "previous": 10.71,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 64.32,
+              "previous": 60.18,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 1.0,
+              "previous": 3.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 4631.35,
+              "previous": 1564.74,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 1.39,
+              "previous": 3.85,
+              "unit": "%"
+            },
+            {
+              "name": "· Кліки на телефон",
+              "current": 1.0,
+              "previous": 2.0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: контакт у чаті",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: чат відбувся",
+              "current": 0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 69.65,
+              "previous": 65.14,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 55.58,
+              "previous": 59.58,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 41.29,
+              "previous": 47.74,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "больничные кровати",
+              "match": "Точна",
+              "ad_group": "funkczionalni-lizhka_ua",
+              "spend": 885.79,
+              "imp": 50,
+              "clk": 7,
+              "ctr": 14.0,
+              "cpc": 126.54,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 56.6,
+              "top_is": 45.6
+            },
+            {
+              "text": "Купити гінекологічне крісло",
+              "match": "Фразова",
+              "ad_group": "UA_Ginekologichne_krislo_medmebli_PSU",
+              "spend": 699.32,
+              "imp": 32,
+              "clk": 9,
+              "ctr": 28.12,
+              "cpc": 77.7,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 80.0,
+              "top_is": 68.8
+            },
+            {
+              "text": "кольпоскоп",
+              "match": "Точна",
+              "ad_group": "UA_Kolposkop_zagalni_101126",
+              "spend": 586.91,
+              "imp": 66,
+              "clk": 12,
+              "ctr": 18.18,
+              "cpc": 48.91,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 71.6,
+              "top_is": 66.7
+            },
+            {
+              "text": "кольпоскоп цены",
+              "match": "Фразова",
+              "ad_group": "RU_Kolposkop_kommercheskie",
+              "spend": 490.22,
+              "imp": 14,
+              "clk": 1,
+              "ctr": 7.14,
+              "cpc": 490.22,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 52.6,
+              "top_is": 33.3
+            },
+            {
+              "text": "гінекологічне крісло",
+              "match": "Точна",
+              "ad_group": "UA_Ginekologichne_krislo_medmebli_PSU",
+              "spend": 315.25,
+              "imp": 48,
+              "clk": 7,
+              "ctr": 14.58,
+              "cpc": 45.04,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 57.1,
+              "top_is": 46.9
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 76,
+            "top_share_pct": 64.3
+          }
+        },
+        {
+          "name": "BV | Brand Search | 040625",
+          "type": "Search",
+          "summary": {
+            "spend": 539.55,
+            "clicks": 30,
+            "ctr": 17.14,
+            "cpc": 17.99,
+            "conversions": 4.0,
+            "cpa": 134.89
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 539.55,
+              "previous": 785.8,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 175,
+              "previous": 245,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 30,
+              "previous": 43,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 17.14,
+              "previous": 17.55,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 17.99,
+              "previous": 18.27,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 4.0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 134.89,
+              "previous": 785.8,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 13.33,
+              "previous": 2.33,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Кліки на телефон",
+              "current": 2.0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: контакт у чаті",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: чат відбувся",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Завантаження файлів",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 81.54,
+              "previous": 82.14,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 77.23,
+              "previous": 75.27,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 76.36,
+              "previous": 71.38,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "protech solutions",
+              "match": "Точна",
+              "ad_group": "brand",
+              "spend": 110.05,
+              "imp": 8,
+              "clk": 3,
+              "ctr": 37.5,
+              "cpc": 36.68,
+              "conv": 1.0,
+              "cpa": 110.05,
+              "is": 100.0,
+              "top_is": 100.0
+            },
+            {
+              "text": "протек солюшнз",
+              "match": "Точна",
+              "ad_group": "brand",
+              "spend": 106.4,
+              "imp": 51,
+              "clk": 11,
+              "ctr": 21.57,
+              "cpc": 9.67,
+              "conv": 2.0,
+              "cpa": 53.2,
+              "is": 100.0,
+              "top_is": 96.2
+            },
+            {
+              "text": "протеш",
+              "match": "Фразова",
+              "ad_group": "brand",
+              "spend": 87.43,
+              "imp": 8,
+              "clk": 2,
+              "ctr": 25.0,
+              "cpc": 43.72,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 33.3,
+              "top_is": 26.7
+            },
+            {
+              "text": "тов протек солюшнз україна",
+              "match": "Фразова",
+              "ad_group": "brand",
+              "spend": 71.04,
+              "imp": 17,
+              "clk": 3,
+              "ctr": 17.65,
+              "cpc": 23.68,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 81.8,
+              "top_is": 72.7
+            },
+            {
+              "text": "protech solutions ukraine",
+              "match": "Точна",
+              "ad_group": "brand",
+              "spend": 68.43,
+              "imp": 16,
+              "clk": 5,
+              "ctr": 31.25,
+              "cpc": 13.69,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 100.0,
+              "top_is": 100.0
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 15,
+            "top_share_pct": 82.2
+          }
+        }
+      ],
+      "chart": {
+        "labels": [
+          "30.11",
+          "01.12",
+          "02.12",
+          "03.12",
+          "04.12",
+          "05.12",
+          "06.12"
+        ],
+        "series": {
+          "spend": [
+            2704.76,
+            1777.14,
+            1981.95,
+            1800.95,
+            1910.92,
+            814.56,
+            829.55
+          ],
+          "leads": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cpl": [
+            676.19,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conversions": [
+            1.0,
+            2.0,
+            0.0,
+            2.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "cpa": [
+            2704.76,
+            888.57,
+            null,
+            900.48,
+            null,
+            814.56,
+            null
+          ],
+          "clicks": [
+            29,
+            27,
+            37,
+            30,
+            35,
+            10,
+            19
+          ],
+          "impressions": [
+            251,
+            155,
+            278,
+            204,
+            228,
+            163,
+            145
+          ],
+          "cpc": [
+            93.27,
+            65.82,
+            53.57,
+            60.03,
+            54.6,
+            81.46,
+            43.66
+          ],
+          "ctr": [
+            11.55,
+            17.42,
+            13.31,
+            14.71,
+            15.35,
+            6.13,
+            13.1
+          ],
+          "cr": [
+            3.45,
+            7.41,
+            0.0,
+            6.67,
+            0.0,
+            10.0,
+            0.0
+          ]
+        }
+      }
     }
   ],
   "monthly": [
@@ -97466,6 +98328,834 @@
           ]
         }
       }
+    },
+    {
+      "label": "01.12-06.12.2026",
+      "period": {
+        "current": {
+          "from": "2026-12-01",
+          "to": "2026-12-06"
+        },
+        "previous": {
+          "from": "2026-11-01",
+          "to": "2026-11-06"
+        }
+      },
+      "kpi": [
+        {
+          "key": "spend",
+          "label": "Бюджет",
+          "value": 9115.07,
+          "unit": "грн",
+          "delta_pct": -24.73,
+          "prev": 12110.48,
+          "delta_inverted": true
+        },
+        {
+          "key": "leads",
+          "label": "Ліди (підтверджені)",
+          "value": 0,
+          "unit": "",
+          "delta_pct": -100.0,
+          "prev": 10,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpl",
+          "label": "Ціна ліда",
+          "value": null,
+          "unit": "грн",
+          "delta_pct": null,
+          "prev": 1211.05,
+          "delta_inverted": true
+        },
+        {
+          "key": "conversions",
+          "label": "Конверсії (основні)",
+          "value": 5,
+          "unit": "",
+          "delta_pct": -84.85,
+          "prev": 33,
+          "delta_inverted": false
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "cpa",
+          "label": "Ціна конверсії",
+          "value": 1823.01,
+          "unit": "грн",
+          "delta_pct": 397.44,
+          "prev": 366.48,
+          "delta_inverted": true
+        },
+        {
+          "key": "clicks",
+          "label": "Кліки",
+          "value": 158,
+          "unit": "",
+          "delta_pct": -93.62,
+          "prev": 2478,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpc",
+          "label": "CPC (ціна кліку)",
+          "value": 57.69,
+          "unit": "грн",
+          "delta_pct": 1079.75,
+          "prev": 4.89,
+          "delta_inverted": true
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "value": 13.47,
+          "unit": "%",
+          "delta_pct": 17.13,
+          "prev": 11.5,
+          "delta_inverted": false
+        }
+      ],
+      "metrics": [
+        {
+          "name": "Бюджет",
+          "current": 9115.07,
+          "previous": 12110.48,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Покази",
+          "current": 1173,
+          "previous": 21555,
+          "unit": ""
+        },
+        {
+          "name": "Кліки",
+          "current": 158,
+          "previous": 2478,
+          "unit": ""
+        },
+        {
+          "name": "CPC (ціна за клік)",
+          "current": 57.69,
+          "previous": 4.89,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "CTR (клікабельність)",
+          "current": 13.47,
+          "previous": 11.5,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть конверсій (основних)",
+          "current": 5.0,
+          "previous": 33.04,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "Ціна конверсії",
+          "current": 1823.01,
+          "previous": 366.48,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Конверсія сайту",
+          "current": 3.16,
+          "previous": 1.33,
+          "unit": "%"
+        },
+        {
+          "name": "Кіл-ть лідів (підтверджених)",
+          "current": 0,
+          "previous": 10,
+          "unit": "",
+          "bold": true
+        },
+        {
+          "name": "· E-mail",
+          "current": 0,
+          "previous": 1,
+          "unit": ""
+        },
+        {
+          "name": "· Сайт",
+          "current": 0,
+          "previous": 1,
+          "unit": ""
+        },
+        {
+          "name": "· Сайт PS",
+          "current": 0,
+          "previous": 8,
+          "unit": ""
+        },
+        {
+          "name": "Ціна ліда",
+          "current": null,
+          "previous": 1211.05,
+          "unit": "грн",
+          "delta_inverted": true,
+          "bold": true
+        }
+      ],
+      "actions": [
+        {
+          "name": "Відправка форм",
+          "current": 1.0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Кліки на телефон",
+          "current": 2.0,
+          "previous": 32.04,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: замовлення дзвінка",
+          "current": 0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: контакт у чаті",
+          "current": 1.0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Binotel: чат відбувся",
+          "current": 1.0,
+          "previous": 0,
+          "unit": ""
+        },
+        {
+          "name": "Завантаження файлів",
+          "current": 2.0,
+          "previous": 1.0,
+          "unit": ""
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Start_170125_New_site_UZD_vsi_bez_portable_ta_vscan_16042024",
+          "type": "Search",
+          "summary": {
+            "spend": 4649.2,
+            "clicks": 71,
+            "ctr": 12.1,
+            "cpc": 65.48,
+            "conversions": 1.0,
+            "cpa": 4649.2
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 4649.2,
+              "previous": 6587.09,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 587,
+              "previous": 1110,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 71,
+              "previous": 108,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 12.1,
+              "previous": 9.73,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 65.48,
+              "previous": 60.99,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 1.0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 4649.2,
+              "previous": 6587.09,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 1.41,
+              "previous": 0.93,
+              "unit": "%"
+            },
+            {
+              "name": "· Завантаження файлів",
+              "current": 1.0,
+              "previous": 1.0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 46.59,
+              "previous": 77.97,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 38.54,
+              "previous": 65.48,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 20.66,
+              "previous": 41.4,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "ультразвуковий апарат",
+              "match": "Фразова",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 572.93,
+              "imp": 60,
+              "clk": 8,
+              "ctr": 13.33,
+              "cpc": 71.62,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 48.5,
+              "top_is": 41.4
+            },
+            {
+              "text": "ультразвуковой аппарат",
+              "match": "Точна",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 393.23,
+              "imp": 9,
+              "clk": 3,
+              "ctr": 33.33,
+              "cpc": 131.08,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 66.7,
+              "top_is": 66.7
+            },
+            {
+              "text": "купити УЗД",
+              "match": "Фразова",
+              "ad_group": "UA_UZD_Vsi_bez_port_Vscan_adapt_18072024_ready",
+              "spend": 382.4,
+              "imp": 11,
+              "clk": 6,
+              "ctr": 54.55,
+              "cpc": 63.73,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 52.4,
+              "top_is": 47.6
+            },
+            {
+              "text": "versana active",
+              "match": "Точна",
+              "ad_group": "versana active (картка товару) | 090425",
+              "spend": 370.14,
+              "imp": 2,
+              "clk": 1,
+              "ctr": 50.0,
+              "cpc": 370.14,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 100.0,
+              "top_is": 100.0
+            },
+            {
+              "text": "портативний апарат узд",
+              "match": "Фразова",
+              "ad_group": "портативні узд (категорія) | 110425",
+              "spend": 348.51,
+              "imp": 22,
+              "clk": 2,
+              "ctr": 9.09,
+              "cpc": 174.25,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 52.5,
+              "top_is": 30.0
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 144,
+            "top_share_pct": 44.5
+          }
+        },
+        {
+          "name": "bv | search medichni-mebli-ta-svitlo | 140726",
+          "type": "Search",
+          "summary": {
+            "spend": 4013.59,
+            "clicks": 64,
+            "ctr": 14.25,
+            "cpc": 62.71,
+            "conversions": 1.0,
+            "cpa": 4013.59
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 4013.59,
+              "previous": 3000.79,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 449,
+              "previous": 581,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 64,
+              "previous": 57,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 14.25,
+              "previous": 9.81,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 62.71,
+              "previous": 52.65,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 1.0,
+              "previous": 0.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 4013.59,
+              "previous": null,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 1.56,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "· Кліки на телефон",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 67.5,
+              "previous": 72.21,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 51.38,
+              "previous": 58.3,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 36.65,
+              "previous": 35.86,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "больничные кровати",
+              "match": "Точна",
+              "ad_group": "funkczionalni-lizhka_ua",
+              "spend": 609.83,
+              "imp": 37,
+              "clk": 6,
+              "ctr": 16.22,
+              "cpc": 101.64,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 52.3,
+              "top_is": 39.7
+            },
+            {
+              "text": "кольпоскоп",
+              "match": "Точна",
+              "ad_group": "UA_Kolposkop_zagalni_101126",
+              "spend": 540.82,
+              "imp": 44,
+              "clk": 9,
+              "ctr": 20.45,
+              "cpc": 60.09,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 66.0,
+              "top_is": 59.6
+            },
+            {
+              "text": "кольпоскоп цены",
+              "match": "Фразова",
+              "ad_group": "RU_Kolposkop_kommercheskie",
+              "spend": 490.22,
+              "imp": 10,
+              "clk": 1,
+              "ctr": 10.0,
+              "cpc": 490.22,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 47.1,
+              "top_is": 31.2
+            },
+            {
+              "text": "Купити гінекологічне крісло",
+              "match": "Фразова",
+              "ad_group": "UA_Ginekologichne_krislo_medmebli_PSU",
+              "spend": 403.61,
+              "imp": 21,
+              "clk": 5,
+              "ctr": 23.81,
+              "cpc": 80.72,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 73.9,
+              "top_is": 60.0
+            },
+            {
+              "text": "гінекологічне крісло",
+              "match": "Точна",
+              "ad_group": "UA_Ginekologichne_krislo_medmebli_PSU",
+              "spend": 315.25,
+              "imp": 41,
+              "clk": 7,
+              "ctr": 17.07,
+              "cpc": 45.04,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 57.1,
+              "top_is": 47.4
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 71,
+            "top_share_pct": 58.8
+          }
+        },
+        {
+          "name": "BV | Brand Search | 040625",
+          "type": "Search",
+          "summary": {
+            "spend": 452.28,
+            "clicks": 23,
+            "ctr": 16.79,
+            "cpc": 19.66,
+            "conversions": 3.0,
+            "cpa": 150.76
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 452.28,
+              "previous": 888.09,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покази",
+              "current": 137,
+              "previous": 260,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 23,
+              "previous": 48,
+              "unit": ""
+            },
+            {
+              "name": "CTR",
+              "current": 16.79,
+              "previous": 18.46,
+              "unit": "%"
+            },
+            {
+              "name": "CPC",
+              "current": 19.66,
+              "previous": 18.5,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсії (основні)",
+              "current": 3.0,
+              "previous": 2.0,
+              "unit": ""
+            },
+            {
+              "name": "Ціна конверсії",
+              "current": 150.76,
+              "previous": 444.05,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Конверсія сайту",
+              "current": 13.04,
+              "previous": 4.17,
+              "unit": "%"
+            },
+            {
+              "name": "· Відправка форм",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Кліки на телефон",
+              "current": 1.0,
+              "previous": 2.0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: контакт у чаті",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Binotel: чат відбувся",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "· Завантаження файлів",
+              "current": 1.0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Частка показів (IS)",
+              "current": 78.94,
+              "previous": 81.78,
+              "unit": "%"
+            },
+            {
+              "name": "Показів у верхній частині",
+              "current": 75.96,
+              "previous": 70.69,
+              "unit": "%"
+            },
+            {
+              "name": "Показів на 1-й позиції",
+              "current": 74.84,
+              "previous": 67.41,
+              "unit": "%"
+            }
+          ],
+          "keywords": [
+            {
+              "text": "protech solutions",
+              "match": "Точна",
+              "ad_group": "brand",
+              "spend": 110.05,
+              "imp": 8,
+              "clk": 3,
+              "ctr": 37.5,
+              "cpc": 36.68,
+              "conv": 1.0,
+              "cpa": 110.05,
+              "is": 100.0,
+              "top_is": 100.0
+            },
+            {
+              "text": "протеш",
+              "match": "Фразова",
+              "ad_group": "brand",
+              "spend": 87.43,
+              "imp": 8,
+              "clk": 2,
+              "ctr": 25.0,
+              "cpc": 43.72,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 33.3,
+              "top_is": 26.7
+            },
+            {
+              "text": "протек солюшнз",
+              "match": "Точна",
+              "ad_group": "brand",
+              "spend": 73.57,
+              "imp": 39,
+              "clk": 7,
+              "ctr": 17.95,
+              "cpc": 10.51,
+              "conv": 1.0,
+              "cpa": 73.57,
+              "is": 100.0,
+              "top_is": 95.0
+            },
+            {
+              "text": "тов протек солюшнз україна",
+              "match": "Фразова",
+              "ad_group": "brand",
+              "spend": 71.04,
+              "imp": 12,
+              "clk": 3,
+              "ctr": 25.0,
+              "cpc": 23.68,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 75.0,
+              "top_is": 75.0
+            },
+            {
+              "text": "протек украина",
+              "match": "Фразова",
+              "ad_group": "brand",
+              "spend": 43.82,
+              "imp": 12,
+              "clk": 1,
+              "ctr": 8.33,
+              "cpc": 43.82,
+              "conv": 0.0,
+              "cpa": null,
+              "is": 81.8,
+              "top_is": 72.7
+            }
+          ],
+          "keywords_meta": {
+            "total_with_impr": 14,
+            "top_share_pct": 85.3
+          }
+        }
+      ],
+      "chart": {
+        "labels": [
+          "01.12",
+          "02.12",
+          "03.12",
+          "04.12",
+          "05.12",
+          "06.12"
+        ],
+        "series": {
+          "spend": [
+            1777.14,
+            1981.95,
+            1800.95,
+            1910.92,
+            814.56,
+            829.55
+          ],
+          "leads": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "cpl": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conversions": [
+            2.0,
+            0.0,
+            2.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "cpa": [
+            888.57,
+            null,
+            900.48,
+            null,
+            814.56,
+            null
+          ],
+          "clicks": [
+            27,
+            37,
+            30,
+            35,
+            10,
+            19
+          ],
+          "impressions": [
+            155,
+            278,
+            204,
+            228,
+            163,
+            145
+          ],
+          "cpc": [
+            65.82,
+            53.57,
+            60.03,
+            54.6,
+            81.46,
+            43.66
+          ],
+          "ctr": [
+            17.42,
+            13.31,
+            14.71,
+            15.35,
+            6.13,
+            13.1
+          ],
+          "cr": [
+            7.41,
+            0.0,
+            6.67,
+            0.0,
+            10.0,
+            0.0
+          ]
+        }
+      },
+      "partial": true
     }
   ]
 }
