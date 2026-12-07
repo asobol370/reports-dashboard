@@ -6,7 +6,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-03T14:41:29.800085Z",
+  "updated_at": "2026-12-07T14:33:10.267612Z",
   "source": "horoshop_api + google_ads_api + meta_csv",
   "weekly": [
     {
@@ -10002,7 +10002,7 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 191622.05,
+          "current": 191956.7,
           "previous": 236150.53,
           "unit": "грн"
         },
@@ -10022,8 +10022,8 @@
       "channels": {
         "google": {
           "spend": 26080.1,
-          "purchases": 91.81,
-          "revenue": 181898.05,
+          "purchases": 92.25,
+          "revenue": 182232.7,
           "clicks": 4295,
           "impressions": 186859
         },
@@ -10126,11 +10126,11 @@
           "type": "PMax",
           "summary": {
             "spend": 5718.46,
-            "revenue": 61909.31,
-            "roas": 1082.62,
+            "revenue": 62243.96,
+            "roas": 1088.47,
             "conversions": 17,
-            "delta_roas": 51.82,
-            "cpa": 335.33
+            "delta_roas": 52.64,
+            "cpa": 326.95
           },
           "details": [
             {
@@ -10148,32 +10148,32 @@
             },
             {
               "name": "Вартість покупки",
-              "current": 335.33,
+              "current": 326.95,
               "previous": 200.8,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 3630.35,
+              "current": 3558.73,
               "previous": 1431.87,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 61909.31,
+              "current": 62243.96,
               "previous": 44332.84,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 1.81,
+              "current": 1.86,
               "previous": 1.96,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 1082.62,
+              "current": 1088.47,
               "previous": 713.1,
               "unit": "%"
             },
@@ -11107,7 +11107,7 @@
         {
           "name": "Виручка за кабінетами",
           "current": 148562.66,
-          "previous": 191622.05,
+          "previous": 191956.7,
           "unit": "грн"
         },
         {
@@ -11149,7 +11149,7 @@
             "revenue": 41088.96,
             "roas": 577.41,
             "conversions": 31,
-            "delta_roas": -46.67,
+            "delta_roas": -46.95,
             "cpa": 229.32
           },
           "details": [
@@ -11169,32 +11169,32 @@
             {
               "name": "Вартість покупки",
               "current": 229.32,
-              "previous": 335.33,
+              "previous": 326.95,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 1324.09,
-              "previous": 3630.35,
+              "previous": 3558.73,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 41088.96,
-              "previous": 61909.31,
+              "previous": 62243.96,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 3.1,
-              "previous": 1.81,
+              "previous": 1.86,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 577.41,
-              "previous": 1082.62,
+              "previous": 1088.47,
               "unit": "%"
             },
             {
@@ -13998,7 +13998,7 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 139802.21,
+          "current": 139873.75,
           "previous": 166283.53,
           "unit": "грн"
         },
@@ -14018,8 +14018,8 @@
       "channels": {
         "google": {
           "spend": 24997.39,
-          "purchases": 63.18,
-          "revenue": 135980.12,
+          "purchases": 63.25,
+          "revenue": 136051.66,
           "clicks": 3068,
           "impressions": 130750
         },
@@ -14122,11 +14122,11 @@
           "type": "PMax",
           "summary": {
             "spend": 4571.61,
-            "revenue": 15194.33,
-            "roas": 332.36,
+            "revenue": 15265.87,
+            "roas": 333.93,
             "conversions": 7,
-            "delta_roas": -33.58,
-            "cpa": 643.27
+            "delta_roas": -33.26,
+            "cpa": 637.23
           },
           "details": [
             {
@@ -14144,32 +14144,32 @@
             },
             {
               "name": "Вартість покупки",
-              "current": 643.27,
+              "current": 637.23,
               "previous": 263.19,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 2138.0,
+              "current": 2127.9,
               "previous": 1316.9,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 15194.33,
+              "current": 15265.87,
               "previous": 24058.91,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 1.65,
+              "current": 1.66,
               "previous": 3.42,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 332.36,
+              "current": 333.93,
               "previous": 500.36,
               "unit": "%"
             },
@@ -15018,8 +15018,8 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 130363.26,
-          "previous": 139802.21,
+          "current": 133097.63,
+          "previous": 139873.75,
           "unit": "грн"
         },
         {
@@ -15038,8 +15038,8 @@
       "channels": {
         "google": {
           "spend": 23120.02,
-          "purchases": 80.44,
-          "revenue": 126629.81,
+          "purchases": 81.54,
+          "revenue": 129364.18,
           "clicks": 3005,
           "impressions": 134031
         },
@@ -15142,11 +15142,11 @@
           "type": "Search",
           "summary": {
             "spend": 4636.12,
-            "revenue": 25641.3,
-            "roas": 553.08,
-            "conversions": 11,
-            "delta_roas": 0.51,
-            "cpa": 407.33
+            "revenue": 28375.67,
+            "roas": 612.06,
+            "conversions": 12,
+            "delta_roas": 11.22,
+            "cpa": 371.45
           },
           "details": [
             {
@@ -15158,38 +15158,38 @@
             },
             {
               "name": "Покупок",
-              "current": 11,
+              "current": 12,
               "previous": 11,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 407.33,
+              "current": 371.45,
               "previous": 366.51,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 2252.84,
+              "current": 2273.51,
               "previous": 2016.85,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 25641.3,
+              "current": 28375.67,
               "previous": 22315.6,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 3.26,
+              "current": 3.58,
               "previous": 3.62,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 553.08,
+              "current": 612.06,
               "previous": 550.29,
               "unit": "%"
             },
@@ -15229,7 +15229,7 @@
             "revenue": 14769.05,
             "roas": 479.23,
             "conversions": 9,
-            "delta_roas": 44.19,
+            "delta_roas": 43.51,
             "cpa": 340.0
           },
           "details": [
@@ -15249,32 +15249,32 @@
             {
               "name": "Вартість покупки",
               "current": 340.0,
-              "previous": 643.27,
+              "previous": 637.23,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 1629.35,
-              "previous": 2138.0,
+              "previous": 2127.9,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 14769.05,
-              "previous": 15194.33,
+              "previous": 15265.87,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 2.7,
-              "previous": 1.65,
+              "previous": 1.66,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 479.23,
-              "previous": 332.36,
+              "previous": 333.93,
               "unit": "%"
             },
             {
@@ -16207,7 +16207,7 @@
         {
           "name": "Виручка за кабінетами",
           "current": 192074.27,
-          "previous": 130363.26,
+          "previous": 133097.63,
           "unit": "грн"
         },
         {
@@ -16333,7 +16333,7 @@
             "revenue": 7677.14,
             "roas": 147.83,
             "conversions": 6,
-            "delta_roas": -73.27,
+            "delta_roas": -75.85,
             "cpa": 867.31
           },
           "details": [
@@ -16347,38 +16347,38 @@
             {
               "name": "Покупок",
               "current": 6,
-              "previous": 11,
+              "previous": 12,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
               "current": 867.31,
-              "previous": 407.33,
+              "previous": 371.45,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 1282.16,
-              "previous": 2252.84,
+              "previous": 2273.51,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 7677.14,
-              "previous": 25641.3,
+              "previous": 28375.67,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 1.6,
-              "previous": 3.26,
+              "previous": 3.58,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 147.83,
-              "previous": 553.08,
+              "previous": 612.06,
               "unit": "%"
             },
             {
@@ -17310,7 +17310,7 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 144572.55,
+          "current": 149746.12,
           "previous": 192074.27,
           "unit": "грн"
         },
@@ -17330,8 +17330,8 @@
       "channels": {
         "google": {
           "spend": 21372.32,
-          "purchases": 68.72,
-          "revenue": 142486.14,
+          "purchases": 70.72,
+          "revenue": 147659.71,
           "clicks": 2929,
           "impressions": 133086
         },
@@ -17434,11 +17434,11 @@
           "type": "Shopping",
           "summary": {
             "spend": 3805.95,
-            "revenue": 29250.69,
-            "roas": 768.55,
-            "conversions": 14,
-            "delta_roas": -51.9,
-            "cpa": 279.39
+            "revenue": 29783.81,
+            "roas": 782.56,
+            "conversions": 15,
+            "delta_roas": -51.02,
+            "cpa": 260.28
           },
           "details": [
             {
@@ -17450,38 +17450,38 @@
             },
             {
               "name": "Покупок",
-              "current": 14,
+              "current": 15,
               "previous": 17,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 279.39,
+              "current": 260.28,
               "previous": 133.65,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 2147.26,
+              "current": 2036.88,
               "previous": 2135.45,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 29250.69,
+              "current": 29783.81,
               "previous": 37226.45,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.32,
+              "current": 2.49,
               "previous": 3.58,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 768.55,
+              "current": 782.56,
               "previous": 1597.78,
               "unit": "%"
             },
@@ -17602,11 +17602,11 @@
           "type": "PMax",
           "summary": {
             "spend": 2908.79,
-            "revenue": 14129.28,
-            "roas": 485.75,
-            "conversions": 9,
-            "delta_roas": -33.48,
-            "cpa": 312.25
+            "revenue": 18769.73,
+            "roas": 645.28,
+            "conversions": 10,
+            "delta_roas": -11.64,
+            "cpa": 281.98
           },
           "details": [
             {
@@ -17618,38 +17618,38 @@
             },
             {
               "name": "Покупок",
-              "current": 9,
+              "current": 10,
               "previous": 7,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 312.25,
+              "current": 281.98,
               "previous": 418.85,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1516.75,
+              "current": 1819.57,
               "previous": 3058.74,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 14129.28,
+              "current": 18769.73,
               "previous": 21155.14,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.2,
+              "current": 2.43,
               "previous": 2.0,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 485.75,
+              "current": 645.28,
               "previous": 730.26,
               "unit": "%"
             },
@@ -18331,7 +18331,7 @@
         {
           "name": "Виручка за кабінетами",
           "current": 79193.93,
-          "previous": 144572.55,
+          "previous": 149746.12,
           "unit": "грн"
         },
         {
@@ -18457,7 +18457,7 @@
             "revenue": 8950.64,
             "roas": 229.69,
             "conversions": 10,
-            "delta_roas": -70.11,
+            "delta_roas": -70.65,
             "cpa": 389.68
           },
           "details": [
@@ -18471,38 +18471,38 @@
             {
               "name": "Покупок",
               "current": 10,
-              "previous": 14,
+              "previous": 15,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
               "current": 389.68,
-              "previous": 279.39,
+              "previous": 260.28,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 895.06,
-              "previous": 2147.26,
+              "previous": 2036.88,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 8950.64,
-              "previous": 29250.69,
+              "previous": 29783.81,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 1.65,
-              "previous": 2.32,
+              "previous": 2.49,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 229.69,
-              "previous": 768.55,
+              "previous": 782.56,
               "unit": "%"
             },
             {
@@ -18625,7 +18625,7 @@
             "revenue": 6071.35,
             "roas": 212.55,
             "conversions": 8,
-            "delta_roas": -56.24,
+            "delta_roas": -67.06,
             "cpa": 351.05
           },
           "details": [
@@ -18639,38 +18639,38 @@
             {
               "name": "Покупок",
               "current": 8,
-              "previous": 9,
+              "previous": 10,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
               "current": 351.05,
-              "previous": 312.25,
+              "previous": 281.98,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 746.17,
-              "previous": 1516.75,
+              "previous": 1819.57,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 6071.35,
-              "previous": 14129.28,
+              "previous": 18769.73,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 1.98,
-              "previous": 2.2,
+              "previous": 2.43,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 212.55,
-              "previous": 485.75,
+              "previous": 645.28,
               "unit": "%"
             },
             {
@@ -19266,7 +19266,7 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 87694.17,
+          "current": 87963.32,
           "previous": 79193.93,
           "unit": "грн"
         },
@@ -19286,8 +19286,8 @@
       "channels": {
         "google": {
           "spend": 20668.53,
-          "purchases": 59.03,
-          "revenue": 79879.92,
+          "purchases": 59.46,
+          "revenue": 80149.07,
           "clicks": 3030,
           "impressions": 118223
         },
@@ -19558,11 +19558,11 @@
           "type": "PMax",
           "summary": {
             "spend": 2439.1,
-            "revenue": 16788.33,
-            "roas": 688.3,
-            "conversions": 12,
-            "delta_roas": 95.86,
-            "cpa": 199.53
+            "revenue": 17057.47,
+            "roas": 699.34,
+            "conversions": 13,
+            "delta_roas": 99.0,
+            "cpa": 192.64
           },
           "details": [
             {
@@ -19574,38 +19574,38 @@
             },
             {
               "name": "Покупок",
-              "current": 12,
+              "current": 13,
               "previous": 5,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 199.53,
+              "current": 192.64,
               "previous": 486.27,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1373.39,
+              "current": 1347.22,
               "previous": 1708.92,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 16788.33,
+              "current": 17057.47,
               "previous": 9183.16,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 4.56,
+              "current": 4.72,
               "previous": 1.26,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 688.3,
+              "current": 699.34,
               "previous": 351.43,
               "unit": "%"
             },
@@ -20220,6 +20220,1194 @@
               "name": "CTR",
               "current": 31.33,
               "previous": 27.26,
+              "unit": "%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "30.11-06.12.2026",
+      "period": {
+        "current": {
+          "from": "2026-11-30",
+          "to": "2026-12-06"
+        },
+        "previous": {
+          "from": "2026-11-23",
+          "to": "2026-11-29"
+        }
+      },
+      "kpi": [
+        {
+          "key": "shop_revenue",
+          "label": "Виручка (Horoshop)",
+          "value": 74196.21,
+          "unit": "грн",
+          "delta_pct": -25.8,
+          "prev": 99992.78,
+          "delta_inverted": false
+        },
+        {
+          "key": "shop_orders",
+          "label": "Успішних замовлень",
+          "value": 50,
+          "unit": "",
+          "delta_pct": -25.37,
+          "prev": 67,
+          "delta_inverted": false
+        },
+        {
+          "key": "avg_check",
+          "label": "Ср. чек",
+          "value": 1483.92,
+          "unit": "грн",
+          "delta_pct": -0.57,
+          "prev": 1492.43,
+          "delta_inverted": false
+        },
+        {
+          "key": "dropoff",
+          "label": "% відвалів",
+          "value": 21.88,
+          "unit": "%",
+          "delta_pct": 55.11,
+          "prev": 14.1,
+          "delta_inverted": true
+        }
+      ],
+      "kpi_secondary": [
+        {
+          "key": "ad_spend",
+          "label": "Витрати на рекламу",
+          "value": 19845.0,
+          "unit": "грн",
+          "delta_pct": -13.86,
+          "prev": 23038.65,
+          "delta_inverted": true
+        },
+        {
+          "key": "all_orders",
+          "label": "Усі замовлення",
+          "value": 64,
+          "unit": "",
+          "delta_pct": -17.95,
+          "prev": 78,
+          "delta_inverted": false
+        },
+        {
+          "key": "blended_roas",
+          "label": "Blended ROAS",
+          "value": 373.88,
+          "unit": "%",
+          "delta_pct": -13.86,
+          "prev": 434.02,
+          "delta_inverted": false
+        },
+        {
+          "key": "cpo",
+          "label": "Вартість замовлення",
+          "value": 396.9,
+          "unit": "грн",
+          "delta_pct": 15.42,
+          "prev": 343.86,
+          "delta_inverted": true
+        }
+      ],
+      "chart": {
+        "labels": [
+          "30.11",
+          "01.12",
+          "02.12",
+          "03.12",
+          "04.12",
+          "05.12",
+          "06.12"
+        ],
+        "series": {
+          "shop_revenue": [
+            28178.8,
+            8998.49,
+            20961.47,
+            2163.38,
+            7429.43,
+            4906.22,
+            1558.42
+          ],
+          "shop_orders": [
+            14,
+            8,
+            10,
+            3,
+            6,
+            7,
+            2
+          ],
+          "avg_check": [
+            2012.77,
+            1124.81,
+            2096.15,
+            721.13,
+            1238.24,
+            700.89,
+            779.21
+          ],
+          "dropoff": [
+            12.5,
+            0.0,
+            9.09,
+            62.5,
+            40.0,
+            22.22,
+            0.0
+          ],
+          "ad_spend": [
+            3193.36,
+            2860.0,
+            2881.53,
+            3230.67,
+            3218.06,
+            2163.31,
+            2298.07
+          ],
+          "all_orders": [
+            16,
+            8,
+            11,
+            8,
+            10,
+            9,
+            2
+          ],
+          "blended_roas": [
+            882.42,
+            314.63,
+            727.44,
+            66.96,
+            230.87,
+            226.79,
+            67.81
+          ],
+          "cpo": [
+            228.1,
+            357.5,
+            288.15,
+            1076.89,
+            536.34,
+            309.04,
+            1149.04
+          ]
+        }
+      },
+      "metrics": [
+        {
+          "name": "Усі замовлення",
+          "current": 64,
+          "previous": 78,
+          "unit": ""
+        },
+        {
+          "name": "Успішних замовлень",
+          "current": 50,
+          "previous": 67,
+          "unit": ""
+        },
+        {
+          "name": "Виручка (Horoshop)",
+          "current": 74196.21,
+          "previous": 99992.78,
+          "unit": "грн"
+        },
+        {
+          "name": "Ср. чек",
+          "current": 1483.92,
+          "previous": 1492.43,
+          "unit": "грн"
+        },
+        {
+          "name": "% відвалів",
+          "current": 21.88,
+          "previous": 14.1,
+          "unit": "%",
+          "delta_inverted": true
+        },
+        {
+          "name": "ДРР",
+          "current": 26.75,
+          "previous": 23.04,
+          "unit": "%",
+          "delta_inverted": true
+        },
+        {
+          "name": "Витрати Google Ads",
+          "current": 19077.79,
+          "previous": 20668.53,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Витрати Meta Ads",
+          "current": 767.21,
+          "previous": 2370.12,
+          "unit": "грн",
+          "delta_inverted": true
+        },
+        {
+          "name": "Виручка за кабінетами",
+          "current": 56733.27,
+          "previous": 87963.32,
+          "unit": "грн"
+        },
+        {
+          "name": "Кліки (реклама)",
+          "current": 2840.0,
+          "previous": 3533.0,
+          "unit": ""
+        },
+        {
+          "name": "Покази (реклама)",
+          "current": 94850.0,
+          "previous": 133923.0,
+          "unit": ""
+        }
+      ],
+      "channels": {
+        "google": {
+          "spend": 19077.79,
+          "purchases": 38.21,
+          "revenue": 56733.27,
+          "clicks": 2747,
+          "impressions": 90282
+        },
+        "meta": {
+          "spend": 767.21,
+          "purchases": 0.0,
+          "revenue": 0.0,
+          "clicks": 93.0,
+          "impressions": 4568.0
+        }
+      },
+      "campaigns": [
+        {
+          "ch": "google",
+          "name": "BV | pmax general other geo | 100726",
+          "type": "PMax",
+          "summary": {
+            "spend": 5375.64,
+            "revenue": 9582.6,
+            "roas": 178.26,
+            "conversions": 8,
+            "delta_roas": 10.13,
+            "cpa": 635.15
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 5375.64,
+              "previous": 5996.85,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 8,
+              "previous": 5,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 635.15,
+              "previous": 1108.12,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1132.22,
+              "previous": 1793.6,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 9582.6,
+              "previous": 9706.48,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 1.14,
+              "previous": 0.64,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 178.26,
+              "previous": 161.86,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 16805,
+              "previous": 41781,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 742,
+              "previous": 848,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 7.24,
+              "previous": 7.07,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 4.42,
+              "previous": 2.03,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "bv | cosmetics | pmax feed only | 261026",
+          "type": "PMax",
+          "summary": {
+            "spend": 3059.92,
+            "revenue": 18513.42,
+            "roas": 605.03,
+            "conversions": 13,
+            "delta_roas": -13.48,
+            "cpa": 227.18
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 3059.92,
+              "previous": 2439.1,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 13,
+              "previous": 13,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 227.18,
+              "previous": 192.64,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1374.51,
+              "previous": 1347.22,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 18513.42,
+              "previous": 17057.47,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 3.52,
+              "previous": 4.72,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 605.03,
+              "previous": 699.34,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 21670,
+              "previous": 11083,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 383,
+              "previous": 268,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 7.99,
+              "previous": 9.1,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 1.77,
+              "previous": 2.42,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "BV | Search | Пакунок Школяра | 260326",
+          "type": "Search",
+          "summary": {
+            "spend": 2941.15,
+            "revenue": 7277.16,
+            "roas": 247.43,
+            "conversions": 4,
+            "delta_roas": -53.36,
+            "cpa": 735.29
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 2941.15,
+              "previous": 3105.02,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 4,
+              "previous": 8,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 735.29,
+              "previous": 390.96,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1819.29,
+              "previous": 2074.17,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 7277.16,
+              "previous": 16473.03,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 2.07,
+              "previous": 3.55,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 247.43,
+              "previous": 530.53,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 843,
+              "previous": 1078,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 193,
+              "previous": 224,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 15.24,
+              "previous": 13.86,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 22.89,
+              "previous": 20.78,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "BV | Office | Shopping | 210926",
+          "type": "Shopping",
+          "summary": {
+            "spend": 2903.86,
+            "revenue": 15906.41,
+            "roas": 547.77,
+            "conversions": 9,
+            "delta_roas": 139.45,
+            "cpa": 322.65
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 2903.86,
+              "previous": 3730.62,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 9,
+              "previous": 11,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 322.65,
+              "previous": 352.39,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1767.38,
+              "previous": 806.12,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 15906.41,
+              "previous": 8534.22,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 1.52,
+              "previous": 1.51,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 547.77,
+              "previous": 228.76,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 30347,
+              "previous": 39535,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 591,
+              "previous": 701,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 4.91,
+              "previous": 5.32,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 1.95,
+              "previous": 1.77,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "bv | search | папір B2B | 241126",
+          "type": "Search",
+          "summary": {
+            "spend": 2323.46,
+            "revenue": 2312.87,
+            "roas": 99.54,
+            "conversions": 2,
+            "delta_roas": -70.78,
+            "cpa": 1161.73
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 2323.46,
+              "previous": 1858.29,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 2,
+              "previous": 6,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 1161.73,
+              "previous": 309.71,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1156.43,
+              "previous": 1054.98,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 2312.87,
+              "previous": 6329.91,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 1.04,
+              "previous": 3.21,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 99.54,
+              "previous": 340.63,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 2988,
+              "previous": 2626,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 192,
+              "previous": 187,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 12.1,
+              "previous": 9.94,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 6.43,
+              "previous": 7.12,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "bv | shopping | подарунки дітям | 031226",
+          "type": "Shopping",
+          "summary": {
+            "spend": 1062.9,
+            "revenue": 0.0,
+            "roas": 0.0,
+            "conversions": 0,
+            "delta_roas": 0,
+            "cpa": 0
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 1062.9,
+              "previous": 0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 0,
+              "previous": 0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 0,
+              "previous": 0,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 0.0,
+              "previous": 0,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 0.0,
+              "previous": 0,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 0.0,
+              "previous": 0,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 9877,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 251,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 4.23,
+              "previous": 0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 2.54,
+              "previous": 0,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "bv | pmax | подарунки дітям | 261126",
+          "type": "PMax",
+          "summary": {
+            "spend": 842.68,
+            "revenue": 0.0,
+            "roas": 0.0,
+            "conversions": 0,
+            "delta_roas": -100.0,
+            "cpa": 0
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 842.68,
+              "previous": 1289.99,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 0,
+              "previous": 3,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 0,
+              "previous": 430.0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 0,
+              "previous": 927.73,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 0.0,
+              "previous": 2783.2,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 0.0,
+              "previous": 0.71,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 0.0,
+              "previous": 215.75,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 6454,
+              "previous": 11807,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 232,
+              "previous": 424,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 3.63,
+              "previous": 3.04,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 3.59,
+              "previous": 3.59,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "meta",
+          "name": "bv | dynamic remarketing | 150326",
+          "type": "Meta",
+          "summary": {
+            "spend": 684.33,
+            "revenue": 0.0,
+            "roas": 0.0,
+            "conversions": 0,
+            "delta_roas": -100.0,
+            "cpa": 0
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 684.33,
+              "previous": 694.89,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 0,
+              "previous": 2,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 0,
+              "previous": 347.44,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 0,
+              "previous": 2750.78,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 0.0,
+              "previous": 5501.56,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 0.0,
+              "previous": 2.35,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 0.0,
+              "previous": 791.72,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 4169.0,
+              "previous": 3905.0,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 75.0,
+              "previous": 85.0,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 9.12,
+              "previous": 8.18,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 1.8,
+              "previous": 2.18,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "BV | Search Brand | 270326",
+          "type": "Search",
+          "summary": {
+            "spend": 386.31,
+            "revenue": 1025.4,
+            "roas": 265.43,
+            "conversions": 1,
+            "delta_roas": -93.22,
+            "cpa": 600.61
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 386.31,
+              "previous": 368.62,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 1,
+              "previous": 9,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 600.61,
+              "previous": 41.53,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 1594.22,
+              "previous": 1626.97,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 1025.4,
+              "previous": 14440.97,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 0.45,
+              "previous": 6.83,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 265.43,
+              "previous": 3917.58,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 612,
+              "previous": 415,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 142,
+              "previous": 130,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 2.72,
+              "previous": 2.84,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 23.2,
+              "previous": 31.33,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "google",
+          "name": "BV | pmax general | 210426",
+          "type": "PMax",
+          "summary": {
+            "spend": 181.86,
+            "revenue": 2115.41,
+            "roas": 1163.18,
+            "conversions": 1,
+            "delta_roas": 353.34,
+            "cpa": 288.21
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 181.86,
+              "previous": 1880.04,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 1,
+              "previous": 5,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 288.21,
+              "previous": 376.97,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 3352.37,
+              "previous": 967.22,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 2115.41,
+              "previous": 4823.78,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 3.0,
+              "previous": 2.01,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 1163.18,
+              "previous": 256.58,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 686,
+              "previous": 9898,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 21,
+              "previous": 248,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 8.66,
+              "previous": 7.58,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 3.06,
+              "previous": 2.51,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "ch": "meta",
+          "name": "bv | igrashki | 271126",
+          "type": "Meta",
+          "summary": {
+            "spend": 82.88,
+            "revenue": 0.0,
+            "roas": 0.0,
+            "conversions": 0,
+            "delta_roas": 0,
+            "cpa": 0
+          },
+          "details": [
+            {
+              "name": "Витрати",
+              "current": 82.88,
+              "previous": 866.89,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Покупок",
+              "current": 0,
+              "previous": 0,
+              "unit": ""
+            },
+            {
+              "name": "Вартість покупки",
+              "current": 0,
+              "previous": 0,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "Ср.чек",
+              "current": 0,
+              "previous": 0,
+              "unit": "грн"
+            },
+            {
+              "name": "Виручка",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "грн"
+            },
+            {
+              "name": "Кф. конверсії",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "ROAS",
+              "current": 0.0,
+              "previous": 0.0,
+              "unit": "%"
+            },
+            {
+              "name": "Покази",
+              "current": 399.0,
+              "previous": 6634.0,
+              "unit": ""
+            },
+            {
+              "name": "Кліки",
+              "current": 18.0,
+              "previous": 236.0,
+              "unit": ""
+            },
+            {
+              "name": "CPC",
+              "current": 4.6,
+              "previous": 3.67,
+              "unit": "грн",
+              "delta_inverted": true
+            },
+            {
+              "name": "CTR",
+              "current": 4.51,
+              "previous": 3.56,
               "unit": "%"
             }
           ]
@@ -23928,7 +25116,7 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 926199.46,
+          "current": 926534.12,
           "previous": 2815423.23,
           "unit": "грн"
         },
@@ -23948,8 +25136,8 @@
       "channels": {
         "google": {
           "spend": 106119.11,
-          "purchases": 523.42,
-          "revenue": 836275.82,
+          "purchases": 523.86,
+          "revenue": 836610.48,
           "clicks": 17896,
           "impressions": 766547
         },
@@ -24136,11 +25324,11 @@
           "type": "PMax",
           "summary": {
             "spend": 20742.12,
-            "revenue": 200843.85,
-            "roas": 968.29,
-            "conversions": 119,
-            "delta_roas": -75.11,
-            "cpa": 174.16
+            "revenue": 201178.51,
+            "roas": 969.9,
+            "conversions": 120,
+            "delta_roas": -75.07,
+            "cpa": 173.52
           },
           "details": [
             {
@@ -24152,38 +25340,38 @@
             },
             {
               "name": "Покупок",
-              "current": 119,
+              "current": 120,
               "previous": 127,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 174.16,
+              "current": 173.52,
               "previous": 57.37,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1686.39,
+              "current": 1683.02,
               "previous": 2231.68,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 200843.85,
+              "current": 201178.51,
               "previous": 283407.35,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.77,
+              "current": 2.78,
               "previous": 7.03,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 968.29,
+              "current": 969.9,
               "previous": 3889.85,
               "unit": "%"
             },
@@ -24981,7 +26169,7 @@
             "spend_shop": 30195.8,
             "spend_campaign": 44301.92,
             "spend_pct": 57.5,
-            "cab": 545941.56,
+            "cab": 546276.21,
             "fact": 460820.04,
             "fact_wip": 0.0,
             "fact_pct": 61.7,
@@ -25392,12 +26580,12 @@
           "spend": 129493.72,
           "google_spend": 106119.11,
           "meta_spend": 23374.61,
-          "cab": 926199.46,
+          "cab": 926534.12,
           "fact": 747259.72,
           "fact_wip": 0,
           "orders": 481,
           "shop_spend_pct": 41.4,
-          "roas_cab": 715.0,
+          "roas_cab": 716.0,
           "roas_fact": 577.0,
           "margin": 0.459,
           "breakeven_roas": 218.0,
@@ -25417,8 +26605,8 @@
           "ad_spend_google_plus_meta": 129493.72,
           "rows_plus_unalloc_spend": 129493.72,
           "spend_diff": 0.0,
-          "cab_google_plus_meta": 926199.46,
-          "rows_plus_unalloc_cab": 926199.46,
+          "cab_google_plus_meta": 926534.12,
+          "rows_plus_unalloc_cab": 926534.12,
           "shop_revenue_orders_total_sum": 747259.72,
           "rows_fact": 747259.72,
           "fact_diff": 0.0
@@ -25869,8 +27057,8 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 728922.39,
-          "previous": 926199.46,
+          "current": 728993.94,
+          "previous": 926534.12,
           "unit": "грн"
         },
         {
@@ -25889,8 +27077,8 @@
       "channels": {
         "google": {
           "spend": 109736.24,
-          "purchases": 393.9,
-          "revenue": 698490.91,
+          "purchases": 393.97,
+          "revenue": 698562.46,
           "clicks": 14340,
           "impressions": 581815
         },
@@ -25912,7 +27100,7 @@
             "revenue": 205459.54,
             "roas": 546.53,
             "conversions": 128,
-            "delta_roas": -43.56,
+            "delta_roas": -43.65,
             "cpa": 293.38
           },
           "details": [
@@ -25926,38 +27114,38 @@
             {
               "name": "Покупок",
               "current": 128,
-              "previous": 119,
+              "previous": 120,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
               "current": 293.38,
-              "previous": 174.16,
+              "previous": 173.52,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 1603.42,
-              "previous": 1686.39,
+              "previous": 1683.02,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 205459.54,
-              "previous": 200843.85,
+              "previous": 201178.51,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
               "current": 2.73,
-              "previous": 2.77,
+              "previous": 2.78,
               "unit": "%"
             },
             {
               "name": "ROAS",
               "current": 546.53,
-              "previous": 968.29,
+              "previous": 969.9,
               "unit": "%"
             },
             {
@@ -25993,11 +27181,11 @@
           "type": "PMax",
           "summary": {
             "spend": 19321.07,
-            "revenue": 117476.05,
-            "roas": 608.02,
+            "revenue": 117547.6,
+            "roas": 608.39,
             "conversions": 55,
-            "delta_roas": -3.84,
-            "cpa": 348.88
+            "delta_roas": -3.78,
+            "cpa": 348.45
           },
           "details": [
             {
@@ -26015,20 +27203,20 @@
             },
             {
               "name": "Вартість покупки",
-              "current": 348.88,
+              "current": 348.45,
               "previous": 269.05,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 2121.24,
+              "current": 2119.96,
               "previous": 1701.18,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 117476.05,
+              "current": 117547.6,
               "previous": 99689.04,
               "unit": "грн"
             },
@@ -26040,7 +27228,7 @@
             },
             {
               "name": "ROAS",
-              "current": 608.02,
+              "current": 608.39,
               "previous": 632.29,
               "unit": "%"
             },
@@ -26838,7 +28026,7 @@
             "spend_shop": 29688.09,
             "spend_campaign": 55513.64,
             "spend_pct": 74.9,
-            "cab": 548646.88,
+            "cab": 548718.42,
             "fact": 375827.21,
             "fact_wip": 0.0,
             "fact_pct": 53.4,
@@ -27231,7 +28419,7 @@
           "spend": 113821.54,
           "google_spend": 109736.24,
           "meta_spend": 4085.3,
-          "cab": 728922.39,
+          "cab": 728993.94,
           "fact": 703420.02,
           "fact_wip": 0,
           "orders": 369,
@@ -27256,8 +28444,8 @@
           "ad_spend_google_plus_meta": 113821.54,
           "rows_plus_unalloc_spend": 113821.54,
           "spend_diff": 0.0,
-          "cab_google_plus_meta": 728922.39,
-          "rows_plus_unalloc_cab": 728922.39,
+          "cab_google_plus_meta": 728993.94,
+          "rows_plus_unalloc_cab": 728993.94,
           "shop_revenue_orders_total_sum": 703420.02,
           "rows_fact": 703420.02,
           "fact_diff": -0.0
@@ -27699,8 +28887,8 @@
         },
         {
           "name": "Виручка за кабінетами",
-          "current": 532985.6,
-          "previous": 728922.39,
+          "current": 541162.68,
+          "previous": 728993.94,
           "unit": "грн"
         },
         {
@@ -27719,8 +28907,8 @@
       "channels": {
         "google": {
           "spend": 90410.32,
-          "purchases": 261.5,
-          "revenue": 514058.05,
+          "purchases": 265.04,
+          "revenue": 522235.13,
           "clicks": 12765,
           "impressions": 564958
         },
@@ -27823,11 +29011,11 @@
           "type": "Search",
           "summary": {
             "spend": 16179.66,
-            "revenue": 76444.86,
-            "roas": 472.48,
-            "conversions": 35,
-            "delta_roas": -37.53,
-            "cpa": 457.01
+            "revenue": 79179.23,
+            "roas": 489.38,
+            "conversions": 37,
+            "delta_roas": -35.3,
+            "cpa": 443.25
           },
           "details": [
             {
@@ -27839,38 +29027,38 @@
             },
             {
               "name": "Покупок",
-              "current": 35,
+              "current": 37,
               "previous": 62,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 457.01,
+              "current": 443.25,
               "previous": 268.9,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 2159.27,
+              "current": 2169.16,
               "previous": 2033.75,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 76444.86,
+              "current": 79179.23,
               "previous": 125160.56,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 3.13,
+              "current": 3.22,
               "previous": 4.24,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 472.48,
+              "current": 489.38,
               "previous": 756.33,
               "unit": "%"
             },
@@ -27907,11 +29095,11 @@
           "type": "Shopping",
           "summary": {
             "spend": 14358.26,
-            "revenue": 95359.4,
-            "roas": 664.14,
-            "conversions": 55,
-            "delta_roas": 14.42,
-            "cpa": 262.77
+            "revenue": 95892.52,
+            "roas": 667.86,
+            "conversions": 56,
+            "delta_roas": 15.06,
+            "cpa": 258.05
           },
           "details": [
             {
@@ -27923,38 +29111,38 @@
             },
             {
               "name": "Покупок",
-              "current": 55,
+              "current": 56,
               "previous": 37,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 262.77,
+              "current": 258.05,
               "previous": 213.85,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1745.18,
+              "current": 1723.39,
               "previous": 1241.23,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 95359.4,
+              "current": 95892.52,
               "previous": 45626.92,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.17,
+              "current": 2.21,
               "previous": 2.96,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 664.14,
+              "current": 667.86,
               "previous": 580.42,
               "unit": "%"
             },
@@ -27991,11 +29179,11 @@
           "type": "PMax",
           "summary": {
             "spend": 10792.23,
-            "revenue": 48294.96,
-            "roas": 447.5,
-            "conversions": 30,
-            "delta_roas": -38.06,
-            "cpa": 359.9
+            "revenue": 52935.41,
+            "roas": 490.5,
+            "conversions": 31,
+            "delta_roas": -32.11,
+            "cpa": 348.29
           },
           "details": [
             {
@@ -28007,38 +29195,38 @@
             },
             {
               "name": "Покупок",
-              "current": 30,
+              "current": 31,
               "previous": 36,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 359.9,
+              "current": 348.29,
               "previous": 242.46,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1610.54,
+              "current": 1708.32,
               "previous": 1751.68,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 48294.96,
+              "current": 52935.41,
               "previous": 62580.24,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.04,
+              "current": 2.11,
               "previous": 2.93,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 447.5,
+              "current": 490.5,
               "previous": 722.45,
               "unit": "%"
             },
@@ -28075,11 +29263,11 @@
           "type": "PMax",
           "summary": {
             "spend": 10370.2,
-            "revenue": 63992.74,
-            "roas": 617.08,
-            "conversions": 42,
-            "delta_roas": -9.65,
-            "cpa": 245.82
+            "revenue": 64261.88,
+            "roas": 619.68,
+            "conversions": 43,
+            "delta_roas": -9.27,
+            "cpa": 243.3
           },
           "details": [
             {
@@ -28091,38 +29279,38 @@
             },
             {
               "name": "Покупок",
-              "current": 42,
+              "current": 43,
               "previous": 11,
               "unit": ""
             },
             {
               "name": "Вартість покупки",
-              "current": 245.82,
+              "current": 243.3,
               "previous": 134.39,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
-              "current": 1516.91,
+              "current": 1507.66,
               "previous": 917.85,
               "unit": "грн"
             },
             {
               "name": "Виручка",
-              "current": 63992.74,
+              "current": 64261.88,
               "previous": 10191.52,
               "unit": "грн"
             },
             {
               "name": "Кф. конверсії",
-              "current": 2.48,
+              "current": 2.51,
               "previous": 3.5,
               "unit": "%"
             },
             {
               "name": "ROAS",
-              "current": 617.08,
+              "current": 619.68,
               "previous": 683.0,
               "unit": "%"
             },
@@ -28854,20 +30042,20 @@
             {
               "name": "Вартість покупки",
               "current": 6564.89,
-              "previous": 348.88,
+              "previous": 348.45,
               "unit": "грн",
               "delta_inverted": true
             },
             {
               "name": "Ср.чек",
               "current": 857.55,
-              "previous": 2121.24,
+              "previous": 2119.96,
               "unit": "грн"
             },
             {
               "name": "Виручка",
               "current": 84.73,
-              "previous": 117476.05,
+              "previous": 117547.6,
               "unit": "грн"
             },
             {
@@ -28879,7 +30067,7 @@
             {
               "name": "ROAS",
               "current": 13.06,
-              "previous": 608.02,
+              "previous": 608.39,
               "unit": "%"
             },
             {
@@ -28920,14 +30108,14 @@
             "spend_shop": 16124.92,
             "spend_campaign": 41806.04,
             "spend_pct": 60.1,
-            "cab": 309852.46,
+            "cab": 317227.28,
             "fact": 248988.52,
             "fact_wip": 0.0,
             "fact_pct": 46.4,
             "orders": 173,
             "lines": 1292,
             "units": 8648,
-            "roas_cab": 535.0,
+            "roas_cab": 548.0,
             "roas_fact": 430.0,
             "low_spend": false,
             "margin": 0.47,
@@ -28947,14 +30135,14 @@
             "spend_shop": 7345.87,
             "spend_campaign": 3024.33,
             "spend_pct": 10.8,
-            "cab": 63992.74,
+            "cab": 64261.88,
             "fact": 33901.88,
             "fact_wip": 0.0,
             "fact_pct": 6.3,
             "orders": 50,
             "lines": 114,
             "units": 1360,
-            "roas_cab": 617.0,
+            "roas_cab": 620.0,
             "roas_fact": 327.0,
             "low_spend": false,
             "margin": 0.47,
@@ -29028,14 +30216,14 @@
             "spend_shop": 6835.54,
             "spend_campaign": 0.0,
             "spend_pct": 7.1,
-            "cab": 31583.02,
+            "cab": 32116.14,
             "fact": 17870.75,
-            "fact_wip": 1842.0,
+            "fact_wip": 0.0,
             "fact_pct": 3.3,
             "orders": 39,
             "lines": 58,
             "units": 384,
-            "roas_cab": 462.0,
+            "roas_cab": 470.0,
             "roas_fact": 261.0,
             "low_spend": false,
             "margin": 0.47,
@@ -29320,12 +30508,12 @@
           "spend": 96457.38,
           "google_spend": 90410.32,
           "meta_spend": 6047.06,
-          "cab": 532985.6,
+          "cab": 541162.68,
           "fact": 536559.28,
-          "fact_wip": 7549.8,
+          "fact_wip": 5707.8,
           "orders": 276,
           "shop_spend_pct": 42.9,
-          "roas_cab": 553.0,
+          "roas_cab": 561.0,
           "roas_fact": 556.0,
           "margin": 0.437,
           "breakeven_roas": 229.0,
@@ -29345,8 +30533,8 @@
           "ad_spend_google_plus_meta": 96457.38,
           "rows_plus_unalloc_spend": 96457.38,
           "spend_diff": 0.0,
-          "cab_google_plus_meta": 532985.6,
-          "rows_plus_unalloc_cab": 532985.6,
+          "cab_google_plus_meta": 541162.68,
+          "rows_plus_unalloc_cab": 541162.68,
           "shop_revenue_orders_total_sum": 536559.28,
           "rows_fact": 536559.28,
           "fact_diff": 0.0
