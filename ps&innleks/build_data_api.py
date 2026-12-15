@@ -48,7 +48,11 @@ PROJECTS = {
         'force_primary': ['innleks (web) generate_lead'],
         'first_monday': date(2026, 11, 9),  # перший тиждень з витратами
         'first_month': date(2026, 11, 1),   # календарні місяці (ліди сайту — з 1-го числа)
+        # до листопада — вкладка «Сайт Inn-Leks»; з грудня 2026 клієнт веде помісячні
+        # «<Місяць> 2026 Ліди сайт Інн-Лекс» → беремо обидва варіанти
         'leads_tabs': ['Сайт Inn-Leks'],
+        'leads_tabs_contains': 'Ліди сайт',
+        'leads_tabs_inlex': True,
         'leads_breakdown_col': 2,           # C = інструмент
         'action_groups': [
             ('Відправка форм',      ['innleks (web) generate_lead', 'form_submit'], True),
@@ -69,6 +73,7 @@ PROJECTS = {
         'first_monday': date(2026, 1, 5),
         'first_month': date(2026, 1, 1),
         'leads_tabs_contains': 'Ліди сайт',  # помісячні вкладки «<Місяць> [2026] Ліди сайт[ PS]»
+        'leads_tabs_inlex': False,           # без вкладок INN-LEKS («… Ліди сайт Інн-Лекс»)
         'leads_breakdown_col': 1,            # B = джерело (Сайт PS / Сайт / E-mail / Telegram …)
         'action_groups': [
             ('Відправка форм',             ['form_submit1', PS + 'form_submit'], True),
@@ -260,10 +265,21 @@ def fetch_keywords(date_from, date_to):
     return by
 
 
+def _is_inlex_tab(title):
+    """Вкладка журналу належить INN-LEKS (а не Protech)."""
+    t = title.lower()
+    return any(k in t for k in ('інн-лекс', 'іннлекс', 'inn-leks', 'innleks'))
+
+
 def fetch_leads():
     """[(date, розбивка)] з журналу лідів клієнта (розбивка = колонка leads_breakdown_col)."""
     sh = SheetsClient()
-    tabs = P.get('leads_tabs') or [t for t in sh.get_titles(LEADS_SHEET_ID) if P['leads_tabs_contains'] in t]
+    tabs = list(P.get('leads_tabs') or [])
+    if P.get('leads_tabs_contains'):
+        tabs += [t for t in sh.get_titles(LEADS_SHEET_ID)
+                 if P['leads_tabs_contains'] in t and t not in tabs
+                 and _is_inlex_tab(t) == P.get('leads_tabs_inlex', False)]
+    print(f'  leads tabs: {len(tabs)}')
     col = P['leads_breakdown_col']
     out, bad, fixed = [], 0, 0
     for tab in tabs:
