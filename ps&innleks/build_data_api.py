@@ -46,6 +46,9 @@ PROJECTS = {
         'cid': '3682200696',
         # generate_lead до ~16.11 помилково був secondary — Влад: рахувати як основну
         'force_primary': ['innleks (web) generate_lead'],
+        # добір лише за період помилки: з 10.12 форму рахує form_submit (основна), а generate_lead
+        # знову secondary — без цієї межі та сама заявка рахувалась двічі
+        'force_primary_until': date(2026, 11, 16),
         'first_monday': date(2026, 11, 9),  # перший тиждень з витратами
         'first_month': date(2026, 11, 1),   # календарні місяці (ліди сайту — з 1-го числа)
         # до листопада — вкладка «Сайт Inn-Leks»; з грудня 2026 клієнт веде помісячні
@@ -198,7 +201,10 @@ def fetch_forced_backfill(date_from, date_to):
     """{(campaign_id, date): all_conversions − conversions} по діях force_primary —
     дія, яку власник вважає основною, але в історії вона була secondary (не потрапила в «Конверсії»)."""
     flt = _forced_filter()
-    if not flt:
+    until = P.get('force_primary_until')
+    if until:
+        date_to = min(date_to, until)
+    if not flt or date_from > date_to:
         return {}
     q = f"""
       SELECT segments.date, campaign.id, segments.conversion_action_name, metrics.conversions, metrics.all_conversions
@@ -215,7 +221,10 @@ def fetch_forced_backfill(date_from, date_to):
 def fetch_keyword_backfill(date_from, date_to):
     """{(ad_group_id, criterion_id): добір по force_primary} для ключових слів."""
     flt = _forced_filter()
-    if not flt:
+    until = P.get('force_primary_until')
+    if until:
+        date_to = min(date_to, until)
+    if not flt or date_from > date_to:
         return {}
     q = f"""
       SELECT ad_group.id, ad_group_criterion.criterion_id, segments.conversion_action_name,
