@@ -7,7 +7,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-21T09:23:36.677080Z",
+  "updated_at": "2026-12-21T11:50:22.939452Z",
   "source": "google_ads_api",
   "weekly": [
     {
@@ -76488,18 +76488,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 4,
+          "value": 11,
           "unit": "",
-          "delta_pct": -66.67,
+          "delta_pct": -8.33,
           "prev": 12,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 3153.45,
+          "value": 1146.71,
           "unit": "грн",
-          "delta_pct": 213.45,
+          "delta_pct": 13.98,
           "prev": 1006.06,
           "delta_inverted": true
         },
@@ -76606,26 +76606,32 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 4,
+          "current": 11,
           "previous": 12,
           "unit": "",
           "bold": true
         },
         {
           "name": "· Сайт",
-          "current": 3,
+          "current": 6,
           "previous": 4,
           "unit": ""
         },
         {
           "name": "· Сайт PS",
-          "current": 1,
+          "current": 3,
           "previous": 8,
           "unit": ""
         },
         {
+          "name": "· E-mail",
+          "current": 2,
+          "previous": 0,
+          "unit": ""
+        },
+        {
           "name": "Ціна ліда",
-          "current": 3153.45,
+          "current": 1146.71,
           "previous": 1006.06,
           "unit": "грн",
           "delta_inverted": true,
@@ -77220,20 +77226,20 @@
           "leads": [
             2,
             2,
+            4,
+            2,
             0,
             0,
-            0,
-            0,
-            0
+            1
           ],
           "cpl": [
             1327.06,
             1052.65,
+            684.47,
+            1091.3,
             null,
             null,
-            null,
-            null,
-            null
+            2195.69
           ],
           "conversions": [
             1.0,
@@ -100036,18 +100042,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 26,
+          "value": 33,
           "unit": "",
-          "delta_pct": -42.22,
+          "delta_pct": -26.67,
           "prev": 45,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 1300.06,
+          "value": 1024.29,
           "unit": "грн",
-          "delta_pct": 59.74,
+          "delta_pct": 25.85,
           "prev": 813.87,
           "delta_inverted": true
         },
@@ -100154,32 +100160,32 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 26,
+          "current": 33,
           "previous": 45,
           "unit": "",
           "bold": true
         },
         {
           "name": "· Сайт",
-          "current": 13,
+          "current": 16,
           "previous": 19,
           "unit": ""
         },
         {
           "name": "· Сайт PS",
-          "current": 13,
+          "current": 15,
           "previous": 25,
           "unit": ""
         },
         {
           "name": "· E-mail",
-          "current": 0,
+          "current": 2,
           "previous": 1,
           "unit": ""
         },
         {
           "name": "Ціна ліда",
-          "current": 1300.06,
+          "current": 1024.29,
           "previous": 813.87,
           "unit": "грн",
           "delta_inverted": true,
@@ -100831,11 +100837,11 @@
             0,
             2,
             2,
+            4,
+            2,
             0,
             0,
-            0,
-            0,
-            0
+            1
           ],
           "cpl": [
             444.29,
@@ -100853,11 +100859,11 @@
             null,
             1327.06,
             1052.65,
+            684.47,
+            1091.3,
             null,
             null,
-            null,
-            null,
-            null
+            2195.69
           ],
           "conversions": [
             2.0,

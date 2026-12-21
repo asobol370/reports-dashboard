@@ -7,7 +7,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-21T09:25:31.349844Z",
+  "updated_at": "2026-12-21T11:49:53.849596Z",
   "source": "google_ads_api",
   "weekly": [
     {
@@ -4642,18 +4642,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 0,
+          "value": 4,
           "unit": "",
-          "delta_pct": -100.0,
+          "delta_pct": -55.56,
           "prev": 9,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": null,
+          "value": 1072.73,
           "unit": "грн",
-          "delta_pct": null,
+          "delta_pct": 105.5,
           "prev": 522.02,
           "delta_inverted": true
         },
@@ -4760,26 +4760,26 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 0,
+          "current": 4,
           "previous": 9,
           "unit": "",
           "bold": true
         },
         {
           "name": "· Дзвінок",
-          "current": 0,
+          "current": 2,
           "previous": 5,
           "unit": ""
         },
         {
           "name": "· Заявка на сайті",
-          "current": 0,
+          "current": 2,
           "previous": 4,
           "unit": ""
         },
         {
           "name": "Ціна ліда",
-          "current": null,
+          "current": 1072.73,
           "previous": 522.02,
           "unit": "грн",
           "delta_inverted": true,
@@ -5528,7 +5528,7 @@
             0,
             0,
             0,
-            0,
+            4,
             0,
             0,
             0
@@ -5537,7 +5537,7 @@
             null,
             null,
             null,
-            null,
+            220.95,
             null,
             null,
             null
@@ -6843,18 +6843,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 12,
+          "value": 16,
           "unit": "",
-          "delta_pct": 20.0,
+          "delta_pct": 60.0,
           "prev": 10,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 1094.1,
+          "value": 820.58,
           "unit": "грн",
-          "delta_pct": 979.1,
+          "delta_pct": 709.33,
           "prev": 101.39,
           "delta_inverted": true
         },
@@ -6961,26 +6961,26 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 12,
+          "current": 16,
           "previous": 10,
           "unit": "",
           "bold": true
         },
         {
           "name": "· Дзвінок",
-          "current": 7,
+          "current": 9,
           "previous": 4,
           "unit": ""
         },
         {
           "name": "· Заявка на сайті",
-          "current": 5,
+          "current": 7,
           "previous": 6,
           "unit": ""
         },
         {
           "name": "Ціна ліда",
-          "current": 1094.1,
+          "current": 820.58,
           "previous": 101.39,
           "unit": "грн",
           "delta_inverted": true,
@@ -7786,7 +7786,7 @@
             0,
             0,
             0,
-            0,
+            4,
             0,
             0,
             0
@@ -7808,7 +7808,7 @@
             null,
             null,
             null,
-            null,
+            220.95,
             null,
             null,
             null
