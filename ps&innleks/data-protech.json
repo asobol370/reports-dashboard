@@ -7,7 +7,7 @@
   "agency": {
     "name": "Bohatyrov Marketing"
   },
-  "updated_at": "2026-12-28T09:14:16.329104Z",
+  "updated_at": "2026-12-28T11:10:54.523531Z",
   "source": "google_ads_api",
   "weekly": [
     {
@@ -77332,18 +77332,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 3,
+          "value": 7,
           "unit": "",
-          "delta_pct": -72.73,
+          "delta_pct": -36.36,
           "prev": 11,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 5073.25,
+          "value": 2174.25,
           "unit": "грн",
-          "delta_pct": 342.42,
+          "delta_pct": 89.61,
           "prev": 1146.71,
           "delta_inverted": true
         },
@@ -77450,10 +77450,16 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 3,
+          "current": 7,
           "previous": 11,
           "unit": "",
           "bold": true
+        },
+        {
+          "name": "· Сайт PS",
+          "current": 5,
+          "previous": 3,
+          "unit": ""
         },
         {
           "name": "· E-mail",
@@ -77468,14 +77474,8 @@
           "unit": ""
         },
         {
-          "name": "· Сайт PS",
-          "current": 1,
-          "previous": 3,
-          "unit": ""
-        },
-        {
           "name": "Ціна ліда",
-          "current": 5073.25,
+          "current": 2174.25,
           "previous": 1146.71,
           "unit": "грн",
           "delta_inverted": true,
@@ -78069,7 +78069,7 @@
           ],
           "leads": [
             2,
-            1,
+            5,
             0,
             0,
             0,
@@ -78078,7 +78078,7 @@
           ],
           "cpl": [
             1975.13,
-            3381.84,
+            676.37,
             null,
             null,
             null,
@@ -100886,18 +100886,18 @@
         {
           "key": "leads",
           "label": "Ліди (підтверджені)",
-          "value": 36,
+          "value": 40,
           "unit": "",
-          "delta_pct": -33.33,
+          "delta_pct": -25.93,
           "prev": 54,
           "delta_inverted": false
         },
         {
           "key": "cpl",
           "label": "Ціна ліда",
-          "value": 1361.7,
+          "value": 1225.53,
           "unit": "грн",
-          "delta_pct": 52.13,
+          "delta_pct": 36.92,
           "prev": 895.1,
           "delta_inverted": true
         },
@@ -101004,21 +101004,21 @@
         },
         {
           "name": "Кіл-ть лідів (підтверджених)",
-          "current": 36,
+          "current": 40,
           "previous": 54,
           "unit": "",
           "bold": true
         },
         {
-          "name": "· Сайт",
-          "current": 17,
-          "previous": 21,
+          "name": "· Сайт PS",
+          "current": 20,
+          "previous": 30,
           "unit": ""
         },
         {
-          "name": "· Сайт PS",
-          "current": 16,
-          "previous": 30,
+          "name": "· Сайт",
+          "current": 17,
+          "previous": 21,
           "unit": ""
         },
         {
@@ -101029,7 +101029,7 @@
         },
         {
           "name": "Ціна ліда",
-          "current": 1361.7,
+          "current": 1225.53,
           "previous": 895.1,
           "unit": "грн",
           "delta_inverted": true,
@@ -101713,7 +101713,7 @@
             0,
             1,
             2,
-            1,
+            5,
             0,
             0,
             0,
@@ -101742,7 +101742,7 @@
             null,
             2195.69,
             1975.13,
-            3381.84,
+            676.37,
             null,
             null,
             null,

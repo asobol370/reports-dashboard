@@ -280,21 +280,38 @@ def _is_inlex_tab(title):
     return any(k in t for k in ('інн-лекс', 'іннлекс', 'inn-leks', 'innleks'))
 
 
+def _row_is_inlex(tab_is_inlex, source):
+    """Чий лід: колонка B «Джерело» важливіша за вкладку. 28.12.2026: 4 ліди «Сайт PS» за 22.12
+    клієнт вніс у вкладку Інн-Лекс — Влад: це ліди PS. Інше джерело (E-mail, Telegram…) — за вкладкою."""
+    s = (source or '').strip().lower()
+    if s.startswith('сайт ps'):
+        return False
+    if _is_inlex_tab(s):
+        return True
+    return tab_is_inlex
+
+
 def fetch_leads():
     """[(date, розбивка)] з журналу лідів клієнта (розбивка = колонка leads_breakdown_col)."""
     sh = SheetsClient()
+    want_inlex = P.get('leads_tabs_inlex', False)
     tabs = list(P.get('leads_tabs') or [])
     if P.get('leads_tabs_contains'):
+        # вкладки обох проєктів: рядок із «чужим» джерелом переходить у свій проєкт
         tabs += [t for t in sh.get_titles(LEADS_SHEET_ID)
-                 if P['leads_tabs_contains'] in t and t not in tabs
-                 and _is_inlex_tab(t) == P.get('leads_tabs_inlex', False)]
+                 if P['leads_tabs_contains'] in t and t not in tabs]
     print(f'  leads tabs: {len(tabs)}')
     col = P['leads_breakdown_col']
-    out, bad, fixed = [], 0, 0
+    out, bad, fixed, moved = [], 0, 0, 0
     for tab in tabs:
+        tab_inlex = _is_inlex_tab(tab)
         for r in sh.read(LEADS_SHEET_ID, f"'{tab}'!A2:C3000"):
             if not r or not str(r[0]).strip():
                 continue
+            if _row_is_inlex(tab_inlex, r[1] if len(r) > 1 else '') != want_inlex:
+                continue
+            if tab_inlex != want_inlex:
+                moved += 1
             try:
                 d = datetime.strptime(str(r[0]).strip(), '%d.%m.%y').date()
             except ValueError:
@@ -308,6 +325,8 @@ def fetch_leads():
         print(f'  ⚠️ leads: {bad} рядків з нерозпізнаною датою пропущено')
     if fixed:
         print(f'  ⚠️ leads: {fixed} дат з майбутнього виправлено на рік назад')
+    if moved:
+        print(f'  ⚠️ leads: {moved} рядків з іншої вкладки (джерело в колонці B — цей проєкт)')
     return out
 
 
