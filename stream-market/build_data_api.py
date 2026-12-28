@@ -31,7 +31,7 @@ def _last_finished_month_end(today):
 
 _TODAY = datetime.now().date()
 LAST_SUNDAY_END = _last_sunday(_TODAY)          # weekly — до последней завершённой ВС
-LAST_MONTH_END = _last_finished_month_end(_TODAY)  # monthly — только завершённые месяцы
+LAST_MONTH_END = _last_finished_month_end(_TODAY)  # monthly — завершённые месяцы + текущий «до вчера» (с 28.12.2026, как у INN-LEKS)
 
 PURCHASE_ACTION = 'Покупка_GAds'
 ATC_ACTION = 'GAds_Addtocart'
@@ -505,10 +505,18 @@ def add_chart_history(periods):
 def main():
     weeks = weekly_ranges(FIRST_MONDAY, LAST_SUNDAY_END)
     months = monthly_ranges(FIRST_MONDAY, LAST_MONTH_END)
+    # текущий неполный месяц: с 1-го по вчера, сравнение с теми же днями прошлого месяца (1..N vs 1..N)
+    yesterday = _TODAY - timedelta(days=1)
+    cur_start = yesterday.replace(day=1)
+    partial = None
+    if cur_start > LAST_MONTH_END:
+        pe = cur_start - timedelta(days=1)
+        pa = pe.replace(day=1)
+        partial = ((cur_start, yesterday), (pa, min(pa + timedelta(days=(yesterday - cur_start).days), pe)))
 
     # тянем ВСЕ данные за весь период однократно
     full_from = FIRST_MONDAY
-    full_to = max(LAST_SUNDAY_END, LAST_MONTH_END)
+    full_to = max(LAST_SUNDAY_END, LAST_MONTH_END, yesterday if partial else LAST_MONTH_END)
     print(f'Fetching metrics {full_from}..{full_to} ...')
     metrics_d = fetch_metrics(full_from, full_to)
     print(f'  {len(metrics_d)} (campaign, day) rows')
@@ -538,6 +546,14 @@ def main():
 
     weekly_out = build_all(weeks, weekly_agg, label_weekly)
     monthly_out = build_all(months, monthly_agg, label_monthly)
+    if partial:
+        (a, b), (pa, pb) = partial
+        agg = agg_period(metrics_d, atc_d, all_campaign_ids, a, b)
+        agg_prev = agg_period(metrics_d, atc_d, all_campaign_ids, pa, pb)
+        p = build_period(agg, agg_prev, label_monthly(a, b), a, b, (pa, pb), None)
+        p['chart'] = daily_chart(metrics_d, atc_d, a, b)
+        p['partial'] = True
+        monthly_out.append(p)
 
     out = {
         'client': {'name': 'Stream Market', 'logo': 'logo-streammarket.png'},
@@ -551,6 +567,9 @@ def main():
     with open(path, 'w') as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     print(f'OK: {len(weekly_out)} weeks, {len(monthly_out)} months → {path}')
+    lm = monthly_out[-1]
+    print(f'Latest month ({lm["label"]}{", partial" if lm.get("partial") else ""}): revenue={lm["kpi"][0]["value"]} spend={lm["kpi"][1]["value"]} '
+          f'roas={lm["kpi"][2]["value"]:.1f}% purchases={lm["kpi"][3]["value"]}')
     lw = weekly_out[-1]
     print(f'Latest week ({lw["label"]}): revenue={lw["kpi"][0]["value"]} spend={lw["kpi"][1]["value"]} '
           f'roas={lw["kpi"][2]["value"]:.1f}% purchases={lw["kpi"][3]["value"]} campaigns={len(lw["campaigns"])}')
